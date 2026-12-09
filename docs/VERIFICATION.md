@@ -8,9 +8,9 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 38 |
+| Verified | 46 |
 | Needs review | 1 |
-| Pending | 55 |
+| Pending | 47 |
 | **Total** | **94** |
 
 The machine-readable status and source URLs are stored on each entry in [`data/catalog.json`](../data/catalog.json). The validator enforces that reviewed entries include a date and at least one HTTPS source.
@@ -31,6 +31,14 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 | Testcontainers | Verified | Testcontainers is a family of language-specific libraries rather than one repository. For example, the Java implementation is MIT and the Python implementation is Apache-2.0; a Docker-API-compatible runtime is required. [Language support](https://testcontainers.com/getting-started/) · [Java licence](https://github.com/testcontainers/testcontainers-java/blob/main/LICENSE) · [Python licence](https://github.com/testcontainers/testcontainers-python/blob/main/LICENSE.txt) |
 | OpenTelemetry | Verified | OpenTelemetry is a multi-repository ecosystem. The catalogue now links to the specification repository rather than implying that the Collector repository represents the entire project. [Documentation](https://opentelemetry.io/docs/) · [Specification repository](https://github.com/open-telemetry/opentelemetry-specification) |
 | The Odin Project | Verified | The curriculum repository is CC BY-NC-SA 4.0; the main website source code is MIT. The curriculum cannot be reused commercially without permission. [FAQ](https://www.theodinproject.com/faq) · [Curriculum licence](https://github.com/TheOdinProject/curriculum/blob/main/license.md) |
+| Mozilla SOPS | Verified | SOPS is an editor for encrypted structured files and is MPL-2.0 licensed. [README](https://github.com/getsops/sops/blob/main/README.rst) · [LICENSE](https://github.com/getsops/sops/blob/main/LICENSE) |
+| ripgrep | Verified | ripgrep is dual-licensed under MIT or the Unlicense and has first-class Windows, macOS, and Linux support. [FAQ](https://github.com/BurntSushi/ripgrep/blob/master/FAQ.md) · [Cargo metadata](https://github.com/BurntSushi/ripgrep/blob/master/Cargo.toml) |
+| WezTerm | Verified | WezTerm is MIT-licensed. Bundled fonts and icon assets retain their own licences, including OFL 1.1. [LICENSE](https://github.com/wez/wezterm/blob/main/LICENSE.md) |
+| Nushell | Verified | Nushell is MIT-licensed; its official book documents the structured-data shell and supported workflows. [LICENSE](https://github.com/nushell/nushell/blob/main/LICENSE) · [Book](https://www.nushell.sh/book/) |
+| fzf | Verified | fzf is MIT-licensed and is a general-purpose command-line fuzzy finder. [LICENSE](https://github.com/junegunn/fzf/blob/master/LICENSE) · [Project](https://github.com/junegunn/fzf) |
+| Windows Terminal | Verified | Windows Terminal is MIT-licensed and is a Windows-specific terminal host. [LICENSE](https://github.com/microsoft/terminal/blob/main/LICENSE) · [Docs](https://learn.microsoft.com/en-us/windows/terminal/) |
+| OWASP ZAP | Verified | ZAP is Apache-2.0 licensed; its legal notice lists separate licences for bundled third-party components. [Legal notice](https://github.com/zaproxy/zaproxy/blob/main/LEGALNOTICE.md) · [Docs](https://www.zaproxy.org/docs/) |
+| Trivy | Verified | Trivy is Apache-2.0 licensed and scans vulnerabilities, misconfigurations, secrets, and SBOMs across containers, repositories, and cloud environments. [Repository](https://github.com/aquasecurity/trivy) · [Docs](https://trivy.dev/latest/) |
 | Jenkins | Verified | Jenkins is MIT-licensed and is an automation server that can be self-hosted. [LICENSE](https://github.com/jenkinsci/jenkins/blob/master/LICENSE.txt) · [Documentation](https://www.jenkins.io/doc/) |
 | Woodpecker CI | Verified | The server/agent software is Apache-2.0; project documentation is separately licensed CC BY-SA 4.0. [Software licence](https://github.com/woodpecker-ci/woodpecker/blob/main/LICENSE) · [Docs licence](https://github.com/woodpecker-ci/woodpecker/blob/main/docs/LICENSE) |
 | DBeaver Community | Verified | DBeaver Community is Apache-2.0 licensed and described by its maintainers as a free multi-platform database tool. [Repository](https://github.com/dbeaver/dbeaver) · [Documentation](https://dbeaver.com/docs/dbeaver/) |
@@ -70,4 +78,4 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 
 ## Remaining work
 
-The 55 pending entries still need source checks. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.
+The 47 pending entries still need source checks. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.

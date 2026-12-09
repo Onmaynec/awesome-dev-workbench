@@ -5,7 +5,7 @@ All notable catalogue and project changes are documented here.
 ## [Unreleased]
 
 ### Audit
-- Expanded source-backed verification to 38 entries; 1 additional entry is flagged for follow-up and 55 remain pending.
+- Expanded source-backed verification to 46 entries; 1 additional entry is flagged for follow-up and 47 remain pending.
 - Verified core language runtimes, package managers, build tools, code-quality tools, API/database clients, CI servers, Semgrep CE, and Kubernetes.
 
 ### Changed

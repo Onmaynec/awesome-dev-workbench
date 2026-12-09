@@ -2842,10 +2842,16 @@
         "configuration"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://getsops.io/",
+          "https://getsops.io/docs/",
+          "https://github.com/getsops/sops/blob/main/LICENSE",
+          "https://github.com/getsops/sops/blob/main/README.rst"
+        ]
+      },
+      "documentation": "https://getsops.io/docs/"
     },
     {
       "id": "owasp-zap",
@@ -2872,10 +2878,16 @@
         "dast"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://www.zaproxy.org/",
+          "https://www.zaproxy.org/docs/",
+          "https://github.com/zaproxy/zaproxy/blob/main/LEGALNOTICE.md"
+        ]
+      },
+      "documentation": "https://www.zaproxy.org/docs/",
+      "notes": "The ZAP application is Apache-2.0; bundled third-party libraries retain their own licence notices."
     },
     {
       "id": "trivy",
@@ -2902,10 +2914,15 @@
         "containers"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://trivy.dev/",
+          "https://trivy.dev/latest/",
+          "https://github.com/aquasecurity/trivy"
+        ]
+      },
+      "documentation": "https://trivy.dev/latest/"
     },
     {
       "id": "fzf",
@@ -2932,10 +2949,14 @@
         "productivity"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://junegunn.github.io/fzf/",
+          "https://github.com/junegunn/fzf/blob/master/LICENSE"
+        ]
+      },
+      "documentation": "https://junegunn.github.io/fzf/"
     },
     {
       "id": "nushell",
@@ -2962,10 +2983,15 @@
         "data"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://www.nushell.sh/",
+          "https://www.nushell.sh/book/",
+          "https://github.com/nushell/nushell/blob/main/LICENSE"
+        ]
+      },
+      "documentation": "https://www.nushell.sh/book/"
     },
     {
       "id": "ripgrep",
@@ -2992,10 +3018,16 @@
         "text"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/BurntSushi/ripgrep",
+          "https://github.com/BurntSushi/ripgrep/blob/master/FAQ.md",
+          "https://github.com/BurntSushi/ripgrep/blob/master/Cargo.toml"
+        ]
+      },
+      "documentation": "https://github.com/BurntSushi/ripgrep#installation",
+      "notes": "Dual-licensed under MIT or the Unlicense. The project README confirms first-class Windows, macOS, and Linux support."
     },
     {
       "id": "starship",
@@ -3052,10 +3084,15 @@
         "lua"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://wezterm.org/",
+          "https://github.com/wez/wezterm/blob/main/LICENSE.md"
+        ]
+      },
+      "documentation": "https://wezterm.org/",
+      "notes": "The application is MIT-licensed. Bundled fonts and icon assets have their own licences, including OFL 1.1."
     },
     {
       "id": "windows-terminal",
@@ -3080,10 +3117,14 @@
         "shell"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://learn.microsoft.com/en-us/windows/terminal/",
+          "https://github.com/microsoft/terminal/blob/main/LICENSE"
+        ]
+      },
+      "documentation": "https://learn.microsoft.com/en-us/windows/terminal/"
     },
     {
       "id": "k6",
