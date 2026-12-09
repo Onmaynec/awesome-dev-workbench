@@ -5,7 +5,8 @@ All notable catalogue and project changes are documented here.
 ## [Unreleased]
 
 ### Audit
-- Expanded source-backed verification to 79 entries; 4 additional entries are flagged for follow-up and 11 remain pending.
+- Completed source-backed first-pass review of all 94 entries: 89 verified, 5 flagged for follow-up, and 0 pending.
+- Corrected devenv's Apache-2.0 licence, Grafana's AGPL-3.0-only designation, and clarified roadmap.sh content redistribution restrictions.
 - Clarified Coolify's free self-hosted versus paid cloud offerings, GitHub Codespaces' personal quotas, and the separate code/specification licences for Development Containers.
 - Corrected Valgrind's software licence and platform coverage; clarified Podman's Windows/macOS VM requirement and the usage-based billing boundaries for GitHub Actions.
 - Corrected GitButler's Fair Source licence, clarified Neovim's Vim-derived licence exceptions, and added current pricing/usage notes for Cline and Postman.

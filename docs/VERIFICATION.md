@@ -8,9 +8,9 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 79 |
-| Needs review | 4 |
-| Pending | 11 |
+| Verified | 89 |
+| Needs review | 5 |
+| Pending | 0 |
 | **Total** | **94** |
 
 The machine-readable status and source URLs are stored on each entry in [`data/catalog.json`](../data/catalog.json). The validator enforces that reviewed entries include a date and at least one HTTPS source.
@@ -31,6 +31,17 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 | Testcontainers | Verified | Testcontainers is a family of language-specific libraries rather than one repository. For example, the Java implementation is MIT and the Python implementation is Apache-2.0; a Docker-API-compatible runtime is required. [Language support](https://testcontainers.com/getting-started/) · [Java licence](https://github.com/testcontainers/testcontainers-java/blob/main/LICENSE) · [Python licence](https://github.com/testcontainers/testcontainers-python/blob/main/LICENSE.txt) |
 | OpenTelemetry | Verified | OpenTelemetry is a multi-repository ecosystem. The catalogue now links to the specification repository rather than implying that the Collector repository represents the entire project. [Documentation](https://opentelemetry.io/docs/) · [Specification repository](https://github.com/open-telemetry/opentelemetry-specification) |
 | The Odin Project | Verified | The curriculum repository is CC BY-NC-SA 4.0; the main website source code is MIT. The curriculum cannot be reused commercially without permission. [FAQ](https://www.theodinproject.com/faq) · [Curriculum licence](https://github.com/TheOdinProject/curriculum/blob/main/license.md) |
+| Sourcegraph | Verified | Sourcegraph OSS core is Apache-2.0; some enterprise features and container images use the Sourcegraph Enterprise licence. Private code search and self-hosted deployment depend on plan/edition. [Code Search](https://sourcegraph.com/docs/code-search) · [Licensing](https://github.com/sourcegraph/handbook/blob/main/content/departments/product/process/gtm/licensing.md) |
+| devenv | Verified | The current devenv repository is Apache-2.0 licensed, not MIT. It is Nix-based and documents native Linux and macOS targets. [Repository](https://github.com/cachix/devenv) · [LICENSE](https://github.com/cachix/devenv/blob/main/LICENSE) |
+| roadmap.sh | Verified | The website source code is MIT-licensed, but the official About page explicitly says roadmap content may not be redistributed. Link to the resource; do not copy its roadmaps into this catalogue. [About](https://roadmap.sh/about/) · [Source repository](https://github.com/kamranahmedse/developer-roadmap) |
+| Grafana | Verified | The default Grafana OSS project licence is AGPL-3.0-only, with explicit Apache-2.0 and upstream-licence exceptions for some directories. Grafana Enterprise and Grafana Cloud are separate commercial offerings. [LICENSING](https://github.com/grafana/grafana/blob/main/LICENSING.md) · [Docs](https://grafana.com/docs/grafana/latest/) |
+| Jaeger | Verified | Jaeger is Apache-2.0 licensed and is a CNCF distributed-tracing project made up of multiple components and instrumentation libraries. [LICENSE](https://github.com/jaegertracing/jaeger/blob/main/LICENSE) · [Docs](https://www.jaegertracing.io/docs/latest/) |
+| Prometheus | Verified | Prometheus is Apache-2.0 licensed. The project publishes precompiled binaries for supported components and container images; host/platform support differs by component. [LICENSE](https://github.com/prometheus/prometheus/blob/main/LICENSE) · [Installation](https://prometheus.io/docs/prometheus/latest/installation/) |
+| Gitleaks | Needs review | The maintainer describes Gitleaks as feature-complete: no new features are planned, and future releases are intended to be security patches while development focus moves to Betterleaks. [Repository](https://github.com/gitleaks/gitleaks) · [Maintainer note](https://github.com/gitleaks/gitleaks/blob/master/README.md) |
+| Starship | Verified | Starship is ISC-licensed and supports Windows, Linux, macOS, Android via Termux, and additional BSD platforms. [LICENSE](https://github.com/starship/starship/blob/master/LICENSE) · [Install guide](https://starship.rs/guide/) |
+| Playwright | Verified | Playwright is Apache-2.0 licensed and supports Chromium, WebKit, and Firefox on Windows, Linux, and macOS. Current requirements include Node.js 22/24/26, Windows 11/Server 2019+, macOS 14+, and Debian/Ubuntu 22.04+. [Install and system requirements](https://playwright.dev/docs/intro) · [LICENSE](https://github.com/microsoft/playwright/blob/main/LICENSE) |
+| pytest | Verified | pytest is MIT-licensed, requires Python 3.10 or newer, and declares support for Windows, macOS, and POSIX/Unix. [LICENSE](https://github.com/pytest-dev/pytest/blob/main/LICENSE) · [Package metadata](https://github.com/pytest-dev/pytest/blob/main/pyproject.toml) |
+| Vitest | Verified | Vitest is MIT-licensed and currently requires Vite 6.4 or newer and Node.js 22.12 or newer. [LICENSE](https://github.com/vitest-dev/vitest/blob/main/LICENSE) · [Getting started](https://vitest.dev/guide/) |
 | Coolify | Verified | Self-hosted Coolify is free with all features; Coolify Cloud is a paid managed control-plane service. Applications still run on servers supplied by the user. [Pricing](https://coolify.io/pricing) · [Self-hosting](https://coolify.io/docs/start-with-self-hosted) |
 | Dokku | Verified | Dokku is MIT-licensed and targets supported Linux server distributions such as Ubuntu and Debian. [LICENSE](https://github.com/dokku/dokku/blob/master/LICENSE) · [Install guide](https://dokku.com/docs/getting-started/installation/) |
 | Fly.io | Verified | Fly.io offers a limited free allowance and pay-as-you-go billing for compute, storage, and networking; rates depend on region and resource configuration. [Pricing](https://fly.io/pricing/) · [Resource billing](https://www.fly.io/docs/about/pricing/) |
@@ -114,4 +125,4 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 
 ## Remaining work
 
-The 11 pending entries still need source checks. Follow-up decisions remain open for Continue, DevDocs, GitButler, and Cursor. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.
+All 94 entries now have a recorded audit outcome. Five entries are explicitly flagged for follow-up: Continue, DevDocs, GitButler, Cursor, and Gitleaks. Follow-up decisions remain open for Continue, DevDocs, GitButler, and Cursor. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.

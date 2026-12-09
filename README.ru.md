@@ -31,7 +31,7 @@ Awesome Dev Workbench помогает находить надёжные инс�
 
 **94 инструментов · 22 категорий**
 
-**Проверка:** 79 проверено · 4 требуют внимания · 11 ожидают проверки
+**Проверка:** 89 проверено · 5 требуют внимания · 0 ожидают проверки
 
 | Категория | Инструменты |
 | --- | ---: |
@@ -87,7 +87,7 @@ Awesome Dev Workbench помогает находить надёжные инс�
 - **fzf** — Универсальный нечёткий поиск в командной строке по файлам, истории, процессам и произвольным спискам. ([Сайт](https://junegunn.github.io/fzf/) · [Исходный код](https://github.com/junegunn/fzf); `free` · `MIT`)
 - **Nushell** — Современная командная оболочка со структурированными конвейерами данных и единообразной моделью команд. ([Сайт](https://www.nushell.sh/) · [Исходный код](https://github.com/nushell/nushell); `free` · `MIT`)
 - **ripgrep** — Быстрый рекурсивный поиск по тексту с поддержкой ignore-файлов, удобный для больших репозиториев. ([Сайт](https://github.com/BurntSushi/ripgrep) · [Исходный код](https://github.com/BurntSushi/ripgrep); `free` · `Unlicense OR MIT`) — Dual-licensed under MIT or the Unlicense. The project README confirms first-class Windows, macOS, and Linux support.
-- **Starship** — Быстрый настраиваемый prompt для разных командных оболочек и операционных систем. ([Сайт](https://starship.rs/) · [Исходный код](https://github.com/starship/starship); `free` · `ISC`)
+- **Starship** — Быстрый настраиваемый prompt для разных командных оболочек и операционных систем. ([Сайт](https://starship.rs/) · [Исходный код](https://github.com/starship/starship); `free` · `ISC`) — Starship supports Windows, Linux, macOS, Android via Termux, and additional BSD platforms; the catalogue's platform list includes the main documented desktop/mobile targets.
 - **WezTerm** — Кроссплатформенный терминал с GPU-ускорением, мультиплексированием и настройкой на Lua. ([Сайт](https://wezterm.org/) · [Исходный код](https://github.com/wez/wezterm); `free` · `MIT`) — The application is MIT-licensed. Bundled fonts and icon assets have their own licences, including OFL 1.1.
 - **Windows Terminal** — Современный терминал для командных оболочек и CLI-приложений в Windows. ([Сайт](https://learn.microsoft.com/en-us/windows/terminal/) · [Исходный код](https://github.com/microsoft/terminal); `free` · `MIT`)
 
@@ -108,7 +108,7 @@ Awesome Dev Workbench помогает находить надёжные инс�
 
 - **ast-grep** — Инструмент структурного поиска и переписывания кода, который учитывает синтаксис, а не только текст. ([Сайт](https://ast-grep.github.io/) · [Исходный код](https://github.com/ast-grep/ast-grep); `free` · `MIT`)
 - **OpenGrok** — Движок поиска и перекрёстных ссылок по исходному коду для изучения больших репозиториев. ([Сайт](https://github.com/oracle/opengrok) · [Исходный код](https://github.com/oracle/opengrok); `free` · `CDDL-1.0`) — The distribution is CDDL-1.0 by default; individual files may carry explicit exceptions or additional third-party notices.
-- **Sourcegraph** — Платформа code intelligence для поиска, изучения и навигации по большим кодовым базам. ([Сайт](https://sourcegraph.com/) · [Исходный код](https://github.com/sourcegraph/sourcegraph); `varies` · `Edition-dependent`) — Capabilities and deployment options vary by product edition.
+- **Sourcegraph** — Платформа code intelligence для поиска, изучения и навигации по большим кодовым базам. ([Сайт](https://sourcegraph.com/) · [Исходный код](https://github.com/sourcegraph/sourcegraph); `varies` · `Edition-dependent`) — Sourcegraph OSS core is Apache-2.0; some enterprise features and container images use the Sourcegraph Enterprise licence. Private code search and self-hosted deployment depend on plan/edition.
 
 <a id="languages-runtimes"></a>
 ### Языки и среды выполнения
@@ -160,10 +160,10 @@ Awesome Dev Workbench помогает находить надёжные инс�
 Тестовые фреймворки, автоматизация браузера, интеграционное и нагрузочное тестирование.
 
 - **Grafana k6** — Инструмент нагрузочного тестирования для проверки производительности API и сервисов. ([Сайт](https://k6.io/) · [Исходный код](https://github.com/grafana/k6); `free` · `AGPL-3.0`) — The open-source k6 CLI is AGPL-3.0. Grafana Cloud k6 is a separate hosted service with its own commercial terms.
-- **Playwright** — Фреймворк автоматизации браузера для надёжного end-to-end тестирования в основных браузерных движках. ([Сайт](https://playwright.dev/) · [Исходный код](https://github.com/microsoft/playwright); `free` · `Apache-2.0`)
-- **pytest** — Зрелый тестовый фреймворк Python с выразительными проверками и большой экосистемой плагинов. ([Сайт](https://pytest.org/) · [Исходный код](https://github.com/pytest-dev/pytest); `free` · `MIT`)
+- **Playwright** — Фреймворк автоматизации браузера для надёжного end-to-end тестирования в основных браузерных движках. ([Сайт](https://playwright.dev/) · [Исходный код](https://github.com/microsoft/playwright); `free` · `Apache-2.0`) — Current Playwright Test requirements include Node.js 22/24/26, Windows 11 or Windows Server 2019+, macOS 14+, and Debian/Ubuntu 22.04+; browser binaries and system dependencies are installed separately.
+- **pytest** — Зрелый тестовый фреймворк Python с выразительными проверками и большой экосистемой плагинов. ([Сайт](https://pytest.org/) · [Исходный код](https://github.com/pytest-dev/pytest); `free` · `MIT`) — The current pytest package requires Python 3.10 or newer and declares support for Windows, macOS, and POSIX/Unix systems.
 - **Testcontainers** — Библиотеки для запуска настоящих зависимостей — баз данных и брокеров — во временных контейнерах во время тестов. ([Сайт](https://testcontainers.com/); `free` · `Multiple (language-specific implementations have separate licences)`) — Testcontainers is a family of language-specific libraries, not one single repository; for example, the Java implementation uses MIT and the Python implementation uses Apache-2.0. A Docker-API-compatible container runtime is required.
-- **Vitest** — Тестовый фреймворк для Vite с быстрым выполнением и знакомым API, совместимым с Jest. ([Сайт](https://vitest.dev/) · [Исходный код](https://github.com/vitest-dev/vitest); `free` · `MIT`)
+- **Vitest** — Тестовый фреймворк для Vite с быстрым выполнением и знакомым API, совместимым с Jest. ([Сайт](https://vitest.dev/) · [Исходный код](https://github.com/vitest-dev/vitest); `free` · `MIT`) — Current Vitest requires Vite 6.4 or newer and Node.js 22.12 or newer. It can also run in browser environments through supported browser-mode integrations.
 
 <a id="debugging-profiling"></a>
 ### Отладка и профилирование
@@ -209,7 +209,7 @@ API-клиенты, редакторы схем и инструменты про
 Воспроизводимые окружения, dev-контейнеры и облачные рабочие пространства.
 
 - **Development Containers** — Открытая спецификация и инструменты для описания воспроизводимых сред разработки в контейнерах. ([Сайт](https://containers.dev/) · [Исходный код](https://github.com/devcontainers/spec); `free` · `MIT (code) / CC-BY-4.0 (specification content)`) — The specification repository uses CC BY 4.0 for spec content and MIT for code. The Dev Container Specification is distinct from individual tools and reference implementations.
-- **devenv** — Инструмент для создания воспроизводимых окружений разработчика на базе Nix. ([Сайт](https://devenv.sh/) · [Исходный код](https://github.com/cachix/devenv); `free` · `MIT`)
+- **devenv** — Инструмент для создания воспроизводимых окружений разработчика на базе Nix. ([Сайт](https://devenv.sh/) · [Исходный код](https://github.com/cachix/devenv); `free` · `Apache-2.0`) — The current devenv repository is Apache-2.0 licensed. It is Nix-based and the documented native development targets are Linux and macOS.
 - **GitHub Codespaces** — Облачные среды разработки, конфигурируемые непосредственно из репозитория. ([Сайт](https://github.com/features/codespaces); `usage-based` · `Proprietary`) — Personal GitHub accounts include a monthly compute/storage quota. Organization and Enterprise accounts do not receive the same personal free allowance; usage beyond included quotas is billed.
 - **Nix** — Воспроизводимый менеджер пакетов и система сборки для декларативных окружений разработки. ([Сайт](https://nixos.org/) · [Исходный код](https://github.com/NixOS/nix); `free` · `LGPL-2.1-or-later`)
 
@@ -238,17 +238,17 @@ API-клиенты, редакторы схем и инструменты про
 
 Метрики, логи, трейсы, дашборды и наблюдаемость распределённых систем.
 
-- **Grafana** — Платформа наблюдаемости и визуализации для дашбордов, метрик, логов и трейсов. ([Сайт](https://grafana.com/) · [Исходный код](https://github.com/grafana/grafana); `open-core` · `AGPL-3.0`)
-- **Jaeger** — Платформа распределённой трассировки для мониторинга и диагностики микросервисов. ([Сайт](https://www.jaegertracing.io/) · [Исходный код](https://github.com/jaegertracing/jaeger); `free` · `Apache-2.0`)
+- **Grafana** — Платформа наблюдаемости и визуализации для дашбордов, метрик, логов и трейсов. ([Сайт](https://grafana.com/) · [Исходный код](https://github.com/grafana/grafana); `open-core` · `AGPL-3.0-only`) — The default Grafana OSS project licence is AGPL-3.0-only, with explicit Apache-2.0 and upstream-licence exceptions for some directories. Grafana Enterprise and Grafana Cloud are separate commercial offerings.
+- **Jaeger** — Платформа распределённой трассировки для мониторинга и диагностики микросервисов. ([Сайт](https://www.jaegertracing.io/) · [Исходный код](https://github.com/jaegertracing/jaeger); `free` · `Apache-2.0`) — Jaeger is a CNCF distributed-tracing project made up of multiple components and instrumentation libraries; individual language SDKs are maintained separately.
 - **OpenTelemetry** — Независимая от поставщиков спецификация и экосистема API, SDK и инструментов для создания и сбора телеметрии. ([Сайт](https://opentelemetry.io/) · [Исходный код](https://github.com/open-telemetry/opentelemetry-specification); `free` · `Apache-2.0 (specification; check the selected implementation's repository)`) — OpenTelemetry is a multi-repository ecosystem. The linked repository contains the specification; SDKs, collectors, and language implementations are maintained separately.
-- **Prometheus** — Открытая система мониторинга и time-series база данных с мощным языком запросов. ([Сайт](https://prometheus.io/) · [Исходный код](https://github.com/prometheus/prometheus); `free` · `Apache-2.0`)
+- **Prometheus** — Открытая система мониторинга и time-series база данных с мощным языком запросов. ([Сайт](https://prometheus.io/) · [Исходный код](https://github.com/prometheus/prometheus); `free` · `Apache-2.0`) — The official project publishes precompiled binaries for supported components and container images; the supported host/platform matrix differs by component.
 
 <a id="security-secrets"></a>
 ### Безопасность и секреты
 
 Поиск уязвимостей и секретов, безопасность приложений и хранение секретов.
 
-- **Gitleaks** — Инструмент поиска захардкоженных секретов в Git-репозиториях и рабочих каталогах. ([Сайт](https://gitleaks.io/) · [Исходный код](https://github.com/gitleaks/gitleaks); `free` · `MIT`)
+- **Gitleaks** — Инструмент поиска захардкоженных секретов в Git-репозиториях и рабочих каталогах. ([Сайт](https://gitleaks.io/) · [Исходный код](https://github.com/gitleaks/gitleaks); `free` · `MIT`) — The maintainer describes Gitleaks as feature-complete: no new features are planned, and future releases are intended to be security patches while development focus moves to Betterleaks. Keep under review for long-term maintenance.
 - **Mozilla SOPS** — Редактор зашифрованных файлов с поддержкой структурированных конфигураций и нескольких систем управления ключами. ([Сайт](https://getsops.io/) · [Исходный код](https://github.com/getsops/sops); `free` · `MPL-2.0`)
 - **OWASP ZAP** — Открытый сканер безопасности web-приложений для поиска распространённых уязвимостей. ([Сайт](https://www.zaproxy.org/) · [Исходный код](https://github.com/zaproxy/zaproxy); `free` · `Apache-2.0`) — The ZAP application is Apache-2.0; bundled third-party libraries retain their own licence notices.
 - **Trivy** — Сканер уязвимостей и конфигураций для контейнеров, файловых систем, репозиториев и облачных окружений. ([Сайт](https://trivy.dev/) · [Исходный код](https://github.com/aquasecurity/trivy); `free` · `Apache-2.0`)
@@ -281,7 +281,7 @@ API-клиенты, редакторы схем и инструменты про
 - **DevDocs** — Быстрый поисковый справочник, объединяющий документацию по множеству технологий разработки. ([Сайт](https://devdocs.io/) · [Исходный код](https://github.com/freeCodeCamp/devdocs); `free` · `MPL-2.0`) — The DevDocs repository is MPL-2.0, not MIT. Its maintainers currently state that they are searching for additional maintainers, so long-term maintenance needs follow-up.
 - **Exercism** — Платформа практики с задачами по программированию, автоматической обратной связью и возможностью наставничества. ([Сайт](https://exercism.org/) · [Исходный код](https://github.com/exercism/website); `free` · `Multiple (platform code and exercise content have separate terms)`) — Exercism uses several licences: platform repositories include MIT and AGPL-3.0; exercise content is mainly MIT; user-submitted solutions and mentor feedback are distributed under CC BY-NC-SA 4.0.
 - **MDN Web Docs** — Подробный справочник по web-технологиям, API браузеров, HTML, CSS и JavaScript. ([Сайт](https://developer.mozilla.org/) · [Исходный код](https://github.com/mdn/content); `free` · `CC-BY-SA-2.5 (content; code samples may differ)`) — MDN article content is CC BY-SA 2.5. Code samples added on or after 2010-08-20 are dedicated to CC0; older samples may use MIT.
-- **roadmap.sh** — Создаваемые сообществом дорожные карты и руководства, помогающие изучать направления и технологии разработки. ([Сайт](https://roadmap.sh/) · [Исходный код](https://github.com/kamranahmedse/developer-roadmap); `free` · `MIT`)
+- **roadmap.sh** — Создаваемые сообществом дорожные карты и руководства, помогающие изучать направления и технологии разработки. ([Сайт](https://roadmap.sh/) · [Исходный код](https://github.com/kamranahmedse/developer-roadmap); `free` · `MIT (website source code; roadmap content is not redistributable)`) — The website source code is MIT-licensed, but the official About page explicitly says roadmap content may not be redistributed. Link to the resource; do not copy its roadmaps into this catalogue.
 - **The Odin Project** — Бесплатная открытая программа изучения full-stack web-разработки через проекты и практические задания. ([Сайт](https://www.theodinproject.com/) · [Исходный код](https://github.com/TheOdinProject/curriculum); `free` · `CC-BY-NC-SA-4.0 (curriculum; main website code is MIT)`) — The linked curriculum repository is licensed CC BY-NC-SA 4.0; the main website source code is MIT. Curriculum content is restricted from commercial reuse without permission.
 <!-- CATALOG:END -->
 

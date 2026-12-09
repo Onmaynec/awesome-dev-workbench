@@ -1154,12 +1154,18 @@
         "code-intelligence",
         "enterprise"
       ],
-      "notes": "Capabilities and deployment options vary by product edition.",
+      "notes": "Sourcegraph OSS core is Apache-2.0; some enterprise features and container images use the Sourcegraph Enterprise licence. Private code search and self-hosted deployment depend on plan/edition.",
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://sourcegraph.com/docs/code-search",
+          "https://sourcegraph.com/docs/self-hosted",
+          "https://github.com/sourcegraph/handbook/blob/main/content/departments/product/process/gtm/licensing.md",
+          "https://github.com/sourcegraph/handbook/blob/main/content/departments/engineering/dev/process/licenses.md"
+        ]
+      },
+      "documentation": "https://sourcegraph.com/docs/code-search"
     },
     {
       "id": "docker-engine",
@@ -1839,7 +1845,7 @@
         "macos"
       ],
       "pricing": "free",
-      "license": "MIT",
+      "license": "Apache-2.0",
       "deployment": "local",
       "tags": [
         "nix",
@@ -1847,10 +1853,16 @@
         "reproducibility"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://devenv.sh/",
+          "https://github.com/cachix/devenv",
+          "https://github.com/cachix/devenv/blob/main/LICENSE"
+        ]
+      },
+      "documentation": "https://devenv.sh/",
+      "notes": "The current devenv repository is Apache-2.0 licensed. It is Nix-based and the documented native development targets are Linux and macOS."
     },
     {
       "id": "codespaces",
@@ -2674,7 +2686,7 @@
         "web"
       ],
       "pricing": "free",
-      "license": "MIT",
+      "license": "MIT (website source code; roadmap content is not redistributable)",
       "deployment": "n/a",
       "tags": [
         "learning",
@@ -2682,10 +2694,16 @@
         "career"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://roadmap.sh/",
+          "https://roadmap.sh/about/",
+          "https://github.com/kamranahmedse/developer-roadmap"
+        ]
+      },
+      "documentation": "https://roadmap.sh/about/",
+      "notes": "The website source code is MIT-licensed, but the official About page explicitly says roadmap content may not be redistributed. Link to the resource; do not copy its roadmaps into this catalogue."
     },
     {
       "id": "odin-project",
@@ -2739,7 +2757,7 @@
         "web"
       ],
       "pricing": "open-core",
-      "license": "AGPL-3.0",
+      "license": "AGPL-3.0-only",
       "deployment": "hybrid",
       "tags": [
         "observability",
@@ -2747,10 +2765,16 @@
         "metrics"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://grafana.com/docs/grafana/latest/",
+          "https://github.com/grafana/grafana/blob/main/LICENSE",
+          "https://github.com/grafana/grafana/blob/main/LICENSING.md"
+        ]
+      },
+      "documentation": "https://grafana.com/docs/grafana/latest/",
+      "notes": "The default Grafana OSS project licence is AGPL-3.0-only, with explicit Apache-2.0 and upstream-licence exceptions for some directories. Grafana Enterprise and Grafana Cloud are separate commercial offerings."
     },
     {
       "id": "jaeger",
@@ -2775,10 +2799,16 @@
         "observability"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://www.jaegertracing.io/docs/latest/",
+          "https://github.com/jaegertracing/jaeger/blob/main/LICENSE",
+          "https://github.com/jaegertracing/jaeger/blob/main/README.md"
+        ]
+      },
+      "documentation": "https://www.jaegertracing.io/docs/latest/",
+      "notes": "Jaeger is a CNCF distributed-tracing project made up of multiple components and instrumentation libraries; individual language SDKs are maintained separately."
     },
     {
       "id": "opentelemetry",
@@ -2840,10 +2870,16 @@
         "alerting"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://prometheus.io/docs/prometheus/latest/installation/",
+          "https://github.com/prometheus/prometheus/blob/main/LICENSE",
+          "https://prometheus.io/docs/prometheus/latest/getting_started/"
+        ]
+      },
+      "documentation": "https://prometheus.io/docs/prometheus/latest/installation/",
+      "notes": "The official project publishes precompiled binaries for supported components and container images; the supported host/platform matrix differs by component."
     },
     {
       "id": "mise",
@@ -3011,10 +3047,16 @@
         "git"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://gitleaks.io/",
+          "https://github.com/gitleaks/gitleaks",
+          "https://github.com/gitleaks/gitleaks/blob/master/README.md"
+        ]
+      },
+      "documentation": "https://github.com/gitleaks/gitleaks",
+      "notes": "The maintainer describes Gitleaks as feature-complete: no new features are planned, and future releases are intended to be security patches while development focus moves to Betterleaks. Keep under review for long-term maintenance."
     },
     {
       "id": "sops",
@@ -3242,7 +3284,8 @@
       "platforms": [
         "windows",
         "linux",
-        "macos"
+        "macos",
+        "android"
       ],
       "pricing": "free",
       "license": "ISC",
@@ -3253,10 +3296,16 @@
         "customization"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://starship.rs/guide/",
+          "https://github.com/starship/starship/blob/master/LICENSE",
+          "https://starship.rs/installing/"
+        ]
+      },
+      "documentation": "https://starship.rs/guide/",
+      "notes": "Starship supports Windows, Linux, macOS, Android via Termux, and additional BSD platforms; the catalogue's platform list includes the main documented desktop/mobile targets."
     },
     {
       "id": "wezterm",
@@ -3386,10 +3435,16 @@
         "automation"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://playwright.dev/docs/intro",
+          "https://github.com/microsoft/playwright/blob/main/LICENSE",
+          "https://playwright.dev/docs/intro#system-requirements"
+        ]
+      },
+      "documentation": "https://playwright.dev/docs/intro",
+      "notes": "Current Playwright Test requirements include Node.js 22/24/26, Windows 11 or Windows Server 2019+, macOS 14+, and Debian/Ubuntu 22.04+; browser binaries and system dependencies are installed separately."
     },
     {
       "id": "pytest",
@@ -3414,10 +3469,16 @@
         "automation"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://docs.pytest.org/en/stable/",
+          "https://github.com/pytest-dev/pytest/blob/main/LICENSE",
+          "https://github.com/pytest-dev/pytest/blob/main/pyproject.toml"
+        ]
+      },
+      "documentation": "https://docs.pytest.org/en/stable/",
+      "notes": "The current pytest package requires Python 3.10 or newer and declares support for Windows, macOS, and POSIX/Unix systems."
     },
     {
       "id": "testcontainers",
@@ -3481,10 +3542,16 @@
         "typescript"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://vitest.dev/guide/",
+          "https://github.com/vitest-dev/vitest/blob/main/LICENSE",
+          "https://github.com/vitest-dev/vitest/blob/main/packages/vitest/LICENSE.md"
+        ]
+      },
+      "documentation": "https://vitest.dev/guide/",
+      "notes": "Current Vitest requires Vite 6.4 or newer and Node.js 22.12 or newer. It can also run in browser environments through supported browser-mode integrations."
     }
   ]
 }
