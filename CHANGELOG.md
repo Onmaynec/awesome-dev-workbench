@@ -4,6 +4,10 @@ All notable catalogue and project changes are documented here.
 
 ## [Unreleased]
 
+### Audit
+- Expanded source-backed verification to 20 entries; 1 additional entry is flagged for follow-up and 73 remain pending.
+- Verified core language runtimes and package managers, including Rust, Go, Python, Bun, Deno, uv, Poetry, pnpm, and mise.
+
 ### Changed
 - Added explicit per-entry audit status and official source tracking.
 - Corrected the Nix licence identifier, The Odin Project curriculum licence, and GitHub CLI deployment classification.

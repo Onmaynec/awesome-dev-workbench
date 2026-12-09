@@ -31,7 +31,7 @@ The full catalogue below is generated from [data/catalog.json](data/catalog.json
 
 **94 tools · 22 categories**
 
-**Audit:** 11 verified · 1 needs review · 82 pending
+**Audit:** 20 verified · 1 needs review · 73 pending
 
 | Category | Tools |
 | --- | ---: |
@@ -115,7 +115,7 @@ Tools for searching large codebases and navigating syntax-aware code structures.
 
 Programming languages, interpreters, virtual machines, and runtime environments.
 
-- **Bun** — A JavaScript and TypeScript runtime with an integrated package manager, test runner, and bundler. ([Website](https://bun.sh/) · [Source](https://github.com/oven-sh/bun); `free` · `MIT`)
+- **Bun** — A JavaScript and TypeScript runtime with an integrated package manager, test runner, and bundler. ([Website](https://bun.sh/) · [Source](https://github.com/oven-sh/bun); `free` · `MIT`) — Bun itself is MIT-licensed. Bundled components and third-party libraries retain their own licences; see the upstream licence inventory.
 - **Deno** — A JavaScript, TypeScript, and WebAssembly runtime with built-in tooling and secure defaults. ([Website](https://deno.com/) · [Source](https://github.com/denoland/deno); `free` · `MIT`)
 - **Go** — A compiled language with a simple toolchain and built-in support for concurrency and networking. ([Website](https://go.dev/) · [Source](https://github.com/golang/go); `free` · `BSD-3-Clause`)
 - **Node.js** — A JavaScript runtime for building servers, command-line tools, and developer applications. ([Website](https://nodejs.org/) · [Source](https://github.com/nodejs/node); `free` · `MIT`)
@@ -128,9 +128,9 @@ Programming languages, interpreters, virtual machines, and runtime environments.
 Package managers, dependency tools, and language or runtime version managers.
 
 - **mise** — A polyglot tool version manager for runtimes, CLIs, and project-specific development tools. ([Website](https://mise.jdx.dev/) · [Source](https://github.com/jdx/mise); `free` · `MIT`)
-- **pnpm** — A fast disk-space-efficient package manager for JavaScript and TypeScript projects. ([Website](https://pnpm.io/) · [Source](https://github.com/pnpm/pnpm); `free` · `MIT`)
+- **pnpm** — A fast disk-space-efficient package manager for JavaScript and TypeScript projects. ([Website](https://pnpm.io/) · [Source](https://github.com/pnpm/pnpm); `free` · `MIT`) — The pnpm package manager is MIT-licensed. The separate pnpr subproject in the monorepo has its own PolyForm Shield terms.
 - **Poetry** — A Python dependency manager and packaging tool for reproducible project environments. ([Website](https://python-poetry.org/) · [Source](https://github.com/python-poetry/poetry); `free` · `MIT`)
-- **uv** — A fast Python package and project manager with dependency resolution and Python version management. ([Website](https://docs.astral.sh/uv/) · [Source](https://github.com/astral-sh/uv); `free` · `Apache-2.0 OR MIT`)
+- **uv** — A fast Python package and project manager with dependency resolution and Python version management. ([Website](https://docs.astral.sh/uv/) · [Source](https://github.com/astral-sh/uv); `free` · `MIT OR Apache-2.0`)
 
 <a id="build-systems"></a>
 ### Build Systems & Bundlers

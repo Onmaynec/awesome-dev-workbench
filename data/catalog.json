@@ -2093,10 +2093,16 @@
         "runtime"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://bun.sh/",
+          "https://bun.sh/docs",
+          "https://github.com/oven-sh/bun/blob/main/LICENSE.md"
+        ]
+      },
+      "documentation": "https://bun.sh/docs",
+      "notes": "Bun itself is MIT-licensed. Bundled components and third-party libraries retain their own licences; see the upstream licence inventory."
     },
     {
       "id": "deno",
@@ -2123,10 +2129,15 @@
         "runtime"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://deno.com/",
+          "https://docs.deno.com/",
+          "https://github.com/denoland/deno/blob/main/LICENSE.md"
+        ]
+      },
+      "documentation": "https://docs.deno.com/"
     },
     {
       "id": "go",
@@ -2153,10 +2164,15 @@
         "concurrency"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://go.dev/",
+          "https://github.com/golang/go/blob/master/LICENSE",
+          "https://github.com/golang/go"
+        ]
+      },
+      "documentation": "https://go.dev/doc/"
     },
     {
       "id": "nodejs",
@@ -2213,10 +2229,15 @@
         "data"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://www.python.org/",
+          "https://github.com/python/cpython/blob/main/LICENSE",
+          "https://github.com/python/cpython"
+        ]
+      },
+      "documentation": "https://docs.python.org/3/"
     },
     {
       "id": "rust",
@@ -2243,10 +2264,15 @@
         "performance"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://www.rust-lang.org/",
+          "https://github.com/rust-lang/rust/blob/main/COPYRIGHT",
+          "https://github.com/rust-lang/rust"
+        ]
+      },
+      "documentation": "https://doc.rust-lang.org/"
     },
     {
       "id": "devdocs",
@@ -2543,10 +2569,15 @@
         "environment"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://mise.jdx.dev/",
+          "https://github.com/jdx/mise/blob/main/LICENSE",
+          "https://github.com/jdx/mise/blob/main/Cargo.toml"
+        ]
+      },
+      "documentation": "https://mise.jdx.dev/"
     },
     {
       "id": "pnpm",
@@ -2573,10 +2604,16 @@
         "package-manager"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://pnpm.io/",
+          "https://github.com/pnpm/pnpm/blob/main/LICENSE",
+          "https://github.com/pnpm/pnpm/blob/main/pnpr/docs/license.md"
+        ]
+      },
+      "documentation": "https://pnpm.io/",
+      "notes": "The pnpm package manager is MIT-licensed. The separate pnpr subproject in the monorepo has its own PolyForm Shield terms."
     },
     {
       "id": "poetry",
@@ -2603,10 +2640,15 @@
         "packaging"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://python-poetry.org/",
+          "https://python-poetry.org/docs/",
+          "https://github.com/python-poetry/poetry/blob/main/LICENSE"
+        ]
+      },
+      "documentation": "https://python-poetry.org/docs/"
     },
     {
       "id": "uv",
@@ -2625,7 +2667,7 @@
         "macos"
       ],
       "pricing": "free",
-      "license": "Apache-2.0 OR MIT",
+      "license": "MIT OR Apache-2.0",
       "deployment": "local",
       "tags": [
         "python",
@@ -2633,10 +2675,15 @@
         "package-manager"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://docs.astral.sh/uv/",
+          "https://github.com/astral-sh/uv/blob/main/README.md",
+          "https://github.com/astral-sh/uv/blob/main/docs/reference/policies/license.md"
+        ]
+      },
+      "documentation": "https://docs.astral.sh/uv/"
     },
     {
       "id": "gitleaks",

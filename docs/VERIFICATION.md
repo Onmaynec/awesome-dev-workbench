@@ -8,9 +8,9 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 11 |
+| Verified | 20 |
 | Needs review | 1 |
-| Pending | 82 |
+| Pending | 73 |
 | **Total** | **94** |
 
 The machine-readable status and source URLs are stored on each entry in [`data/catalog.json`](../data/catalog.json). The validator enforces that reviewed entries include a date and at least one HTTPS source.
@@ -31,6 +31,15 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 | Testcontainers | Verified | Testcontainers is a family of language-specific libraries rather than one repository. For example, the Java implementation is MIT and the Python implementation is Apache-2.0; a Docker-API-compatible runtime is required. [Language support](https://testcontainers.com/getting-started/) · [Java licence](https://github.com/testcontainers/testcontainers-java/blob/main/LICENSE) · [Python licence](https://github.com/testcontainers/testcontainers-python/blob/main/LICENSE.txt) |
 | OpenTelemetry | Verified | OpenTelemetry is a multi-repository ecosystem. The catalogue now links to the specification repository rather than implying that the Collector repository represents the entire project. [Documentation](https://opentelemetry.io/docs/) · [Specification repository](https://github.com/open-telemetry/opentelemetry-specification) |
 | The Odin Project | Verified | The curriculum repository is CC BY-NC-SA 4.0; the main website source code is MIT. The curriculum cannot be reused commercially without permission. [FAQ](https://www.theodinproject.com/faq) · [Curriculum licence](https://github.com/TheOdinProject/curriculum/blob/main/license.md) |
+| Rust | Verified | The Rust project is dual-licensed under MIT or Apache-2.0. [COPYRIGHT](https://github.com/rust-lang/rust/blob/main/COPYRIGHT) · [Project](https://www.rust-lang.org/) |
+| Go | Verified | The Go source tree uses a BSD-style licence, confirmed by its official LICENSE file. [LICENSE](https://github.com/golang/go/blob/master/LICENSE) · [Go](https://go.dev/) |
+| Python | Verified | CPython is distributed under the Python Software Foundation License, version 2. [LICENSE](https://github.com/python/cpython/blob/main/LICENSE) · [Python](https://www.python.org/) |
+| Bun | Verified | Bun itself is MIT-licensed; bundled components such as JavaScriptCore/WebKit and other dependencies have their own licences. [Licence notes](https://github.com/oven-sh/bun/blob/main/LICENSE.md) · [Docs](https://bun.sh/docs) |
+| Deno | Verified | The Deno runtime is MIT-licensed. [LICENSE](https://github.com/denoland/deno/blob/main/LICENSE.md) · [Documentation](https://docs.deno.com/) |
+| uv | Verified | uv is dual-licensed under MIT or Apache-2.0; the catalogue now uses the SPDX expression `MIT OR Apache-2.0`. [Licence policy](https://github.com/astral-sh/uv/blob/main/docs/reference/policies/license.md) · [Docs](https://docs.astral.sh/uv/) |
+| Poetry | Verified | The Poetry project repository carries an MIT licence. [LICENSE](https://github.com/python-poetry/poetry/blob/main/LICENSE) · [Docs](https://python-poetry.org/docs/) |
+| pnpm | Verified | The pnpm package manager is MIT-licensed. The separate `pnpr` subproject in the monorepo has distinct PolyForm Shield terms. [Main licence](https://github.com/pnpm/pnpm/blob/main/LICENSE) · [pnpr terms](https://github.com/pnpm/pnpm/blob/main/pnpr/docs/license.md) |
+| mise | Verified | The current CLI package metadata and repository licence both identify MIT. [LICENSE](https://github.com/jdx/mise/blob/main/LICENSE) · [Package metadata](https://github.com/jdx/mise/blob/main/Cargo.toml) |
 
 ## Audit rules
 
@@ -43,4 +52,4 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 
 ## Remaining work
 
-The 82 pending entries still need source checks. The Continue entry needs a product-status decision. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.
+The 73 pending entries still need source checks. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.

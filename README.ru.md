@@ -31,7 +31,7 @@ Awesome Dev Workbench помогает находить надёжные инс�
 
 **94 инструментов · 22 категорий**
 
-**Проверка:** 11 проверено · 1 требуют внимания · 82 ожидают проверки
+**Проверка:** 20 проверено · 1 требуют внимания · 73 ожидают проверки
 
 | Категория | Инструменты |
 | --- | ---: |
@@ -115,7 +115,7 @@ Awesome Dev Workbench помогает находить надёжные инс�
 
 Языки программирования, интерпретаторы, виртуальные машины и среды выполнения.
 
-- **Bun** — Среда выполнения JavaScript и TypeScript со встроенными менеджером пакетов, тестовым раннером и бандлером. ([Сайт](https://bun.sh/) · [Исходный код](https://github.com/oven-sh/bun); `free` · `MIT`)
+- **Bun** — Среда выполнения JavaScript и TypeScript со встроенными менеджером пакетов, тестовым раннером и бандлером. ([Сайт](https://bun.sh/) · [Исходный код](https://github.com/oven-sh/bun); `free` · `MIT`) — Bun itself is MIT-licensed. Bundled components and third-party libraries retain their own licences; see the upstream licence inventory.
 - **Deno** — Среда выполнения JavaScript, TypeScript и WebAssembly со встроенными инструментами и безопасными настройками по умолчанию. ([Сайт](https://deno.com/) · [Исходный код](https://github.com/denoland/deno); `free` · `MIT`)
 - **Go** — Компилируемый язык с простым toolchain и встроенными средствами параллелизма и сетевого взаимодействия. ([Сайт](https://go.dev/) · [Исходный код](https://github.com/golang/go); `free` · `BSD-3-Clause`)
 - **Node.js** — Среда выполнения JavaScript для создания серверов, CLI-инструментов и приложений разработчика. ([Сайт](https://nodejs.org/) · [Исходный код](https://github.com/nodejs/node); `free` · `MIT`)
@@ -128,9 +128,9 @@ Awesome Dev Workbench помогает находить надёжные инс�
 Менеджеры пакетов, инструменты зависимостей и менеджеры версий языков и сред.
 
 - **mise** — Мультиязычный менеджер версий runtime, CLI и инструментов разработки для отдельных проектов. ([Сайт](https://mise.jdx.dev/) · [Исходный код](https://github.com/jdx/mise); `free` · `MIT`)
-- **pnpm** — Быстрый экономичный по месту на диске менеджер пакетов для JavaScript- и TypeScript-проектов. ([Сайт](https://pnpm.io/) · [Исходный код](https://github.com/pnpm/pnpm); `free` · `MIT`)
+- **pnpm** — Быстрый экономичный по месту на диске менеджер пакетов для JavaScript- и TypeScript-проектов. ([Сайт](https://pnpm.io/) · [Исходный код](https://github.com/pnpm/pnpm); `free` · `MIT`) — The pnpm package manager is MIT-licensed. The separate pnpr subproject in the monorepo has its own PolyForm Shield terms.
 - **Poetry** — Менеджер зависимостей и инструмент упаковки Python для воспроизводимых окружений проектов. ([Сайт](https://python-poetry.org/) · [Исходный код](https://github.com/python-poetry/poetry); `free` · `MIT`)
-- **uv** — Быстрый менеджер пакетов и проектов Python с разрешением зависимостей и управлением версиями Python. ([Сайт](https://docs.astral.sh/uv/) · [Исходный код](https://github.com/astral-sh/uv); `free` · `Apache-2.0 OR MIT`)
+- **uv** — Быстрый менеджер пакетов и проектов Python с разрешением зависимостей и управлением версиями Python. ([Сайт](https://docs.astral.sh/uv/) · [Исходный код](https://github.com/astral-sh/uv); `free` · `MIT OR Apache-2.0`)
 
 <a id="build-systems"></a>
 ### Сборка и бандлеры
