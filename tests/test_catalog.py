@@ -30,6 +30,20 @@ class CatalogueTests(unittest.TestCase):
             self.assertTrue(entry["description"]["en"].strip())
             self.assertTrue(entry["description"]["ru"].strip())
 
+    def test_every_entry_has_a_verification_state(self):
+        for entry in self.catalog["entries"]:
+            self.assertIn(entry["verification"]["status"], {"pending", "verified", "needs-review"})
+
+    def test_reviewed_entries_have_sources_and_date(self):
+        for entry in self.catalog["entries"]:
+            verification = entry["verification"]
+            if verification["status"] in {"verified", "needs-review"}:
+                self.assertRegex(verification["checked_on"], r"^\\d{4}-\\d{2}-\\d{2}$")
+                self.assertTrue(verification["sources"])
+            else:
+                self.assertIsNone(verification["checked_on"])
+                self.assertEqual(verification["sources"], [])
+
 
 if __name__ == "__main__":
     unittest.main()

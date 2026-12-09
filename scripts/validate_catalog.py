@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Validate the Awesome Dev Workbench catalogue using only the Python standard library."""
 from __future__ import annotations
+
 import json
 import re
 import sys
@@ -10,11 +11,13 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "data" / "catalog.json"
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+DATE_RE = re.compile(r"^\\d{4}-\\d{2}-\\d{2}$")
 KINDS = {"app", "cli", "library", "framework", "platform", "service", "documentation", "learning-resource", "language", "runtime"}
 PLATFORMS = {"windows", "linux", "macos", "web", "android", "ios", "any"}
 PRICING = {"free", "freemium", "paid", "open-core", "usage-based", "varies", "unknown"}
 DEPLOYMENT = {"local", "self-hosted", "cloud", "hybrid", "n/a"}
-REQUIRED_ENTRY_FIELDS = {"id", "name", "category", "description", "website", "repository", "kind", "platforms", "pricing", "license", "deployment", "tags"}
+VERIFICATION_STATUSES = {"pending", "verified", "needs-review"}
+REQUIRED_ENTRY_FIELDS = {"id", "name", "category", "description", "website", "repository", "kind", "platforms", "pricing", "license", "deployment", "tags", "verification"}
 
 
 def load_catalog(path: Path = CATALOG_PATH) -> dict:
@@ -29,13 +32,36 @@ def is_https_url(value: object) -> bool:
     return parsed.scheme == "https" and bool(parsed.netloc)
 
 
+def validate_verification(value: object, prefix: str) -> list[str]:
+    errors: list[str] = []
+    if not isinstance(value, dict):
+        return [f"{prefix} must be an object"]
+    status = value.get("status")
+    if status not in VERIFICATION_STATUSES:
+        errors.append(f"{prefix}.status is not supported: {status}")
+    checked_on = value.get("checked_on")
+    sources = value.get("sources")
+    if not isinstance(sources, list) or any(not is_https_url(source) for source in sources):
+        errors.append(f"{prefix}.sources must be an array of HTTPS URLs")
+        sources = []
+    if status == "pending":
+        if checked_on is not None or sources:
+            errors.append(f"{prefix}: pending entries must have null checked_on and no sources")
+    elif status in {"verified", "needs-review"}:
+        if not isinstance(checked_on, str) or not DATE_RE.fullmatch(checked_on):
+            errors.append(f"{prefix}.checked_on must use YYYY-MM-DD for reviewed entries")
+        if not sources:
+            errors.append(f"{prefix}.sources must contain at least one official source for reviewed entries")
+    return errors
+
+
 def validate_catalog(data: dict) -> list[str]:
     errors: list[str] = []
     if not isinstance(data, dict):
         return ["catalogue root must be an object"]
     if data.get("schema_version") != 1:
         errors.append("schema_version must be 1")
-    if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", str(data.get("catalog_version", ""))):
+    if not re.fullmatch(r"\\d+\\.\\d+\\.\\d+", str(data.get("catalog_version", ""))):
         errors.append("catalog_version must use semantic versioning")
     categories, entries = data.get("categories"), data.get("entries")
     if not isinstance(categories, list) or not categories:
@@ -129,6 +155,7 @@ def validate_catalog(data: dict) -> list[str]:
         notes = entry.get("notes")
         if notes is not None and (not isinstance(notes, str) or not notes.strip()):
             errors.append(f"{prefix}.notes must be a non-empty string when provided")
+        errors.extend(validate_verification(entry.get("verification"), f"{prefix}.verification"))
 
     empty_categories = [cid for cid, count in category_counts.items() if count == 0]
     if empty_categories:
@@ -150,7 +177,9 @@ def main() -> int:
         for error in errors:
             print(f" - {error}")
         return 1
+    counts = {status: sum(item["verification"]["status"] == status for item in data["entries"]) for status in sorted(VERIFICATION_STATUSES)}
     print(f"Catalogue is valid: {len(data['entries'])} entries across {len(data['categories'])} categories.")
+    print(f"Audit status: {counts['verified']} verified, {counts['needs-review']} needs review, {counts['pending']} pending.")
     return 0
 
 

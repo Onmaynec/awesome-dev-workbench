@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Render bilingual catalogue sections in README files."""
 from __future__ import annotations
+
 import argparse
 import json
 from pathlib import Path
@@ -19,10 +20,28 @@ def load_catalog() -> dict:
 def render_section(catalog: dict, language: str) -> str:
     lines = []
     tick = chr(96)
+    counts = {
+        status: sum(item["verification"]["status"] == status for item in catalog["entries"])
+        for status in ("verified", "needs-review", "pending")
+    }
     if language == "en":
-        lines.extend([f"**{len(catalog['entries'])} tools · {len(catalog['categories'])} categories**", "", "| Category | Tools |", "| --- | ---: |"])
+        lines.extend([
+            f"**{len(catalog['entries'])} tools · {len(catalog['categories'])} categories**",
+            "",
+            f"**Audit:** {counts['verified']} verified · {counts['needs-review']} needs review · {counts['pending']} pending",
+            "",
+            "| Category | Tools |",
+            "| --- | ---: |",
+        ])
     else:
-        lines.extend([f"**{len(catalog['entries'])} инструментов · {len(catalog['categories'])} категорий**", "", "| Категория | Инструменты |", "| --- | ---: |"])
+        lines.extend([
+            f"**{len(catalog['entries'])} инструментов · {len(catalog['categories'])} категорий**",
+            "",
+            f"**Проверка:** {counts['verified']} проверено · {counts['needs-review']} требуют внимания · {counts['pending']} ожидают проверки",
+            "",
+            "| Категория | Инструменты |",
+            "| --- | ---: |",
+        ])
     for category in catalog["categories"]:
         items = [item for item in catalog["entries"] if item["category"] == category["id"]]
         lines.append(f"| [{category['name'][language]}](#{category['id']}) | {len(items)} |")

@@ -2,6 +2,14 @@
 
 All notable catalogue and project changes are documented here.
 
+## [Unreleased]
+
+### Changed
+- Added explicit per-entry audit status and official source tracking.
+- Corrected the Nix licence identifier, The Odin Project curriculum licence, and GitHub CLI deployment classification.
+- Clarified Docker Engine versus Docker Desktop, Testcontainers' language-specific implementations, and OpenTelemetry's multi-repository structure.
+- Updated pricing and provider-cost notes for Aider and current product caveats for JetBrains IDEs and Continue.
+
 ## [0.1.0] - 2026-12-09
 
 ### Added

@@ -37,6 +37,19 @@ The canonical data source is `data/catalog.json`. README catalogue sections are 
 | `deployment` | Yes | Where/how the tool is typically run. |
 | `tags` | Yes | Short, lowercase discovery tags. |
 | `notes` | No | Important caveat, edition distinction, or usage-cost note. |
+| `verification` | Yes | Per-entry audit state, check date, and official source URLs. |
+
+## Verification object
+
+Each entry must include a `verification` object:
+
+| Field | Type | Meaning |
+| --- | --- | --- |
+| `status` | string | `pending`, `verified`, or `needs-review`. |
+| `checked_on` | string or null | ISO date (`YYYY-MM-DD`) for reviewed entries; null while pending. |
+| `sources` | array | Official HTTPS URLs consulted during the review. |
+
+A `pending` entry must have a null date and an empty source list. A `verified` entry has been checked against its cited official sources. A `needs-review` entry has been inspected but has an unresolved maintenance, licensing, or product-status question. A source URL alone does not imply that every metadata field has been verified.
 
 ## Controlled values
 
