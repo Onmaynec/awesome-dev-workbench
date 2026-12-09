@@ -1576,10 +1576,16 @@
         "collaboration"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://excalidraw.com/",
+          "https://github.com/excalidraw/excalidraw/blob/master/LICENSE",
+          "https://docs.excalidraw.com/"
+        ]
+      },
+      "documentation": "https://docs.excalidraw.com/",
+      "notes": "The Excalidraw editor is free and MIT-licensed. Excalidraw+ is a separate paid hosted offering."
     },
     {
       "id": "figma",
@@ -1633,10 +1639,15 @@
         "open-source"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://penpot.app/",
+          "https://github.com/penpot/penpot",
+          "https://help.penpot.app/"
+        ]
+      },
+      "documentation": "https://help.penpot.app/"
     },
     {
       "id": "storybook",
@@ -1663,10 +1674,15 @@
         "testing"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://storybook.js.org/",
+          "https://storybook.js.org/docs",
+          "https://github.com/storybookjs/storybook"
+        ]
+      },
+      "documentation": "https://storybook.js.org/docs"
     },
     {
       "id": "dev-containers",
@@ -1814,10 +1830,17 @@
         "react"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://docusaurus.io/",
+          "https://docusaurus.io/docs",
+          "https://github.com/facebook/docusaurus/blob/main/LICENSE",
+          "https://github.com/facebook/docusaurus"
+        ]
+      },
+      "documentation": "https://docusaurus.io/docs",
+      "notes": "Docusaurus software is MIT-licensed. Documentation files in the repository are separately licensed under CC BY 4.0."
     },
     {
       "id": "mermaid",
@@ -1843,10 +1866,15 @@
         "documentation"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://mermaid.js.org/",
+          "https://mermaid.js.org/intro/",
+          "https://github.com/mermaid-js/mermaid/blob/develop/LICENSE"
+        ]
+      },
+      "documentation": "https://mermaid.js.org/intro/"
     },
     {
       "id": "mkdocs",
@@ -1895,7 +1923,7 @@
         "macos"
       ],
       "pricing": "free",
-      "license": "GPL-3.0",
+      "license": "GPL-3.0-or-later (default; alternative licensed subprojects are available)",
       "deployment": "local",
       "tags": [
         "uml",
@@ -1903,10 +1931,16 @@
         "documentation"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://plantuml.com/",
+          "https://github.com/plantuml/plantuml/blob/master/LICENSES.md",
+          "https://github.com/plantuml/plantuml"
+        ]
+      },
+      "documentation": "https://plantuml.com/guide",
+      "notes": "The default PlantUML source is GPL-3.0-or-later. Separate subprojects are also offered under LGPL, Apache-2.0, BSD, EPL, and MIT; check the exact distribution you use."
     },
     {
       "id": "helix",
@@ -2391,7 +2425,7 @@
         "web"
       ],
       "pricing": "free",
-      "license": "MIT",
+      "license": "MPL-2.0",
       "deployment": "local",
       "tags": [
         "documentation",
@@ -2399,10 +2433,16 @@
         "offline"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://devdocs.io/",
+          "https://github.com/freeCodeCamp/devdocs",
+          "https://github.com/freeCodeCamp/devdocs/blob/main/LICENSE"
+        ]
+      },
+      "documentation": "https://devdocs.io/",
+      "notes": "The DevDocs repository is MPL-2.0, not MIT. Its maintainers currently state that they are searching for additional maintainers, so long-term maintenance needs follow-up."
     },
     {
       "id": "exercism",
@@ -2427,10 +2467,17 @@
         "mentoring"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://exercism.org/",
+          "https://exercism.org/docs/using/licenses/",
+          "https://exercism.org/docs/using/legal/terms-of-service.md",
+          "https://github.com/exercism/website"
+        ]
+      },
+      "documentation": "https://exercism.org/docs/using/licenses/",
+      "notes": "Exercism uses several licences: platform repositories include MIT and AGPL-3.0; exercise content is mainly MIT; user-submitted solutions and mentor feedback are distributed under CC BY-NC-SA 4.0."
     },
     {
       "id": "mdn",
@@ -2455,10 +2502,16 @@
         "reference"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://developer.mozilla.org/",
+          "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+          "https://github.com/mdn/content"
+        ]
+      },
+      "documentation": "https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license",
+      "notes": "MDN article content is CC BY-SA 2.5. Code samples added on or after 2010-08-20 are dedicated to CC0; older samples may use MIT."
     },
     {
       "id": "roadmap-sh",

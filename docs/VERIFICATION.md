@@ -8,9 +8,9 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 46 |
-| Needs review | 1 |
-| Pending | 47 |
+| Verified | 54 |
+| Needs review | 2 |
+| Pending | 38 |
 | **Total** | **94** |
 
 The machine-readable status and source URLs are stored on each entry in [`data/catalog.json`](../data/catalog.json). The validator enforces that reviewed entries include a date and at least one HTTPS source.
@@ -31,6 +31,15 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 | Testcontainers | Verified | Testcontainers is a family of language-specific libraries rather than one repository. For example, the Java implementation is MIT and the Python implementation is Apache-2.0; a Docker-API-compatible runtime is required. [Language support](https://testcontainers.com/getting-started/) · [Java licence](https://github.com/testcontainers/testcontainers-java/blob/main/LICENSE) · [Python licence](https://github.com/testcontainers/testcontainers-python/blob/main/LICENSE.txt) |
 | OpenTelemetry | Verified | OpenTelemetry is a multi-repository ecosystem. The catalogue now links to the specification repository rather than implying that the Collector repository represents the entire project. [Documentation](https://opentelemetry.io/docs/) · [Specification repository](https://github.com/open-telemetry/opentelemetry-specification) |
 | The Odin Project | Verified | The curriculum repository is CC BY-NC-SA 4.0; the main website source code is MIT. The curriculum cannot be reused commercially without permission. [FAQ](https://www.theodinproject.com/faq) · [Curriculum licence](https://github.com/TheOdinProject/curriculum/blob/main/license.md) |
+| Docusaurus | Verified | The software is MIT-licensed; documentation files in the repository are separately licensed CC BY 4.0. [Repository](https://github.com/facebook/docusaurus) · [Docs](https://docusaurus.io/docs) |
+| Mermaid | Verified | Mermaid is MIT-licensed and provides text-based diagrams for documentation and software design. [LICENSE](https://github.com/mermaid-js/mermaid/blob/develop/LICENSE) · [Docs](https://mermaid.js.org/intro/) |
+| PlantUML | Verified | The default source is GPL-3.0-or-later. Separate subprojects provide LGPL, Apache-2.0, BSD, EPL, and MIT alternatives; users must choose the distribution matching their needs. [Licensing guide](https://github.com/plantuml/plantuml/blob/master/LICENSES.md) |
+| Storybook | Verified | Storybook is MIT-licensed and is used to build, document, and test UI components in isolation. [Repository](https://github.com/storybookjs/storybook) · [Docs](https://storybook.js.org/docs) |
+| Excalidraw | Verified | The Excalidraw editor is free and MIT-licensed; Excalidraw+ is a separate paid hosted offering. [LICENSE](https://github.com/excalidraw/excalidraw/blob/master/LICENSE) · [Project](https://excalidraw.com/) |
+| Penpot | Verified | Penpot's source code is licensed under MPL-2.0. [Repository and licence](https://github.com/penpot/penpot) · [Help centre](https://help.penpot.app/) |
+| MDN Web Docs | Verified | MDN article content is CC BY-SA 2.5. Code samples added on or after 2010-08-20 are dedicated to CC0; older samples may use MIT. [Copyright and licensing](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license) |
+| Exercism | Verified | Exercism uses several licences: platform repositories include MIT and AGPL-3.0, exercise content is mainly MIT, and user submissions/mentor feedback use CC BY-NC-SA 4.0. [Licences](https://exercism.org/docs/using/licenses/) · [Terms](https://exercism.org/docs/using/legal/terms-of-service.md) |
+| DevDocs | Needs review | The repository is MPL-2.0, not MIT. Its README says the project is currently searching for maintainers, so its long-term maintenance needs follow-up. [Repository](https://github.com/freeCodeCamp/devdocs) · [LICENSE](https://github.com/freeCodeCamp/devdocs/blob/main/LICENSE) |
 | Mozilla SOPS | Verified | SOPS is an editor for encrypted structured files and is MPL-2.0 licensed. [README](https://github.com/getsops/sops/blob/main/README.rst) · [LICENSE](https://github.com/getsops/sops/blob/main/LICENSE) |
 | ripgrep | Verified | ripgrep is dual-licensed under MIT or the Unlicense and has first-class Windows, macOS, and Linux support. [FAQ](https://github.com/BurntSushi/ripgrep/blob/master/FAQ.md) · [Cargo metadata](https://github.com/BurntSushi/ripgrep/blob/master/Cargo.toml) |
 | WezTerm | Verified | WezTerm is MIT-licensed. Bundled fonts and icon assets retain their own licences, including OFL 1.1. [LICENSE](https://github.com/wez/wezterm/blob/main/LICENSE.md) |
@@ -78,4 +87,4 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 
 ## Remaining work
 
-The 47 pending entries still need source checks. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.
+The 38 pending entries still need source checks. The DevDocs entry needs a maintenance-status decision. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.

@@ -5,7 +5,8 @@ All notable catalogue and project changes are documented here.
 ## [Unreleased]
 
 ### Audit
-- Expanded source-backed verification to 46 entries; 1 additional entry is flagged for follow-up and 47 remain pending.
+- Expanded source-backed verification to 54 entries; 2 additional entries are flagged for follow-up and 38 remain pending.
+- Corrected PlantUML's default licence, DevDocs' MPL-2.0 licence, and clarified the distinct content licences for Docusaurus, MDN, and Exercism.
 - Verified core language runtimes, package managers, build tools, code-quality tools, API/database clients, CI servers, Semgrep CE, and Kubernetes.
 
 ### Changed
