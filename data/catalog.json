@@ -564,10 +564,15 @@
         "monorepo"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://bazel.build/",
+          "https://github.com/bazelbuild/bazel/blob/master/LICENSE",
+          "https://bazel.build/install"
+        ]
+      },
+      "documentation": "https://bazel.build/install"
     },
     {
       "id": "esbuild",
@@ -594,10 +599,15 @@
         "performance"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://esbuild.github.io/",
+          "https://github.com/evanw/esbuild",
+          "https://esbuild.github.io/getting-started/"
+        ]
+      },
+      "documentation": "https://esbuild.github.io/getting-started/"
     },
     {
       "id": "nx",
@@ -615,7 +625,7 @@
         "linux",
         "macos"
       ],
-      "pricing": "open-core",
+      "pricing": "freemium",
       "license": "MIT",
       "deployment": "hybrid",
       "tags": [
@@ -624,10 +634,16 @@
         "workspace"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://nx.dev/",
+          "https://github.com/nrwl/nx/blob/master/LICENSE",
+          "https://nx.dev/pricing"
+        ]
+      },
+      "documentation": "https://nx.dev/docs/getting-started/installation",
+      "notes": "The Nx build system is MIT-licensed. Nx Cloud is a separate hosted service with a free Hobby tier and paid Team and Enterprise plans."
     },
     {
       "id": "turborepo",
@@ -637,7 +653,7 @@
         "en": "A high-performance build system for JavaScript and TypeScript monorepos.",
         "ru": "Высокопроизводительная система сборки для монорепозиториев на JavaScript и TypeScript."
       },
-      "website": "https://turbo.build/repo",
+      "website": "https://turborepo.dev/",
       "repository": "https://github.com/vercel/turborepo",
       "kind": "cli",
       "platforms": [
@@ -654,10 +670,15 @@
         "javascript"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://turborepo.dev/",
+          "https://github.com/vercel/turborepo/blob/main/LICENSE",
+          "https://turborepo.dev/docs"
+        ]
+      },
+      "documentation": "https://turborepo.dev/docs"
     },
     {
       "id": "vite",
@@ -684,10 +705,15 @@
         "javascript"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://vite.dev/",
+          "https://github.com/vitejs/vite/blob/main/LICENSE",
+          "https://vite.dev/guide/"
+        ]
+      },
+      "documentation": "https://vite.dev/guide/"
     },
     {
       "id": "github-actions",
@@ -820,10 +846,11 @@
       "platforms": [
         "windows",
         "linux",
-        "macos"
+        "macos",
+        "android"
       ],
       "pricing": "free",
-      "license": "MIT",
+      "license": "MIT OR Apache-2.0",
       "deployment": "local",
       "tags": [
         "javascript",
@@ -831,10 +858,16 @@
         "formatter"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://biomejs.dev/",
+          "https://github.com/biomejs/biome/blob/main/LICENSE-MIT",
+          "https://biomejs.dev/installation/install-biome/"
+        ]
+      },
+      "documentation": "https://biomejs.dev/installation/install-biome/",
+      "notes": "Biome offers standalone binaries for Windows, macOS, Linux, and Android Termux; the standalone executable does not require Node.js."
     },
     {
       "id": "eslint",
@@ -859,10 +892,15 @@
         "linter"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://eslint.org/",
+          "https://github.com/eslint/eslint/blob/main/LICENSE",
+          "https://eslint.org/docs/latest/use/getting-started"
+        ]
+      },
+      "documentation": "https://eslint.org/docs/latest/use/getting-started"
     },
     {
       "id": "prettier",
@@ -889,10 +927,16 @@
         "code-style"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://prettier.io/",
+          "https://github.com/prettier/prettier/blob/main/LICENSE",
+          "https://prettier.io/docs/install/"
+        ]
+      },
+      "documentation": "https://prettier.io/docs/install/",
+      "notes": "Prettier's CLI is distributed through the Node.js ecosystem and requires a supported Node.js runtime."
     },
     {
       "id": "ruff",
@@ -919,10 +963,15 @@
         "formatter"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://docs.astral.sh/ruff/",
+          "https://github.com/astral-sh/ruff/blob/main/LICENSE",
+          "https://github.com/astral-sh/ruff"
+        ]
+      },
+      "documentation": "https://docs.astral.sh/ruff/"
     },
     {
       "id": "semgrep",
@@ -2191,7 +2240,7 @@
         "macos"
       ],
       "pricing": "free",
-      "license": "MIT",
+      "license": "MIT (Node.js core; bundled dependencies have separate licences)",
       "deployment": "local",
       "tags": [
         "javascript",
@@ -2199,10 +2248,16 @@
         "backend"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://nodejs.org/",
+          "https://github.com/nodejs/node/blob/main/LICENSE",
+          "https://nodejs.org/en/download"
+        ]
+      },
+      "documentation": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+      "notes": "The Node.js core is MIT-licensed. The distribution also includes externally maintained dependencies with their own licence notices."
     },
     {
       "id": "python",

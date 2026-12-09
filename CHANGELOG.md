@@ -5,8 +5,8 @@ All notable catalogue and project changes are documented here.
 ## [Unreleased]
 
 ### Audit
-- Expanded source-backed verification to 20 entries; 1 additional entry is flagged for follow-up and 73 remain pending.
-- Verified core language runtimes and package managers, including Rust, Go, Python, Bun, Deno, uv, Poetry, pnpm, and mise.
+- Expanded source-backed verification to 30 entries; 1 additional entry is flagged for follow-up and 63 remain pending.
+- Verified core language runtimes, package managers, build tools, and code-quality tools, including Node.js, esbuild, ESLint, Prettier, Bazel, Nx, Vite, Ruff, Biome, and Turborepo.
 
 ### Changed
 - Added explicit per-entry audit status and official source tracking.

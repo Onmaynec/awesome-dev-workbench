@@ -8,9 +8,9 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 20 |
+| Verified | 30 |
 | Needs review | 1 |
-| Pending | 73 |
+| Pending | 63 |
 | **Total** | **94** |
 
 The machine-readable status and source URLs are stored on each entry in [`data/catalog.json`](../data/catalog.json). The validator enforces that reviewed entries include a date and at least one HTTPS source.
@@ -31,6 +31,16 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 | Testcontainers | Verified | Testcontainers is a family of language-specific libraries rather than one repository. For example, the Java implementation is MIT and the Python implementation is Apache-2.0; a Docker-API-compatible runtime is required. [Language support](https://testcontainers.com/getting-started/) · [Java licence](https://github.com/testcontainers/testcontainers-java/blob/main/LICENSE) · [Python licence](https://github.com/testcontainers/testcontainers-python/blob/main/LICENSE.txt) |
 | OpenTelemetry | Verified | OpenTelemetry is a multi-repository ecosystem. The catalogue now links to the specification repository rather than implying that the Collector repository represents the entire project. [Documentation](https://opentelemetry.io/docs/) · [Specification repository](https://github.com/open-telemetry/opentelemetry-specification) |
 | The Odin Project | Verified | The curriculum repository is CC BY-NC-SA 4.0; the main website source code is MIT. The curriculum cannot be reused commercially without permission. [FAQ](https://www.theodinproject.com/faq) · [Curriculum licence](https://github.com/TheOdinProject/curriculum/blob/main/license.md) |
+| Node.js | Verified | The Node.js core is MIT-licensed; its distribution also includes third-party dependencies with separate licence notices. [LICENSE](https://github.com/nodejs/node/blob/main/LICENSE) · [Downloads](https://nodejs.org/en/download) |
+| esbuild | Verified | esbuild is MIT-licensed and publishes platform-specific native binaries, so dependencies should be installed on the target OS. [Repository](https://github.com/evanw/esbuild) · [Getting started](https://esbuild.github.io/getting-started/) |
+| ESLint | Verified | ESLint is MIT-licensed and requires a supported Node.js runtime. [LICENSE](https://github.com/eslint/eslint/blob/main/LICENSE) · [Getting started](https://eslint.org/docs/latest/use/getting-started) |
+| Prettier | Verified | Prettier is MIT-licensed and distributed as a Node.js tool; the CLI requires Node.js. [LICENSE](https://github.com/prettier/prettier/blob/main/LICENSE) · [Install](https://prettier.io/docs/install/) |
+| Bazel | Verified | Bazel is Apache-2.0 licensed and officially supports Ubuntu Linux, macOS, and Windows. [LICENSE](https://github.com/bazelbuild/bazel/blob/master/LICENSE) · [Install](https://bazel.build/install) |
+| Nx | Verified | The Nx build system is MIT-licensed. Nx Cloud is a separate hosted service with a free Hobby tier and paid Team and Enterprise plans; the catalogue now records this as freemium. [LICENSE](https://github.com/nrwl/nx/blob/master/LICENSE) · [Nx Cloud pricing](https://nx.dev/pricing) |
+| Vite | Verified | Vite is MIT-licensed and is a frontend build tool/dev server with a production build command. [LICENSE](https://github.com/vitejs/vite/blob/main/LICENSE) · [Guide](https://vite.dev/guide/) |
+| Ruff | Verified | Ruff is MIT-licensed and provides Python linting and formatting. [LICENSE](https://github.com/astral-sh/ruff/blob/main/LICENSE) · [Docs](https://docs.astral.sh/ruff/) |
+| Biome | Verified | Biome's toolchain is dual-licensed under MIT or Apache-2.0. Standalone binaries are available for Windows, macOS, Linux, and Android Termux; Node.js is not required for standalone use. [Licence](https://github.com/biomejs/biome/blob/main/LICENSE-MIT) · [Install and platforms](https://biomejs.dev/installation/install-biome/) |
+| Turborepo | Verified | Turborepo is MIT-licensed. Its current project home is turborepo.dev; the catalogue link was updated from the older turbo.build path. [LICENSE](https://github.com/vercel/turborepo/blob/main/LICENSE) · [Docs](https://turborepo.dev/docs) |
 | Rust | Verified | The Rust project is dual-licensed under MIT or Apache-2.0. [COPYRIGHT](https://github.com/rust-lang/rust/blob/main/COPYRIGHT) · [Project](https://www.rust-lang.org/) |
 | Go | Verified | The Go source tree uses a BSD-style licence, confirmed by its official LICENSE file. [LICENSE](https://github.com/golang/go/blob/master/LICENSE) · [Go](https://go.dev/) |
 | Python | Verified | CPython is distributed under the Python Software Foundation License, version 2. [LICENSE](https://github.com/python/cpython/blob/main/LICENSE) · [Python](https://www.python.org/) |
@@ -52,4 +62,4 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 
 ## Remaining work
 
-The 73 pending entries still need source checks. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.
+The 63 pending entries still need source checks. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.
