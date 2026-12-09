@@ -536,6 +536,41 @@
       "notes": "This entry covers the open-source CLI, not the separate commercial HTTPie products."
     },
     {
+      "id": "mockoon",
+      "name": "Mockoon",
+      "category": "api-development",
+      "description": {
+        "en": "Create local mock HTTP APIs and simulate responses before the actual backend is available.",
+        "ru": "Создание локальных HTTP API-заглушек и моделирование ответов до готовности серверной части."
+      },
+      "website": "https://mockoon.com/",
+      "repository": "https://github.com/mockoon/mockoon",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "freemium",
+      "license": "MIT (open-source repository)",
+      "deployment": "local",
+      "tags": [
+        "api",
+        "mocking",
+        "local-development"
+      ],
+      "documentation": "https://github.com/mockoon/mockoon",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/mockoon/mockoon",
+          "https://api.github.com/repos/mockoon/mockoon"
+        ]
+      },
+      "notes": "The local open-source application and separate hosted offerings have different terms."
+    },
+    {
       "id": "postman",
       "name": "Postman",
       "category": "api-development",
@@ -850,6 +885,146 @@
       "documentation": "https://vite.dev/guide/"
     },
     {
+      "id": "watchexec",
+      "name": "watchexec",
+      "category": "build-systems",
+      "description": {
+        "en": "Watch source files and rerun development commands when changes are detected.",
+        "ru": "Отслеживание изменений исходных файлов и автоматический перезапуск команд разработки."
+      },
+      "website": "https://watchexec.github.io/",
+      "repository": "https://github.com/watchexec/watchexec",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "file-watcher",
+        "automation",
+        "build"
+      ],
+      "documentation": "https://github.com/watchexec/watchexec/blob/main/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/watchexec/watchexec",
+          "https://api.github.com/repos/watchexec/watchexec",
+          "https://github.com/watchexec/watchexec/blob/main/README.md"
+        ]
+      }
+    },
+    {
+      "id": "act",
+      "name": "act",
+      "category": "ci-cd-automation",
+      "description": {
+        "en": "Run GitHub Actions workflows on a local machine using containers to shorten feedback loops.",
+        "ru": "Локальный запуск сценариев GitHub Actions в контейнерах для ускорения обратной связи."
+      },
+      "website": "https://nektosact.com/",
+      "repository": "https://github.com/nektos/act",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "github-actions",
+        "containers",
+        "local-development"
+      ],
+      "documentation": "https://github.com/nektos/act",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/nektos/act",
+          "https://api.github.com/repos/nektos/act"
+        ]
+      },
+      "notes": "Requires a compatible container runtime; hosted runner behavior is not reproduced exactly."
+    },
+    {
+      "id": "actionlint",
+      "name": "actionlint",
+      "category": "ci-cd-automation",
+      "description": {
+        "en": "Statically validate GitHub Actions workflow syntax, expressions and common configuration errors.",
+        "ru": "Статическая проверка синтаксиса, выражений и типичных ошибок конфигурации GitHub Actions."
+      },
+      "website": "https://rhysd.github.io/actionlint/",
+      "repository": "https://github.com/rhysd/actionlint",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "github-actions",
+        "linting",
+        "ci"
+      ],
+      "documentation": "https://github.com/rhysd/actionlint/blob/main/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/rhysd/actionlint",
+          "https://api.github.com/repos/rhysd/actionlint",
+          "https://github.com/rhysd/actionlint/blob/main/README.md"
+        ]
+      }
+    },
+    {
+      "id": "git-cliff",
+      "name": "git-cliff",
+      "category": "ci-cd-automation",
+      "description": {
+        "en": "Generate configurable changelogs from Git history and conventional commits.",
+        "ru": "Генерация настраиваемых журналов изменений на основе истории Git и Conventional Commits."
+      },
+      "website": "https://git-cliff.org/",
+      "repository": "https://github.com/orhun/git-cliff",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT OR Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "changelog",
+        "release",
+        "automation"
+      ],
+      "documentation": "https://github.com/orhun/git-cliff/blob/main/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/orhun/git-cliff",
+          "https://api.github.com/repos/orhun/git-cliff",
+          "https://github.com/orhun/git-cliff/blob/main/README.md"
+        ]
+      }
+    },
+    {
       "id": "github-actions",
       "name": "GitHub Actions",
       "category": "ci-cd-automation",
@@ -1091,6 +1266,74 @@
       "documentation": "https://eslint.org/docs/latest/use/getting-started"
     },
     {
+      "id": "hadolint",
+      "name": "Hadolint",
+      "category": "code-quality",
+      "description": {
+        "en": "Check Dockerfiles for problematic instructions and shell commands using static rules.",
+        "ru": "Проверка Dockerfile на проблемные инструкции и shell-команды с помощью статических правил."
+      },
+      "website": "https://github.com/hadolint/hadolint",
+      "repository": "https://github.com/hadolint/hadolint",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "GPL-3.0",
+      "deployment": "local",
+      "tags": [
+        "dockerfile",
+        "containers",
+        "linting"
+      ],
+      "documentation": "https://github.com/hadolint/hadolint",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/hadolint/hadolint",
+          "https://api.github.com/repos/hadolint/hadolint"
+        ]
+      }
+    },
+    {
+      "id": "pre-commit",
+      "name": "pre-commit",
+      "category": "code-quality",
+      "description": {
+        "en": "Configure and run reusable Git hooks for checks across multiple programming languages.",
+        "ru": "Настройка и запуск повторно используемых Git-хуков для проверок разных языков программирования."
+      },
+      "website": "https://pre-commit.com/",
+      "repository": "https://github.com/pre-commit/pre-commit",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "git-hooks",
+        "linting",
+        "automation"
+      ],
+      "documentation": "https://github.com/pre-commit/pre-commit",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/pre-commit/pre-commit",
+          "https://api.github.com/repos/pre-commit/pre-commit"
+        ]
+      }
+    },
+    {
       "id": "prettier",
       "name": "Prettier",
       "category": "code-quality",
@@ -1197,6 +1440,108 @@
       },
       "documentation": "https://semgrep.dev/docs/",
       "notes": "The Community Edition CLI is open source and runs locally on Windows, macOS, and Linux. Semgrep's hosted Free, Teams, and Enterprise plans add managed scanning and proprietary rules/features."
+    },
+    {
+      "id": "shellcheck",
+      "name": "ShellCheck",
+      "category": "code-quality",
+      "description": {
+        "en": "Identify common shell script mistakes, unsafe expansions and portability problems.",
+        "ru": "Поиск распространённых ошибок shell-скриптов, небезопасных подстановок и проблем переносимости."
+      },
+      "website": "https://www.shellcheck.net/",
+      "repository": "https://github.com/koalaman/shellcheck",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "GPL-3.0",
+      "deployment": "local",
+      "tags": [
+        "shell",
+        "linting",
+        "static-analysis"
+      ],
+      "documentation": "https://github.com/koalaman/shellcheck",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/koalaman/shellcheck",
+          "https://api.github.com/repos/koalaman/shellcheck"
+        ]
+      }
+    },
+    {
+      "id": "sqlfluff",
+      "name": "SQLFluff",
+      "category": "code-quality",
+      "description": {
+        "en": "Lint and format SQL across multiple database dialects, including templated queries.",
+        "ru": "Проверка и форматирование SQL разных диалектов, включая запросы с шаблонизацией."
+      },
+      "website": "https://www.sqlfluff.com/",
+      "repository": "https://github.com/sqlfluff/sqlfluff",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "sql",
+        "linting",
+        "formatting"
+      ],
+      "documentation": "https://github.com/sqlfluff/sqlfluff",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/sqlfluff/sqlfluff",
+          "https://api.github.com/repos/sqlfluff/sqlfluff"
+        ]
+      }
+    },
+    {
+      "id": "taplo",
+      "name": "Taplo",
+      "category": "code-quality",
+      "description": {
+        "en": "Validate and format TOML configuration files with editor and language server integration.",
+        "ru": "Проверка и форматирование конфигураций TOML с интеграцией редакторов и языкового сервера."
+      },
+      "website": "https://taplo.tamasfe.dev/",
+      "repository": "https://github.com/tamasfe/taplo",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "toml",
+        "configuration",
+        "formatting"
+      ],
+      "documentation": "https://github.com/tamasfe/taplo",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/tamasfe/taplo",
+          "https://api.github.com/repos/tamasfe/taplo"
+        ]
+      }
     },
     {
       "id": "ty",
@@ -1682,6 +2027,74 @@
       "documentation": "https://www.pgadmin.org/docs/pgadmin4/latest/"
     },
     {
+      "id": "sqlc",
+      "name": "sqlc",
+      "category": "database-tools",
+      "description": {
+        "en": "Generate type-safe application code from SQL queries and database schema definitions.",
+        "ru": "Генерация типобезопасного кода приложения из SQL-запросов и описаний схемы базы данных."
+      },
+      "website": "https://sqlc.dev/",
+      "repository": "https://github.com/sqlc-dev/sqlc",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "sql",
+        "code-generation",
+        "database"
+      ],
+      "documentation": "https://github.com/sqlc-dev/sqlc",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/sqlc-dev/sqlc",
+          "https://api.github.com/repos/sqlc-dev/sqlc"
+        ]
+      }
+    },
+    {
+      "id": "bottom",
+      "name": "bottom",
+      "category": "debugging-profiling",
+      "description": {
+        "en": "Monitor process activity, CPU, memory, disks and networking through an interactive terminal interface.",
+        "ru": "Мониторинг процессов, CPU, памяти, дисков и сети в интерактивном терминальном интерфейсе."
+      },
+      "website": "https://bottom.pages.dev/",
+      "repository": "https://github.com/ClementTsang/bottom",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "system-monitoring",
+        "performance",
+        "tui"
+      ],
+      "documentation": "https://github.com/ClementTsang/bottom",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/ClementTsang/bottom",
+          "https://api.github.com/repos/ClementTsang/bottom"
+        ]
+      }
+    },
+    {
       "id": "gdb",
       "name": "GDB",
       "category": "debugging-profiling",
@@ -1715,6 +2128,41 @@
       },
       "documentation": "https://www.sourceware.org/gdb/documentation/",
       "notes": "GDB is GPL-3.0-or-later. The official manual documents supported targets and host configurations; availability depends on the target/host build."
+    },
+    {
+      "id": "hyperfine",
+      "name": "hyperfine",
+      "category": "debugging-profiling",
+      "description": {
+        "en": "Benchmark commands with repeated runs, statistical summaries and warmup support.",
+        "ru": "Сравнение скорости команд с повторными запусками, статистикой и прогревом."
+      },
+      "website": "https://github.com/sharkdp/hyperfine",
+      "repository": "https://github.com/sharkdp/hyperfine",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT OR Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "benchmark",
+        "performance",
+        "cli"
+      ],
+      "documentation": "https://github.com/sharkdp/hyperfine/blob/master/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/sharkdp/hyperfine",
+          "https://api.github.com/repos/sharkdp/hyperfine",
+          "https://github.com/sharkdp/hyperfine/blob/master/README.md"
+        ]
+      }
     },
     {
       "id": "lldb",
@@ -2516,6 +2964,40 @@
       "documentation": "https://sales.jetbrains.com/hc/en-gb/articles/18950890312210-The-free-non-commercial-licensing-FAQ"
     },
     {
+      "id": "lapce",
+      "name": "Lapce",
+      "category": "editors-ides",
+      "description": {
+        "en": "A Rust-based code editor with language intelligence, extensions and remote development support.",
+        "ru": "Редактор кода на Rust с интеллектуальными функциями, расширениями и удалённой разработкой."
+      },
+      "website": "https://lap.dev/lapce/",
+      "repository": "https://github.com/lapce/lapce",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "editor",
+        "rust",
+        "remote-development"
+      ],
+      "documentation": "https://github.com/lapce/lapce",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/lapce/lapce",
+          "https://api.github.com/repos/lapce/lapce"
+        ]
+      }
+    },
+    {
       "id": "neovim",
       "name": "Neovim",
       "category": "editors-ides",
@@ -2618,6 +3100,41 @@
         "sources": [
           "https://github.com/dandavison/delta",
           "https://github.com/dandavison/delta/blob/main/Cargo.toml"
+        ]
+      }
+    },
+    {
+      "id": "difftastic",
+      "name": "Difftastic",
+      "category": "git-version-control",
+      "description": {
+        "en": "Compare source code structurally rather than relying solely on changed lines.",
+        "ru": "Сравнение исходного кода по синтаксической структуре, а не только по изменившимся строкам."
+      },
+      "website": "https://difftastic.wilfred.me.uk/",
+      "repository": "https://github.com/Wilfred/difftastic",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "diff",
+        "git",
+        "code-review"
+      ],
+      "documentation": "https://github.com/Wilfred/difftastic/blob/master/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/Wilfred/difftastic",
+          "https://api.github.com/repos/Wilfred/difftastic",
+          "https://github.com/Wilfred/difftastic/blob/master/README.md"
         ]
       }
     },
@@ -2726,6 +3243,40 @@
         ]
       },
       "documentation": "https://cli.github.com/manual/"
+    },
+    {
+      "id": "jujutsu",
+      "name": "Jujutsu",
+      "category": "git-version-control",
+      "description": {
+        "en": "Manage changes and history using a Git-compatible version control system with first-class conflict tracking.",
+        "ru": "Управление изменениями и историей в Git-совместимой системе контроля версий с явным учётом конфликтов."
+      },
+      "website": "https://jj-vcs.dev/",
+      "repository": "https://github.com/jj-vcs/jj",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "git",
+        "version-control",
+        "workflow"
+      ],
+      "documentation": "https://github.com/jj-vcs/jj",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/jj-vcs/jj",
+          "https://api.github.com/repos/jj-vcs/jj"
+        ]
+      }
     },
     {
       "id": "lazygit",
@@ -3806,6 +4357,40 @@
       "documentation": "https://junegunn.github.io/fzf/"
     },
     {
+      "id": "gum",
+      "name": "Gum",
+      "category": "terminal-cli",
+      "description": {
+        "en": "Build interactive shell scripts with prompts, selection menus and styled terminal output.",
+        "ru": "Создание интерактивных shell-скриптов с запросами ввода, меню выбора и оформленным выводом."
+      },
+      "website": "https://github.com/charmbracelet/gum",
+      "repository": "https://github.com/charmbracelet/gum",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "shell",
+        "tui",
+        "automation"
+      ],
+      "documentation": "https://github.com/charmbracelet/gum",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/charmbracelet/gum",
+          "https://api.github.com/repos/charmbracelet/gum"
+        ]
+      }
+    },
+    {
       "id": "jq",
       "name": "jq",
       "category": "terminal-cli",
@@ -4118,6 +4703,41 @@
       }
     },
     {
+      "id": "mailpit",
+      "name": "Mailpit",
+      "category": "testing-qa",
+      "description": {
+        "en": "Capture outgoing test email through a local SMTP server and inspect messages in a web UI or API.",
+        "ru": "Перехват тестовых писем локальным SMTP-сервером с просмотром через веб-интерфейс или API."
+      },
+      "website": "https://mailpit.axllent.org/",
+      "repository": "https://github.com/axllent/mailpit",
+      "kind": "platform",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "self-hosted",
+      "tags": [
+        "smtp",
+        "email",
+        "integration-testing"
+      ],
+      "documentation": "https://github.com/axllent/mailpit/blob/develop/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/axllent/mailpit",
+          "https://api.github.com/repos/axllent/mailpit",
+          "https://github.com/axllent/mailpit/blob/develop/README.md"
+        ]
+      }
+    },
+    {
       "id": "playwright",
       "name": "Playwright",
       "category": "testing-qa",
@@ -4188,6 +4808,40 @@
       "notes": "The current pytest package requires Python 3.10 or newer and declares support for Windows, macOS, and POSIX/Unix systems."
     },
     {
+      "id": "schemathesis",
+      "name": "Schemathesis",
+      "category": "testing-qa",
+      "description": {
+        "en": "Generate property-based API tests from OpenAPI and GraphQL schemas to detect unexpected responses.",
+        "ru": "Генерация тестов API на основе свойств и схем OpenAPI или GraphQL для выявления неожиданных ответов."
+      },
+      "website": "https://schemathesis.readthedocs.io/",
+      "repository": "https://github.com/schemathesis/schemathesis",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "api-testing",
+        "property-based-testing",
+        "openapi"
+      ],
+      "documentation": "https://github.com/schemathesis/schemathesis",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/schemathesis/schemathesis",
+          "https://api.github.com/repos/schemathesis/schemathesis"
+        ]
+      }
+    },
+    {
       "id": "testcontainers",
       "name": "Testcontainers",
       "category": "testing-qa",
@@ -4223,6 +4877,40 @@
       },
       "documentation": "https://testcontainers.com/getting-started/",
       "notes": "Testcontainers is a family of language-specific libraries, not one single repository; for example, the Java implementation uses MIT and the Python implementation uses Apache-2.0. A Docker-API-compatible container runtime is required."
+    },
+    {
+      "id": "toxiproxy",
+      "name": "Toxiproxy",
+      "category": "testing-qa",
+      "description": {
+        "en": "Introduce controlled network latency and connection failures in test environments to exercise resilience.",
+        "ru": "Имитация задержек и обрывов соединений в тестовых окружениях для проверки отказоустойчивости."
+      },
+      "website": "https://github.com/Shopify/toxiproxy",
+      "repository": "https://github.com/Shopify/toxiproxy",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "resilience",
+        "integration-testing",
+        "network"
+      ],
+      "documentation": "https://github.com/Shopify/toxiproxy",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/Shopify/toxiproxy",
+          "https://api.github.com/repos/Shopify/toxiproxy"
+        ]
+      }
     },
     {
       "id": "vitest",

@@ -8,10 +8,10 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 94 |
-| Needs review | 21 |
+| Verified | 95 |
+| Needs review | 40 |
 | Pending | 0 |
-| **Total** | **115** |
+| **Total** | **135** |
 
 The machine-readable status and source URLs are stored on each entry in [`data/catalog.json`](../data/catalog.json). The validator enforces that reviewed entries include a date and at least one HTTPS source.
 
@@ -142,6 +142,33 @@ Added 21 non-duplicate tools. Five entries have sufficient source evidence for f
 | OpenTofu | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/opentofu/opentofu) |
 | mitmproxy | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/mitmproxy/mitmproxy) |
 
+## Expansion batch 2 — 2026-12-09
+
+All 20 upstream repositories were checked using the GitHub API: none were archived and each returned licence metadata. Selected upstream README files were inspected as well. GitHub's licence field is an initial signal, not proof of all licence conditions; platform, packaging and pricing claims remain provisional unless independently documented. Mailpit's README confirms desktop binary support and the repository reports MIT.
+
+| Entry | Status | Source |
+| --- | --- | --- |
+| watchexec | Needs review | [Repository](https://github.com/watchexec/watchexec) · [Metadata](https://api.github.com/repos/watchexec/watchexec) |
+| hyperfine | Needs review | [Repository](https://github.com/sharkdp/hyperfine) · [Metadata](https://api.github.com/repos/sharkdp/hyperfine) |
+| Difftastic | Needs review | [Repository](https://github.com/Wilfred/difftastic) · [Metadata](https://api.github.com/repos/Wilfred/difftastic) |
+| Jujutsu | Needs review | [Repository](https://github.com/jj-vcs/jj) · [Metadata](https://api.github.com/repos/jj-vcs/jj) |
+| git-cliff | Needs review | [Repository](https://github.com/orhun/git-cliff) · [Metadata](https://api.github.com/repos/orhun/git-cliff) |
+| Schemathesis | Needs review | [Repository](https://github.com/schemathesis/schemathesis) · [Metadata](https://api.github.com/repos/schemathesis/schemathesis) |
+| Mockoon | Needs review | [Repository](https://github.com/mockoon/mockoon) · [Metadata](https://api.github.com/repos/mockoon/mockoon) |
+| Mailpit | Verified | [Repository](https://github.com/axllent/mailpit) · [Metadata](https://api.github.com/repos/axllent/mailpit) |
+| Toxiproxy | Needs review | [Repository](https://github.com/Shopify/toxiproxy) · [Metadata](https://api.github.com/repos/Shopify/toxiproxy) |
+| SQLFluff | Needs review | [Repository](https://github.com/sqlfluff/sqlfluff) · [Metadata](https://api.github.com/repos/sqlfluff/sqlfluff) |
+| sqlc | Needs review | [Repository](https://github.com/sqlc-dev/sqlc) · [Metadata](https://api.github.com/repos/sqlc-dev/sqlc) |
+| actionlint | Needs review | [Repository](https://github.com/rhysd/actionlint) · [Metadata](https://api.github.com/repos/rhysd/actionlint) |
+| act | Needs review | [Repository](https://github.com/nektos/act) · [Metadata](https://api.github.com/repos/nektos/act) |
+| pre-commit | Needs review | [Repository](https://github.com/pre-commit/pre-commit) · [Metadata](https://api.github.com/repos/pre-commit/pre-commit) |
+| ShellCheck | Needs review | [Repository](https://github.com/koalaman/shellcheck) · [Metadata](https://api.github.com/repos/koalaman/shellcheck) |
+| Hadolint | Needs review | [Repository](https://github.com/hadolint/hadolint) · [Metadata](https://api.github.com/repos/hadolint/hadolint) |
+| Lapce | Needs review | [Repository](https://github.com/lapce/lapce) · [Metadata](https://api.github.com/repos/lapce/lapce) |
+| bottom | Needs review | [Repository](https://github.com/ClementTsang/bottom) · [Metadata](https://api.github.com/repos/ClementTsang/bottom) |
+| Gum | Needs review | [Repository](https://github.com/charmbracelet/gum) · [Metadata](https://api.github.com/repos/charmbracelet/gum) |
+| Taplo | Needs review | [Repository](https://github.com/tamasfe/taplo) · [Metadata](https://api.github.com/repos/tamasfe/taplo) |
+
 ## Audit rules
 
 - Prefer official project documentation, source repositories, and licence files.
@@ -155,4 +182,4 @@ Added 21 non-duplicate tools. Five entries have sufficient source evidence for f
 
 - Resolve the five seed follow-ups in [Issue #6](https://github.com/Onmaynec/awesome-dev-workbench/issues/6).
 - Complete outstanding platform, distribution and pricing checks on new provisional entries under [Issue #2](https://github.com/Onmaynec/awesome-dev-workbench/issues/2).
-- The original 94-entry first-pass audit remains recorded above. The catalogue now has 115 entries; the expansion target is at least 150.
+- The original 94-entry first-pass audit remains recorded above. The catalogue now has 135 entries; the expansion target is at least 150.

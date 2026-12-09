@@ -4,6 +4,10 @@ All notable catalogue and project changes are documented here.
 
 ## [Unreleased]
 
+### Expansion batch 2
+- Added 20 tools for benchmarking, structured diffs, version control, release automation, API and email testing, database code generation, CI validation, configuration linting, and editor productivity.
+- Catalogue now contains 135 entries. Repository identity, archive status and reported licences were checked for each new entry; outstanding metadata checks are recorded explicitly.
+
 ### Added
 - Expanded the catalogue from 94 to 115 entries with 21 tools covering everyday CLI work, builds, APIs, database workflows, release engineering, software supply-chain checks, dependency updates, monitoring, and infrastructure.
 - Recorded primary source URLs and explicit outstanding verification questions for new entries.
