@@ -309,12 +309,17 @@
         "agent",
         "vscode"
       ],
-      "notes": "The extension is open source; model-provider usage is billed separately.",
+      "notes": "The open-source extension and CLI are free for individual developers. Users pay for AI inference on a usage basis, either through their own provider keys or Cline's provider; enterprise features are separate.",
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/cline/cline/blob/main/LICENSE",
+          "https://cline.bot/pricing",
+          "https://docs.cline.bot/"
+        ]
+      },
+      "documentation": "https://docs.cline.bot/"
     },
     {
       "id": "continue",
@@ -375,11 +380,14 @@
         "editor",
         "agents"
       ],
-      "notes": "Proprietary product; plan limits and pricing can change.",
+      "notes": "Needs follow-up: the current cursor.com models-and-pricing documentation redirects to Grok Build / X Subscription documentation. Confirm product identity, ownership, and current catalogue scope before treating this as the standalone Cursor code editor.",
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://cursor.com/",
+          "https://cursor.com/docs/models-and-pricing"
+        ]
       }
     },
     {
@@ -511,12 +519,18 @@
         "testing",
         "collaboration"
       ],
-      "notes": "Free and paid plans have different limits and capabilities.",
+      "notes": "The Free plan is for a single individual; shared workspaces and collaboration features require a paid plan. Desktop apps are available for Windows, macOS, and Linux, with a web app as well.",
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://www.postman.com/pricing/",
+          "https://www.postman.com/product/",
+          "https://learning.postman.com/docs/getting-started/installation/install-app/",
+          "https://learning.postman.com/docs/administration/free-and-solo"
+        ]
+      },
+      "documentation": "https://learning.postman.com/docs/"
     },
     {
       "id": "swagger-editor",
@@ -1053,10 +1067,14 @@
         "refactoring"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/ast-grep/ast-grep/blob/main/LICENSE",
+          "https://ast-grep.github.io/guide/quick-start"
+        ]
+      },
+      "documentation": "https://ast-grep.github.io/guide/quick-start"
     },
     {
       "id": "opengrok",
@@ -1082,10 +1100,15 @@
         "cross-reference"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/oracle/opengrok/blob/master/LICENSE.txt",
+          "https://github.com/oracle/opengrok/wiki"
+        ]
+      },
+      "documentation": "https://github.com/oracle/opengrok/wiki",
+      "notes": "The distribution is CDDL-1.0 by default; individual files may carry explicit exceptions or additional third-party notices."
     },
     {
       "id": "sourcegraph",
@@ -1967,10 +1990,15 @@
         "terminal"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/helix-editor/helix/blob/master/LICENSE",
+          "https://docs.helix-editor.com/",
+          "https://github.com/helix-editor/helix"
+        ]
+      },
+      "documentation": "https://docs.helix-editor.com/"
     },
     {
       "id": "jetbrains-ides",
@@ -2024,7 +2052,7 @@
         "macos"
       ],
       "pricing": "free",
-      "license": "Apache-2.0",
+      "license": "Apache-2.0 (Vim-derived contributions retain the Vim licence)",
       "deployment": "local",
       "tags": [
         "editor",
@@ -2032,10 +2060,16 @@
         "lua"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/neovim/neovim/blob/master/LICENSE.txt",
+          "https://neovim.io/doc/user/",
+          "https://github.com/neovim/neovim"
+        ]
+      },
+      "documentation": "https://neovim.io/doc/user/",
+      "notes": "Neovim is primarily Apache-2.0 licensed; contributions copied from Vim retain the Vim licence unless separately relicensed."
     },
     {
       "id": "vscode",
@@ -2098,10 +2132,15 @@
         "collaboration"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/git/git/blob/master/COPYING",
+          "https://git-scm.com/docs",
+          "https://git-scm.com/"
+        ]
+      },
+      "documentation": "https://git-scm.com/docs"
     },
     {
       "id": "gitbutler",
@@ -2120,7 +2159,7 @@
         "macos"
       ],
       "pricing": "freemium",
-      "license": "AGPL-3.0",
+      "license": "FSL-1.1-MIT (Functional Source License; MIT future licence)",
       "deployment": "local",
       "tags": [
         "git",
@@ -2128,10 +2167,16 @@
         "workflow"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/gitbutlerapp/gitbutler/blob/master/LICENSE.md",
+          "https://docs.gitbutler.com/",
+          "https://gitbutler.com/pricing"
+        ]
+      },
+      "documentation": "https://docs.gitbutler.com/",
+      "notes": "GitButler uses Fair Source FSL-1.1-MIT, not an OSI-approved open-source licence. It restricts competing commercial use; an MIT licence becomes available on the second anniversary of each version's release. Pricing needs a separate confirmation."
     },
     {
       "id": "github-cli",
@@ -2193,10 +2238,14 @@
         "terminal"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/jesseduffield/lazygit/blob/master/LICENSE",
+          "https://github.com/jesseduffield/lazygit"
+        ]
+      },
+      "documentation": "https://github.com/jesseduffield/lazygit"
     },
     {
       "id": "bun",

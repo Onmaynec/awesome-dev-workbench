@@ -5,8 +5,9 @@ All notable catalogue and project changes are documented here.
 ## [Unreleased]
 
 ### Audit
-- Expanded source-backed verification to 54 entries; 2 additional entries are flagged for follow-up and 38 remain pending.
-- Corrected PlantUML's default licence, DevDocs' MPL-2.0 licence, and clarified the distinct content licences for Docusaurus, MDN, and Exercism.
+- Expanded source-backed verification to 62 entries; 4 additional entries are flagged for follow-up and 28 remain pending.
+- Corrected GitButler's Fair Source licence, clarified Neovim's Vim-derived licence exceptions, and added current pricing/usage notes for Cline and Postman.
+- Flagged Cursor for product-identity review after its current pricing documentation redirected to Grok Build / X Subscription.
 - Verified core language runtimes, package managers, build tools, code-quality tools, API/database clients, CI servers, Semgrep CE, and Kubernetes.
 
 ### Changed

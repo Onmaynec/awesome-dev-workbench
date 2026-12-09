@@ -8,9 +8,9 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 54 |
-| Needs review | 2 |
-| Pending | 38 |
+| Verified | 62 |
+| Needs review | 4 |
+| Pending | 28 |
 | **Total** | **94** |
 
 The machine-readable status and source URLs are stored on each entry in [`data/catalog.json`](../data/catalog.json). The validator enforces that reviewed entries include a date and at least one HTTPS source.
@@ -31,6 +31,16 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 | Testcontainers | Verified | Testcontainers is a family of language-specific libraries rather than one repository. For example, the Java implementation is MIT and the Python implementation is Apache-2.0; a Docker-API-compatible runtime is required. [Language support](https://testcontainers.com/getting-started/) · [Java licence](https://github.com/testcontainers/testcontainers-java/blob/main/LICENSE) · [Python licence](https://github.com/testcontainers/testcontainers-python/blob/main/LICENSE.txt) |
 | OpenTelemetry | Verified | OpenTelemetry is a multi-repository ecosystem. The catalogue now links to the specification repository rather than implying that the Collector repository represents the entire project. [Documentation](https://opentelemetry.io/docs/) · [Specification repository](https://github.com/open-telemetry/opentelemetry-specification) |
 | The Odin Project | Verified | The curriculum repository is CC BY-NC-SA 4.0; the main website source code is MIT. The curriculum cannot be reused commercially without permission. [FAQ](https://www.theodinproject.com/faq) · [Curriculum licence](https://github.com/TheOdinProject/curriculum/blob/main/license.md) |
+| Git | Verified | Git's source distribution includes the GNU General Public License, Version 2. [COPYING](https://github.com/git/git/blob/master/COPYING) · [Documentation](https://git-scm.com/docs) |
+| Neovim | Verified | Neovim is primarily Apache-2.0 licensed; contributions copied from Vim retain the Vim licence unless separately relicensed. [LICENSE](https://github.com/neovim/neovim/blob/master/LICENSE.txt) · [User docs](https://neovim.io/doc/user/) |
+| Helix | Verified | Helix is MPL-2.0 licensed. [LICENSE](https://github.com/helix-editor/helix/blob/master/LICENSE) · [Documentation](https://docs.helix-editor.com/) |
+| GitButler | Needs review | The repository uses Functional Source License 1.1, MIT Future License (FSL-1.1-MIT), not AGPL-3.0. It restricts competing commercial use and grants a future MIT licence two years after each version is made available. Current pricing still needs confirmation. [LICENSE](https://github.com/gitbutlerapp/gitbutler/blob/master/LICENSE.md) · [Docs](https://docs.gitbutler.com/) |
+| lazygit | Verified | lazygit is MIT-licensed and provides binaries for Windows, macOS, Linux, and FreeBSD. [LICENSE](https://github.com/jesseduffield/lazygit/blob/master/LICENSE) · [Repository and install instructions](https://github.com/jesseduffield/lazygit) |
+| ast-grep | Verified | ast-grep is MIT-licensed and can be installed through npm, Cargo, Homebrew, MacPorts, and pip. [LICENSE](https://github.com/ast-grep/ast-grep/blob/main/LICENSE) · [Quick start](https://ast-grep.github.io/guide/quick-start) |
+| OpenGrok | Verified | OpenGrok is distributed under CDDL 1.0 by default, with file-specific exceptions and third-party notices. [LICENSE](https://github.com/oracle/opengrok/blob/master/LICENSE.txt) · [Wiki](https://github.com/oracle/opengrok/wiki) |
+| Postman | Verified | Postman offers Free, Solo, Team, and Enterprise plans. The Free plan is single-player; the desktop app supports Windows, macOS, and Linux, and there is a web app. [Pricing](https://www.postman.com/pricing/) · [Platform and plans](https://www.postman.com/product/) · [Install docs](https://learning.postman.com/docs/getting-started/installation/install-app/) |
+| Cline | Verified | Cline's open-source extension and CLI are free for individuals; users pay for AI inference on a usage basis, with BYOK supported. Enterprise features are separate. [LICENSE](https://github.com/cline/cline/blob/main/LICENSE) · [Pricing](https://cline.bot/pricing) |
+| Cursor | Needs review | The current `cursor.com/docs/models-and-pricing` URL redirects to Grok Build / X Subscription documentation. Confirm the product's current identity, ownership, and whether the entry still refers to the standalone Cursor code editor before retaining it. [Current docs URL](https://cursor.com/docs/models-and-pricing) |
 | Docusaurus | Verified | The software is MIT-licensed; documentation files in the repository are separately licensed CC BY 4.0. [Repository](https://github.com/facebook/docusaurus) · [Docs](https://docusaurus.io/docs) |
 | Mermaid | Verified | Mermaid is MIT-licensed and provides text-based diagrams for documentation and software design. [LICENSE](https://github.com/mermaid-js/mermaid/blob/develop/LICENSE) · [Docs](https://mermaid.js.org/intro/) |
 | PlantUML | Verified | The default source is GPL-3.0-or-later. Separate subprojects provide LGPL, Apache-2.0, BSD, EPL, and MIT alternatives; users must choose the distribution matching their needs. [Licensing guide](https://github.com/plantuml/plantuml/blob/master/LICENSES.md) |
@@ -87,4 +97,4 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 
 ## Remaining work
 
-The 38 pending entries still need source checks. The DevDocs entry needs a maintenance-status decision. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.
+The 28 pending entries still need source checks. Follow-up decisions remain open for Continue, DevDocs, GitButler, and Cursor. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.
