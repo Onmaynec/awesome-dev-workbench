@@ -1,0 +1,10 @@
+[project]
+name = "awesome-dev-workbench"
+version = "0.1.0"
+description = "A curated catalogue of useful tools and resources for software developers."
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+readme = "README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

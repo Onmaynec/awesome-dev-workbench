@@ -1,0 +1,47 @@
+name: Suggest a developer tool
+description: Propose a useful tool, library, service, or learning resource for the catalogue.
+title: "[Suggestion]: "
+labels: []
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Tool or project name
+      placeholder: Example: Playwright
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Official website
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: repository
+    attributes:
+      label: Source repository (if available)
+      placeholder: https://github.com/owner/repository
+    validations:
+      required: false
+  - type: input
+    id: category
+    attributes:
+      label: Suggested category
+      placeholder: Testing & QA
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: What does it do, and why is it useful?
+      description: Describe a concrete developer workflow or problem it improves.
+    validations:
+      required: true
+  - type: textarea
+    id: metadata
+    attributes:
+      label: Licence, pricing, platforms, and deployment
+      description: Include official sources for claims where possible.
+    validations:
+      required: false

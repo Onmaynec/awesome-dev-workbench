@@ -1,0 +1,43 @@
+# Roadmap
+
+The roadmap prioritises catalogue quality and maintainability before building a separate website.
+
+## v0.1.0 — Foundation & Seed Catalogue
+
+- [x] Establish the repository structure and bilingual project overview.
+- [x] Define categories and a consistent entry schema.
+- [x] Add an initial cross-section of developer tools and resources.
+- [x] Add catalogue validation and README generation.
+- [x] Add tests and GitHub Actions CI.
+- [x] Document curation, contribution, and licensing rules.
+
+## v0.2.0 — Verified Catalogue Expansion
+
+- [ ] Review every seed entry against official product and licensing sources.
+- [ ] Add missing documentation links and material limitations.
+- [ ] Expand the catalogue to at least 150 carefully selected entries.
+- [ ] Add additional categories only where the taxonomy needs them.
+- [ ] Introduce a review date and maintenance-status policy.
+
+## v0.3.0 — Discovery & Comparisons
+
+- [ ] Add curated comparison guides for high-overlap tool families.
+- [ ] Add workflow-based collections for backend, frontend, Rust, Python, and solo developers.
+- [ ] Improve tags and add cross-category discovery indexes.
+- [ ] Add a report for stale, duplicate, or incomplete entries.
+
+## v0.4.0 — Maintenance Automation
+
+- [ ] Add scheduled link checks with rate limiting and clear failure reports.
+- [ ] Add repository activity checks without treating commit frequency as a quality score.
+- [ ] Add a contribution preview that renders README changes in CI.
+- [ ] Add a documented process for archived and discontinued tools.
+
+## v1.0.0 — Stable Catalogue
+
+- [ ] Complete the first full curation pass.
+- [ ] Establish predictable review and release practices.
+- [ ] Publish a stable schema and contribution policy.
+- [ ] Evaluate a searchable web interface only after the dataset and workflow are mature.
+
+Roadmap items are goals, not promises or a ranking of project importance. Scope may change as the catalogue develops.

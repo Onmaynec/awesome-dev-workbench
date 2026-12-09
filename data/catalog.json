@@ -271,7 +271,8 @@
         "editor",
         "extensions",
         "debugging"
-      ]
+      ],
+      "notes": "The MIT licence applies to Code - OSS; the Microsoft-branded distribution includes additional terms."
     },
     {
       "id": "neovim",
@@ -346,7 +347,8 @@
         "ide",
         "refactoring",
         "language-tools"
-      ]
+      ],
+      "notes": "Availability and pricing vary by IDE and edition; several IDEs have free options."
     },
     {
       "id": "codex-cli",
@@ -371,7 +373,8 @@
         "ai",
         "agent",
         "terminal"
-      ]
+      ],
+      "notes": "Model access and billing depend on the connected account or provider."
     },
     {
       "id": "aider",
@@ -396,7 +399,8 @@
         "ai",
         "pair-programming",
         "git"
-      ]
+      ],
+      "notes": "The CLI is open source; model-provider usage is billed separately."
     },
     {
       "id": "continue",
@@ -421,7 +425,8 @@
         "ai",
         "ide",
         "agents"
-      ]
+      ],
+      "notes": "The core is open source; hosted features may have separate plans."
     },
     {
       "id": "cline",
@@ -446,7 +451,8 @@
         "ai",
         "agent",
         "vscode"
-      ]
+      ],
+      "notes": "The extension is open source; model-provider usage is billed separately."
     },
     {
       "id": "cursor",
@@ -471,7 +477,8 @@
         "ai",
         "editor",
         "agents"
-      ]
+      ],
+      "notes": "Proprietary product; plan limits and pricing can change."
     },
     {
       "id": "windows-terminal",
@@ -768,7 +775,8 @@
         "code-search",
         "code-intelligence",
         "enterprise"
-      ]
+      ],
+      "notes": "Capabilities and deployment options vary by product edition."
     },
     {
       "id": "opengrok",
@@ -1399,7 +1407,7 @@
         "ru": "Библиотеки для запуска настоящих зависимостей — баз данных и брокеров — во временных контейнерах во время тестов."
       },
       "website": "https://testcontainers.com/",
-      "repository": "https://github.com/testcontainers/testcontainers-python",
+      "repository": null,
       "kind": "library",
       "platforms": [
         "windows",
@@ -1562,7 +1570,8 @@
         "api-client",
         "testing",
         "collaboration"
-      ]
+      ],
+      "notes": "Free and paid plans have different limits and capabilities."
     },
     {
       "id": "hoppscotch",
@@ -1749,9 +1758,7 @@
       "repository": "https://github.com/moby/moby",
       "kind": "platform",
       "platforms": [
-        "windows",
-        "linux",
-        "macos"
+        "linux"
       ],
       "pricing": "free",
       "license": "Apache-2.0",
@@ -1799,7 +1806,6 @@
       "repository": "https://github.com/NixOS/nix",
       "kind": "cli",
       "platforms": [
-        "windows",
         "linux",
         "macos"
       ],
@@ -1857,7 +1863,8 @@
         "cloud-development",
         "github",
         "dev-environment"
-      ]
+      ],
+      "notes": "Usage and included quotas depend on the GitHub account plan."
     },
     {
       "id": "github-actions",
@@ -1880,7 +1887,8 @@
         "ci",
         "automation",
         "github"
-      ]
+      ],
+      "notes": "Usage quotas and billing depend on repository visibility and account plan."
     },
     {
       "id": "jenkins",
@@ -1952,7 +1960,8 @@
         "ci",
         "gitlab",
         "pipelines"
-      ]
+      ],
+      "notes": "GitLab components and editions have different licensing and feature terms."
     },
     {
       "id": "coolify",
@@ -2021,7 +2030,8 @@
         "hosting",
         "deployment",
         "edge"
-      ]
+      ],
+      "notes": "Usage-based pricing; check current resource and region rates."
     },
     {
       "id": "render",
@@ -2044,7 +2054,8 @@
         "hosting",
         "deployment",
         "platform"
-      ]
+      ],
+      "notes": "Plan availability and limits vary by service type."
     },
     {
       "id": "prometheus",
@@ -2386,7 +2397,8 @@
         "design",
         "prototyping",
         "collaboration"
-      ]
+      ],
+      "notes": "Free and paid plans are available; the product is proprietary."
     },
     {
       "id": "storybook",
@@ -2543,7 +2555,7 @@
         "web"
       ],
       "pricing": "free",
-      "license": "CC-BY-SA-4.0 (curriculum content)",
+      "license": "Multiple (curriculum content and source code have separate terms)",
       "deployment": "n/a",
       "tags": [
         "learning",

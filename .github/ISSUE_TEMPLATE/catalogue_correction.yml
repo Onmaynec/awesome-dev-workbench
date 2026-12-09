@@ -1,0 +1,24 @@
+name: Catalogue correction
+description: Report outdated, inaccurate, or broken catalogue information.
+title: "[Correction]: "
+labels: []
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry ID or project name
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is incorrect or outdated?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Official source or evidence
+      description: Link to the current official information if possible.
+    validations:
+      required: false
