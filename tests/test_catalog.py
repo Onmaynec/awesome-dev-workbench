@@ -38,7 +38,7 @@ class CatalogueTests(unittest.TestCase):
         for entry in self.catalog["entries"]:
             verification = entry["verification"]
             if verification["status"] in {"verified", "needs-review"}:
-                self.assertRegex(verification["checked_on"], r"^\\d{4}-\\d{2}-\\d{2}$")
+                self.assertRegex(verification["checked_on"], r"^\d{4}-\d{2}-\d{2}$")
                 self.assertTrue(verification["sources"])
             else:
                 self.assertIsNone(verification["checked_on"])

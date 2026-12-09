@@ -11,7 +11,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "data" / "catalog.json"
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
-DATE_RE = re.compile(r"^\\d{4}-\\d{2}-\\d{2}$")
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 KINDS = {"app", "cli", "library", "framework", "platform", "service", "documentation", "learning-resource", "language", "runtime"}
 PLATFORMS = {"windows", "linux", "macos", "web", "android", "ios", "any"}
 PRICING = {"free", "freemium", "paid", "open-core", "usage-based", "varies", "unknown"}
@@ -61,7 +61,7 @@ def validate_catalog(data: dict) -> list[str]:
         return ["catalogue root must be an object"]
     if data.get("schema_version") != 1:
         errors.append("schema_version must be 1")
-    if not re.fullmatch(r"\\d+\\.\\d+\\.\\d+", str(data.get("catalog_version", ""))):
+    if not re.fullmatch(r"\d+\.\d+\.\d+", str(data.get("catalog_version", ""))):
         errors.append("catalog_version must use semantic versioning")
     categories, entries = data.get("categories"), data.get("entries")
     if not isinstance(categories, list) or not categories:
