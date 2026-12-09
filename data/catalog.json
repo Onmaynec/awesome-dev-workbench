@@ -1527,19 +1527,26 @@
       "platforms": [
         "linux"
       ],
-      "pricing": "free",
+      "pricing": "freemium",
       "license": "Apache-2.0",
-      "deployment": "self-hosted",
+      "deployment": "hybrid",
       "tags": [
         "deployment",
         "self-hosted",
         "platform"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/coollabsio/coolify/blob/main/LICENSE",
+          "https://coolify.io/pricing",
+          "https://coolify.io/docs/start-with-self-hosted",
+          "https://coolify.io/docs/usage"
+        ]
+      },
+      "documentation": "https://coolify.io/docs/",
+      "notes": "Self-hosted Coolify is free with all features; Coolify Cloud is a paid managed control-plane service. Your application workloads still run on servers you provide."
     },
     {
       "id": "dokku",
@@ -1564,10 +1571,15 @@
         "self-hosted"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/dokku/dokku/blob/master/LICENSE",
+          "https://github.com/dokku/dokku",
+          "https://dokku.com/docs/getting-started/installation/"
+        ]
+      },
+      "documentation": "https://dokku.com/docs/getting-started/installation/"
     },
     {
       "id": "flyio",
@@ -1591,12 +1603,17 @@
         "deployment",
         "edge"
       ],
-      "notes": "Usage-based pricing; check current resource and region rates.",
+      "notes": "Fly.io offers a limited free allowance and pay-as-you-go billing for compute, storage, and networking. Rates vary by region and resource configuration.",
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://fly.io/",
+          "https://fly.io/pricing/",
+          "https://www.fly.io/docs/about/pricing/"
+        ]
+      },
+      "documentation": "https://fly.io/docs/about/pricing/"
     },
     {
       "id": "render",
@@ -1620,12 +1637,17 @@
         "deployment",
         "platform"
       ],
-      "notes": "Plan availability and limits vary by service type.",
+      "notes": "Render has a free Hobby workspace plan and limited free service tiers; production compute, storage, bandwidth, and higher workspace tiers are billed separately.",
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://render.com/",
+          "https://render.com/pricing",
+          "https://render.com/docs"
+        ]
+      },
+      "documentation": "https://render.com/docs"
     },
     {
       "id": "excalidraw",
@@ -1683,12 +1705,18 @@
         "prototyping",
         "collaboration"
       ],
-      "notes": "Free and paid plans are available; the product is proprietary.",
+      "notes": "Starter is free with limited files and features. Professional, Organization, and Enterprise plans charge by seat type; view/comment seats can remain free.",
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://www.figma.com/",
+          "https://www.figma.com/pricing/",
+          "https://www.figma.com/pricing-faq/",
+          "https://help.figma.com/hc/en-us/articles/29717597009431-Guide-to-billing-at-Figma"
+        ]
+      },
+      "documentation": "https://help.figma.com/hc/en-us/articles/29717597009431-Guide-to-billing-at-Figma"
     },
     {
       "id": "penpot",
@@ -1775,7 +1803,7 @@
         "macos"
       ],
       "pricing": "free",
-      "license": "MIT",
+      "license": "MIT (code) / CC-BY-4.0 (specification content)",
       "deployment": "local",
       "tags": [
         "dev-environment",
@@ -1783,10 +1811,17 @@
         "reproducibility"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://containers.dev/",
+          "https://github.com/devcontainers/spec",
+          "https://github.com/devcontainers/spec/blob/main/LICENSE",
+          "https://github.com/devcontainers/spec/blob/main/LICENSE-CODE"
+        ]
+      },
+      "documentation": "https://containers.dev/",
+      "notes": "The specification repository uses CC BY 4.0 for spec content and MIT for code. The Dev Container Specification is distinct from individual tools and reference implementations."
     },
     {
       "id": "devenv",
@@ -1839,12 +1874,17 @@
         "github",
         "dev-environment"
       ],
-      "notes": "Usage and included quotas depend on the GitHub account plan.",
+      "notes": "Personal GitHub accounts include a monthly compute/storage quota. Organization and Enterprise accounts do not receive the same personal free allowance; usage beyond included quotas is billed.",
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/features/codespaces",
+          "https://docs.github.com/en/billing/concepts/product-billing/github-codespaces",
+          "https://docs.github.com/en/codespaces/troubleshooting/troubleshooting-included-usage"
+        ]
+      },
+      "documentation": "https://docs.github.com/en/billing/concepts/product-billing/github-codespaces"
     },
     {
       "id": "nix",
@@ -1975,10 +2015,16 @@
         "static-site"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://www.mkdocs.org/",
+          "https://www.mkdocs.org/about/license/",
+          "https://www.mkdocs.org/user-guide/installation/"
+        ]
+      },
+      "documentation": "https://www.mkdocs.org/user-guide/installation/",
+      "notes": "MkDocs is BSD-2-Clause licensed and requires Python and pip. The official installation guide documents Windows-specific PATH considerations."
     },
     {
       "id": "plantuml",

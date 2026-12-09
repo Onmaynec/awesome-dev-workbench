@@ -8,9 +8,9 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 71 |
+| Verified | 79 |
 | Needs review | 4 |
-| Pending | 19 |
+| Pending | 11 |
 | **Total** | **94** |
 
 The machine-readable status and source URLs are stored on each entry in [`data/catalog.json`](../data/catalog.json). The validator enforces that reviewed entries include a date and at least one HTTPS source.
@@ -31,6 +31,14 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 | Testcontainers | Verified | Testcontainers is a family of language-specific libraries rather than one repository. For example, the Java implementation is MIT and the Python implementation is Apache-2.0; a Docker-API-compatible runtime is required. [Language support](https://testcontainers.com/getting-started/) · [Java licence](https://github.com/testcontainers/testcontainers-java/blob/main/LICENSE) · [Python licence](https://github.com/testcontainers/testcontainers-python/blob/main/LICENSE.txt) |
 | OpenTelemetry | Verified | OpenTelemetry is a multi-repository ecosystem. The catalogue now links to the specification repository rather than implying that the Collector repository represents the entire project. [Documentation](https://opentelemetry.io/docs/) · [Specification repository](https://github.com/open-telemetry/opentelemetry-specification) |
 | The Odin Project | Verified | The curriculum repository is CC BY-NC-SA 4.0; the main website source code is MIT. The curriculum cannot be reused commercially without permission. [FAQ](https://www.theodinproject.com/faq) · [Curriculum licence](https://github.com/TheOdinProject/curriculum/blob/main/license.md) |
+| Coolify | Verified | Self-hosted Coolify is free with all features; Coolify Cloud is a paid managed control-plane service. Applications still run on servers supplied by the user. [Pricing](https://coolify.io/pricing) · [Self-hosting](https://coolify.io/docs/start-with-self-hosted) |
+| Dokku | Verified | Dokku is MIT-licensed and targets supported Linux server distributions such as Ubuntu and Debian. [LICENSE](https://github.com/dokku/dokku/blob/master/LICENSE) · [Install guide](https://dokku.com/docs/getting-started/installation/) |
+| Fly.io | Verified | Fly.io offers a limited free allowance and pay-as-you-go billing for compute, storage, and networking; rates depend on region and resource configuration. [Pricing](https://fly.io/pricing/) · [Resource billing](https://www.fly.io/docs/about/pricing/) |
+| Render | Verified | Render has a free Hobby workspace plan and limited free service tiers; production compute, storage, bandwidth, and higher workspace tiers are billed separately. [Pricing](https://render.com/pricing) · [Docs](https://render.com/docs) |
+| Figma | Verified | Starter is free with limited files/features. Professional, Organization, and Enterprise plans charge by seat type; view/comment seats can remain free. [Pricing](https://www.figma.com/pricing/) · [Billing guide](https://help.figma.com/hc/en-us/articles/29717597009431-Guide-to-billing-at-Figma) |
+| Development Containers | Verified | The specification repository uses CC BY 4.0 for specification content and MIT for code. The spec is distinct from individual tools and reference implementations. [Repository](https://github.com/devcontainers/spec) · [Specification site](https://containers.dev/) |
+| MkDocs | Verified | MkDocs is BSD-2-Clause licensed and requires Python and pip. Its installation guide documents Windows-specific PATH considerations. [Licence](https://www.mkdocs.org/about/license/) · [Installation](https://www.mkdocs.org/user-guide/installation/) |
+| GitHub Codespaces | Verified | Personal GitHub accounts include a monthly compute/storage quota. Organization and Enterprise accounts do not receive the same personal free allowance; usage beyond included quotas is billed. [Billing](https://docs.github.com/en/billing/concepts/product-billing/github-codespaces) · [Included usage](https://docs.github.com/en/codespaces/troubleshooting/troubleshooting-included-usage) |
 | Hoppscotch | Verified | The Community Edition is free, self-hostable, and MIT-licensed. Enterprise Edition adds SSO, audit logs, and other enterprise features. [README](https://github.com/hoppscotch/hoppscotch/blob/main/README.md) · [Self-hosting](https://docs.hoppscotch.io/documentation/self-host/getting-started) |
 | Swagger Editor | Verified | Swagger Editor is Apache-2.0 licensed and can be used in the browser or self-hosted with the official Docker image. [README and licence](https://github.com/swagger-api/swagger-editor/blob/main/README.md) · [NOTICE](https://github.com/swagger-api/swagger-editor/blob/main/NOTICE) |
 | GitHub Actions | Verified | Standard GitHub-hosted runner usage is free for public repositories and self-hosted runners. Private repositories receive plan-dependent included compute; eligible overages are billed. [Billing and usage](https://docs.github.com/en/actions/concepts/billing-and-usage) |
@@ -106,4 +114,4 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 
 ## Remaining work
 
-The 19 pending entries still need source checks. Follow-up decisions remain open for Continue, DevDocs, GitButler, and Cursor. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.
+The 11 pending entries still need source checks. Follow-up decisions remain open for Continue, DevDocs, GitButler, and Cursor. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.

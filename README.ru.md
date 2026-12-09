@@ -31,7 +31,7 @@ Awesome Dev Workbench помогает находить надёжные инс�
 
 **94 инструментов · 22 категорий**
 
-**Проверка:** 71 проверено · 4 требуют внимания · 19 ожидают проверки
+**Проверка:** 79 проверено · 4 требуют внимания · 11 ожидают проверки
 
 | Категория | Инструменты |
 | --- | ---: |
@@ -208,9 +208,9 @@ API-клиенты, редакторы схем и инструменты про
 
 Воспроизводимые окружения, dev-контейнеры и облачные рабочие пространства.
 
-- **Development Containers** — Открытая спецификация и инструменты для описания воспроизводимых сред разработки в контейнерах. ([Сайт](https://containers.dev/) · [Исходный код](https://github.com/devcontainers/spec); `free` · `MIT`)
+- **Development Containers** — Открытая спецификация и инструменты для описания воспроизводимых сред разработки в контейнерах. ([Сайт](https://containers.dev/) · [Исходный код](https://github.com/devcontainers/spec); `free` · `MIT (code) / CC-BY-4.0 (specification content)`) — The specification repository uses CC BY 4.0 for spec content and MIT for code. The Dev Container Specification is distinct from individual tools and reference implementations.
 - **devenv** — Инструмент для создания воспроизводимых окружений разработчика на базе Nix. ([Сайт](https://devenv.sh/) · [Исходный код](https://github.com/cachix/devenv); `free` · `MIT`)
-- **GitHub Codespaces** — Облачные среды разработки, конфигурируемые непосредственно из репозитория. ([Сайт](https://github.com/features/codespaces); `usage-based` · `Proprietary`) — Usage and included quotas depend on the GitHub account plan.
+- **GitHub Codespaces** — Облачные среды разработки, конфигурируемые непосредственно из репозитория. ([Сайт](https://github.com/features/codespaces); `usage-based` · `Proprietary`) — Personal GitHub accounts include a monthly compute/storage quota. Organization and Enterprise accounts do not receive the same personal free allowance; usage beyond included quotas is billed.
 - **Nix** — Воспроизводимый менеджер пакетов и система сборки для декларативных окружений разработки. ([Сайт](https://nixos.org/) · [Исходный код](https://github.com/NixOS/nix); `free` · `LGPL-2.1-or-later`)
 
 <a id="ci-cd-automation"></a>
@@ -228,10 +228,10 @@ API-клиенты, редакторы схем и инструменты про
 
 Платформы и инструменты для развёртывания, размещения и эксплуатации приложений.
 
-- **Coolify** — Открытая self-hosted платформа для развёртывания приложений, баз данных и сервисов. ([Сайт](https://coolify.io/) · [Исходный код](https://github.com/coollabsio/coolify); `free` · `Apache-2.0`)
+- **Coolify** — Открытая self-hosted платформа для развёртывания приложений, баз данных и сервисов. ([Сайт](https://coolify.io/) · [Исходный код](https://github.com/coollabsio/coolify); `freemium` · `Apache-2.0`) — Self-hosted Coolify is free with all features; Coolify Cloud is a paid managed control-plane service. Your application workloads still run on servers you provide.
 - **Dokku** — Лёгкая открытая PaaS-платформа для развёртывания приложений на собственном сервере. ([Сайт](https://dokku.com/) · [Исходный код](https://github.com/dokku/dokku); `free` · `MIT`)
-- **Fly.io** — Платформа для размещения приложений ближе к пользователям в распределённой глобальной инфраструктуре. ([Сайт](https://fly.io/); `usage-based` · `Proprietary`) — Usage-based pricing; check current resource and region rates.
-- **Render** — Облачная платформа для размещения web-сервисов, статических сайтов, баз данных и фоновых задач. ([Сайт](https://render.com/); `freemium` · `Proprietary`) — Plan availability and limits vary by service type.
+- **Fly.io** — Платформа для размещения приложений ближе к пользователям в распределённой глобальной инфраструктуре. ([Сайт](https://fly.io/); `usage-based` · `Proprietary`) — Fly.io offers a limited free allowance and pay-as-you-go billing for compute, storage, and networking. Rates vary by region and resource configuration.
+- **Render** — Облачная платформа для размещения web-сервисов, статических сайтов, баз данных и фоновых задач. ([Сайт](https://render.com/); `freemium` · `Proprietary`) — Render has a free Hobby workspace plan and limited free service tiers; production compute, storage, bandwidth, and higher workspace tiers are billed separately.
 
 <a id="monitoring-observability"></a>
 ### Мониторинг и наблюдаемость
@@ -260,7 +260,7 @@ API-клиенты, редакторы схем и инструменты про
 
 - **Docusaurus** — Генератор сайтов документации, предназначенный для технических руководств и сайтов проектов. ([Сайт](https://docusaurus.io/) · [Исходный код](https://github.com/facebook/docusaurus); `free` · `MIT`) — Docusaurus software is MIT-licensed. Documentation files in the repository are separately licensed under CC BY 4.0.
 - **Mermaid** — Инструмент текстового описания блок-схем, sequence-диаграмм, архитектурных схем и других диаграмм. ([Сайт](https://mermaid.js.org/) · [Исходный код](https://github.com/mermaid-js/mermaid); `free` · `MIT`)
-- **MkDocs** — Генератор статических сайтов для документации проектов, написанной в Markdown. ([Сайт](https://www.mkdocs.org/) · [Исходный код](https://github.com/mkdocs/mkdocs); `free` · `BSD-2-Clause`)
+- **MkDocs** — Генератор статических сайтов для документации проектов, написанной в Markdown. ([Сайт](https://www.mkdocs.org/) · [Исходный код](https://github.com/mkdocs/mkdocs); `free` · `BSD-2-Clause`) — MkDocs is BSD-2-Clause licensed and requires Python and pip. The official installation guide documents Windows-specific PATH considerations.
 - **PlantUML** — Инструмент генерации UML и других технических диаграмм из текстовых описаний. ([Сайт](https://plantuml.com/) · [Исходный код](https://github.com/plantuml/plantuml); `free` · `GPL-3.0-or-later (default; alternative licensed subprojects are available)`) — The default PlantUML source is GPL-3.0-or-later. Separate subprojects are also offered under LGPL, Apache-2.0, BSD, EPL, and MIT; check the exact distribution you use.
 
 <a id="design-prototyping"></a>
@@ -269,7 +269,7 @@ API-клиенты, редакторы схем и инструменты про
 Дизайн интерфейсов, прототипирование, документация компонентов и визуальная совместная работа.
 
 - **Excalidraw** — Виртуальная доска для набросков диаграмм, процессов и архитектуры в стиле от руки. ([Сайт](https://excalidraw.com/) · [Исходный код](https://github.com/excalidraw/excalidraw); `freemium` · `MIT`) — The Excalidraw editor is free and MIT-licensed. Excalidraw+ is a separate paid hosted offering.
-- **Figma** — Платформа совместного проектирования интерфейсов и прототипирования для продуктовых и инженерных команд. ([Сайт](https://www.figma.com/); `freemium` · `Proprietary`) — Free and paid plans are available; the product is proprietary.
+- **Figma** — Платформа совместного проектирования интерфейсов и прототипирования для продуктовых и инженерных команд. ([Сайт](https://www.figma.com/); `freemium` · `Proprietary`) — Starter is free with limited files and features. Professional, Organization, and Enterprise plans charge by seat type; view/comment seats can remain free.
 - **Penpot** — Открытая платформа дизайна и прототипирования интерфейсов с поддержкой совместной работы над дизайн-системами. ([Сайт](https://penpot.app/) · [Исходный код](https://github.com/penpot/penpot); `freemium` · `MPL-2.0`)
 - **Storybook** — Среда разработки для создания, тестирования и документирования UI-компонентов в изоляции. ([Сайт](https://storybook.js.org/) · [Исходный код](https://github.com/storybookjs/storybook); `free` · `MIT`)
 
