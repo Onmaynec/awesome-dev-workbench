@@ -501,6 +501,41 @@
       "notes": "The Community Edition is free, self-hostable, and MIT-licensed. Enterprise Edition adds managed/on-prem features such as SSO, audit logs, and enterprise support."
     },
     {
+      "id": "httpie-cli",
+      "name": "HTTPie CLI",
+      "category": "api-development",
+      "description": {
+        "en": "Send HTTP requests with convenient JSON handling and readable terminal output.",
+        "ru": "Отправка HTTP-запросов с удобной обработкой JSON и читаемым выводом в терминале."
+      },
+      "website": "https://httpie.io/cli",
+      "repository": "https://github.com/httpie/cli",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "BSD-3-Clause",
+      "deployment": "local",
+      "tags": [
+        "http",
+        "api",
+        "cli"
+      ],
+      "documentation": "https://github.com/httpie/cli",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/httpie/cli",
+          "https://github.com/httpie/cli/blob/master/LICENSE"
+        ]
+      },
+      "notes": "This entry covers the open-source CLI, not the separate commercial HTTPie products."
+    },
+    {
       "id": "postman",
       "name": "Postman",
       "category": "api-development",
@@ -643,6 +678,39 @@
       "documentation": "https://esbuild.github.io/getting-started/"
     },
     {
+      "id": "just",
+      "name": "just",
+      "category": "build-systems",
+      "description": {
+        "en": "Define reusable project commands in a justfile instead of remembering long shell commands.",
+        "ru": "Хранение повторяемых команд проекта в justfile вместо длинных команд оболочки."
+      },
+      "website": "https://github.com/casey/just",
+      "repository": "https://github.com/casey/just",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "CC0-1.0",
+      "deployment": "local",
+      "tags": [
+        "automation",
+        "task-runner",
+        "workflow"
+      ],
+      "documentation": "https://github.com/casey/just",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/casey/just"
+        ]
+      }
+    },
+    {
       "id": "nx",
       "name": "Nx",
       "category": "build-systems",
@@ -677,6 +745,39 @@
       },
       "documentation": "https://nx.dev/docs/getting-started/installation",
       "notes": "The Nx build system is MIT-licensed. Nx Cloud is a separate hosted service with a free Hobby tier and paid Team and Enterprise plans."
+    },
+    {
+      "id": "task",
+      "name": "Task",
+      "category": "build-systems",
+      "description": {
+        "en": "Define repeatable build and development workflows in YAML Taskfiles.",
+        "ru": "Описание повторяемых процессов сборки и разработки в YAML-файлах Taskfile."
+      },
+      "website": "https://taskfile.dev/",
+      "repository": "https://github.com/go-task/task",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "automation",
+        "task-runner",
+        "yaml"
+      ],
+      "documentation": "https://github.com/go-task/task",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/go-task/task"
+        ]
+      }
     },
     {
       "id": "turborepo",
@@ -815,6 +916,40 @@
         ]
       },
       "documentation": "https://docs.gitlab.com/ci/"
+    },
+    {
+      "id": "goreleaser",
+      "name": "GoReleaser",
+      "category": "ci-cd-automation",
+      "description": {
+        "en": "Automate builds, packaging, and publication of release artifacts from a configuration file.",
+        "ru": "Автоматизация сборки, упаковки и публикации артефактов релиза на основе конфигурации."
+      },
+      "website": "https://goreleaser.com/",
+      "repository": "https://github.com/goreleaser/goreleaser",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "freemium",
+      "license": "MIT (open-source edition)",
+      "deployment": "local",
+      "tags": [
+        "release",
+        "automation",
+        "packaging"
+      ],
+      "documentation": "https://github.com/goreleaser/goreleaser",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/goreleaser/goreleaser"
+        ]
+      },
+      "notes": "The open-source edition is MIT-licensed; GoReleaser Pro is separate."
     },
     {
       "id": "jenkins",
@@ -1064,6 +1199,40 @@
       "notes": "The Community Edition CLI is open source and runs locally on Windows, macOS, and Linux. Semgrep's hosted Free, Teams, and Enterprise plans add managed scanning and proprietary rules/features."
     },
     {
+      "id": "ty",
+      "name": "ty",
+      "category": "code-quality",
+      "description": {
+        "en": "Check Python types and provide language-server features using a Rust-based engine.",
+        "ru": "Проверка типов Python и функции языкового сервера на базе движка, написанного на Rust."
+      },
+      "website": "https://docs.astral.sh/ty/",
+      "repository": "https://github.com/astral-sh/ty",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "python",
+        "type-checking",
+        "language-server"
+      ],
+      "documentation": "https://github.com/astral-sh/ty",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/astral-sh/ty",
+          "https://github.com/astral-sh/ty/blob/main/LICENSE"
+        ]
+      }
+    },
+    {
       "id": "ast-grep",
       "name": "ast-grep",
       "category": "code-search",
@@ -1235,6 +1404,40 @@
       "notes": "Kubernetes control-plane components require Linux. Windows is supported for worker nodes; cluster setup and feature support depend on the node role."
     },
     {
+      "id": "lazydocker",
+      "name": "lazydocker",
+      "category": "containers-orchestration",
+      "description": {
+        "en": "Manage Docker containers, images, and logs through an interactive terminal interface.",
+        "ru": "Управление контейнерами Docker, образами и журналами через интерактивный терминальный интерфейс."
+      },
+      "website": "https://github.com/jesseduffield/lazydocker",
+      "repository": "https://github.com/jesseduffield/lazydocker",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "docker",
+        "containers",
+        "tui"
+      ],
+      "documentation": "https://github.com/jesseduffield/lazydocker",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/jesseduffield/lazydocker"
+        ]
+      },
+      "notes": "Requires a compatible Docker installation or endpoint."
+    },
+    {
       "id": "podman",
       "name": "Podman",
       "category": "containers-orchestration",
@@ -1308,6 +1511,40 @@
       "notes": "The Community Edition in the public repository is GPL-3.0. Ultimate Edition adds features under a separate commercial EULA; trademarks are not open source."
     },
     {
+      "id": "db-browser-sqlite",
+      "name": "DB Browser for SQLite",
+      "category": "database-tools",
+      "description": {
+        "en": "Inspect SQLite databases, edit tables, and execute SQL using a graphical interface.",
+        "ru": "Просмотр баз SQLite, редактирование таблиц и выполнение SQL-запросов через графический интерфейс."
+      },
+      "website": "https://sqlitebrowser.org/",
+      "repository": "https://github.com/sqlitebrowser/sqlitebrowser",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MPL-2.0 OR GPL-3.0-or-later",
+      "deployment": "local",
+      "tags": [
+        "sqlite",
+        "database",
+        "gui"
+      ],
+      "documentation": "https://github.com/sqlitebrowser/sqlitebrowser",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/sqlitebrowser/sqlitebrowser",
+          "https://github.com/sqlitebrowser/sqlitebrowser/blob/master/LICENSE"
+        ]
+      }
+    },
+    {
       "id": "dbeaver",
       "name": "DBeaver Community",
       "category": "database-tools",
@@ -1341,6 +1578,72 @@
         ]
       },
       "documentation": "https://dbeaver.com/docs/dbeaver/"
+    },
+    {
+      "id": "duckdb",
+      "name": "DuckDB",
+      "category": "database-tools",
+      "description": {
+        "en": "Run analytical SQL in-process against local datasets, including CSV and Parquet files.",
+        "ru": "Выполнение аналитических SQL-запросов внутри процесса, в том числе по файлам CSV и Parquet."
+      },
+      "website": "https://duckdb.org/",
+      "repository": "https://github.com/duckdb/duckdb",
+      "kind": "library",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "sql",
+        "analytics",
+        "embedded-database"
+      ],
+      "documentation": "https://github.com/duckdb/duckdb",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/duckdb/duckdb"
+        ]
+      }
+    },
+    {
+      "id": "goose",
+      "name": "goose",
+      "category": "database-tools",
+      "description": {
+        "en": "Apply and roll back database schema migrations defined in SQL or Go.",
+        "ru": "Применение и откат миграций схемы базы данных, описанных на SQL или Go."
+      },
+      "website": "https://pressly.github.io/goose/",
+      "repository": "https://github.com/pressly/goose",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "database",
+        "migrations",
+        "sql"
+      ],
+      "documentation": "https://github.com/pressly/goose",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/pressly/goose"
+        ]
+      }
     },
     {
       "id": "pgadmin",
@@ -1447,6 +1750,40 @@
       },
       "documentation": "https://lldb.llvm.org/",
       "notes": "LLDB is licensed Apache-2.0 WITH LLVM-exception. It is the default debugger in Xcode on macOS and is also distributed with LLVM toolchains on other supported hosts."
+    },
+    {
+      "id": "mitmproxy",
+      "name": "mitmproxy",
+      "category": "debugging-profiling",
+      "description": {
+        "en": "Inspect HTTP and HTTPS requests and responses while debugging applications and integrations you control.",
+        "ru": "Исследование HTTP- и HTTPS-запросов и ответов при отладке собственных приложений и интеграций."
+      },
+      "website": "https://mitmproxy.org/",
+      "repository": "https://github.com/mitmproxy/mitmproxy",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "http",
+        "debugging",
+        "proxy"
+      ],
+      "documentation": "https://github.com/mitmproxy/mitmproxy",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/mitmproxy/mitmproxy",
+          "https://github.com/mitmproxy/mitmproxy/blob/main/LICENSE"
+        ]
+      }
     },
     {
       "id": "valgrind",
@@ -1620,6 +1957,40 @@
         ]
       },
       "documentation": "https://fly.io/docs/about/pricing/"
+    },
+    {
+      "id": "opentofu",
+      "name": "OpenTofu",
+      "category": "deployment-hosting",
+      "description": {
+        "en": "Provision and manage infrastructure declaratively with version-controlled configuration and plans.",
+        "ru": "Декларативное создание и управление инфраструктурой с помощью конфигураций и планов под контролем версий."
+      },
+      "website": "https://opentofu.org/",
+      "repository": "https://github.com/opentofu/opentofu",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MPL-2.0",
+      "deployment": "local",
+      "tags": [
+        "infrastructure-as-code",
+        "cloud",
+        "provisioning"
+      ],
+      "documentation": "https://github.com/opentofu/opentofu",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/opentofu/opentofu"
+        ]
+      },
+      "notes": "The CLI is open source; infrastructure resources provisioned through providers may incur charges."
     },
     {
       "id": "render",
@@ -2215,6 +2586,40 @@
         ]
       },
       "documentation": "https://code.visualstudio.com/docs/supporting/faq"
+    },
+    {
+      "id": "delta",
+      "name": "delta",
+      "category": "git-version-control",
+      "description": {
+        "en": "Display Git diffs and blame output with syntax-aware formatting for easier review.",
+        "ru": "Просмотр diff и blame с подсветкой синтаксиса для удобного ревью изменений."
+      },
+      "website": "https://dandavison.github.io/delta/",
+      "repository": "https://github.com/dandavison/delta",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "git",
+        "diff",
+        "code-review"
+      ],
+      "documentation": "https://github.com/dandavison/delta",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/dandavison/delta",
+          "https://github.com/dandavison/delta/blob/main/Cargo.toml"
+        ]
+      }
     },
     {
       "id": "git",
@@ -2882,6 +3287,39 @@
       "notes": "The official project publishes precompiled binaries for supported components and container images; the supported host/platform matrix differs by component."
     },
     {
+      "id": "uptime-kuma",
+      "name": "Uptime Kuma",
+      "category": "monitoring-observability",
+      "description": {
+        "en": "Monitor service availability and receive outage notifications from a self-hosted dashboard.",
+        "ru": "Мониторинг доступности сервисов и уведомления о сбоях через собственную веб-панель."
+      },
+      "website": "https://github.com/louislam/uptime-kuma",
+      "repository": "https://github.com/louislam/uptime-kuma",
+      "kind": "platform",
+      "platforms": [
+        "linux",
+        "web"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "self-hosted",
+      "tags": [
+        "uptime",
+        "monitoring",
+        "self-hosted"
+      ],
+      "documentation": "https://github.com/louislam/uptime-kuma",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/louislam/uptime-kuma",
+          "https://github.com/louislam/uptime-kuma/blob/master/LICENSE"
+        ]
+      }
+    },
+    {
       "id": "mise",
       "name": "mise",
       "category": "package-management",
@@ -2988,6 +3426,41 @@
       "documentation": "https://python-poetry.org/docs/"
     },
     {
+      "id": "renovate",
+      "name": "Renovate",
+      "category": "package-management",
+      "description": {
+        "en": "Automate dependency update pull requests across package ecosystems and repositories.",
+        "ru": "Автоматическое создание pull request с обновлениями зависимостей для разных экосистем пакетов и репозиториев."
+      },
+      "website": "https://docs.renovatebot.com/",
+      "repository": "https://github.com/renovatebot/renovate",
+      "kind": "platform",
+      "platforms": [
+        "linux",
+        "web"
+      ],
+      "pricing": "free",
+      "license": "AGPL-3.0-only (open-source tool)",
+      "deployment": "hybrid",
+      "tags": [
+        "dependencies",
+        "automation",
+        "pull-requests"
+      ],
+      "documentation": "https://github.com/renovatebot/renovate",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/renovatebot/renovate",
+          "https://github.com/renovatebot/renovate/blob/main/docs/usage/index.md",
+          "https://github.com/renovatebot/renovate/blob/main/license"
+        ]
+      },
+      "notes": "Open-source self-hosted Renovate is distinct from hosted and commercial Mend offerings."
+    },
+    {
       "id": "uv",
       "name": "uv",
       "category": "package-management",
@@ -3057,6 +3530,40 @@
       },
       "documentation": "https://github.com/gitleaks/gitleaks",
       "notes": "The maintainer describes Gitleaks as feature-complete: no new features are planned, and future releases are intended to be security patches while development focus moves to Betterleaks. Keep under review for long-term maintenance."
+    },
+    {
+      "id": "grype",
+      "name": "Grype",
+      "category": "security-secrets",
+      "description": {
+        "en": "Scan container images, filesystems, and SBOMs for known software vulnerabilities.",
+        "ru": "Поиск известных уязвимостей в контейнерных образах, файловых системах и SBOM."
+      },
+      "website": "https://github.com/anchore/grype",
+      "repository": "https://github.com/anchore/grype",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "vulnerabilities",
+        "supply-chain",
+        "containers"
+      ],
+      "documentation": "https://github.com/anchore/grype",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/anchore/grype",
+          "https://github.com/anchore/grype/blob/main/LICENSE"
+        ]
+      }
     },
     {
       "id": "sops",
@@ -3131,6 +3638,39 @@
       "notes": "The ZAP application is Apache-2.0; bundled third-party libraries retain their own licence notices."
     },
     {
+      "id": "syft",
+      "name": "Syft",
+      "category": "security-secrets",
+      "description": {
+        "en": "Generate software bills of materials for container images and filesystems in formats such as SPDX and CycloneDX.",
+        "ru": "Создание перечней программных компонентов (SBOM) для контейнерных образов и файловых систем в форматах SPDX и CycloneDX."
+      },
+      "website": "https://github.com/anchore/syft",
+      "repository": "https://github.com/anchore/syft",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "sbom",
+        "supply-chain",
+        "containers"
+      ],
+      "documentation": "https://github.com/anchore/syft",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/anchore/syft"
+        ]
+      }
+    },
+    {
       "id": "trivy",
       "name": "Trivy",
       "category": "security-secrets",
@@ -3166,6 +3706,72 @@
       "documentation": "https://trivy.dev/latest/"
     },
     {
+      "id": "bat",
+      "name": "bat",
+      "category": "terminal-cli",
+      "description": {
+        "en": "Read source files with syntax highlighting, line numbers, and Git change indicators.",
+        "ru": "Просмотр файлов с подсветкой синтаксиса, номерами строк и индикаторами изменений Git."
+      },
+      "website": "https://github.com/sharkdp/bat",
+      "repository": "https://github.com/sharkdp/bat",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT OR Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "terminal",
+        "syntax-highlighting",
+        "files"
+      ],
+      "documentation": "https://github.com/sharkdp/bat",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/sharkdp/bat"
+        ]
+      }
+    },
+    {
+      "id": "fd",
+      "name": "fd",
+      "category": "terminal-cli",
+      "description": {
+        "en": "Find files and directories using a concise, ignore-aware command-line interface.",
+        "ru": "Быстрый поиск файлов и каталогов с удобным синтаксисом и учётом ignore-файлов."
+      },
+      "website": "https://github.com/sharkdp/fd",
+      "repository": "https://github.com/sharkdp/fd",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT OR Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "search",
+        "files",
+        "cli"
+      ],
+      "documentation": "https://github.com/sharkdp/fd",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/sharkdp/fd"
+        ]
+      }
+    },
+    {
       "id": "fzf",
       "name": "fzf",
       "category": "terminal-cli",
@@ -3198,6 +3804,40 @@
         ]
       },
       "documentation": "https://junegunn.github.io/fzf/"
+    },
+    {
+      "id": "jq",
+      "name": "jq",
+      "category": "terminal-cli",
+      "description": {
+        "en": "Filter, transform, and query JSON from the command line.",
+        "ru": "Фильтрация, преобразование и обработка JSON в командной строке."
+      },
+      "website": "https://jqlang.org/",
+      "repository": "https://github.com/jqlang/jq",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT (core; documentation and bundled code have separate licences)",
+      "deployment": "local",
+      "tags": [
+        "json",
+        "cli",
+        "data"
+      ],
+      "documentation": "https://github.com/jqlang/jq",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/jqlang/jq"
+        ]
+      },
+      "notes": "Core is MIT; documentation uses CC BY 3.0 and bundled decNumber code uses the ICU licence."
     },
     {
       "id": "nushell",
@@ -3375,6 +4015,40 @@
       "documentation": "https://learn.microsoft.com/en-us/windows/terminal/"
     },
     {
+      "id": "zoxide",
+      "name": "zoxide",
+      "category": "terminal-cli",
+      "description": {
+        "en": "Jump to frequently visited directories using a shell-integrated directory history.",
+        "ru": "Быстрый переход в часто посещаемые каталоги на основе истории работы в оболочке."
+      },
+      "website": "https://github.com/ajeetdsouza/zoxide",
+      "repository": "https://github.com/ajeetdsouza/zoxide",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "shell",
+        "navigation",
+        "productivity"
+      ],
+      "documentation": "https://github.com/ajeetdsouza/zoxide",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/ajeetdsouza/zoxide",
+          "https://github.com/ajeetdsouza/zoxide/blob/main/Cargo.toml"
+        ]
+      }
+    },
+    {
       "id": "k6",
       "name": "Grafana k6",
       "category": "testing-qa",
@@ -3409,6 +4083,39 @@
       },
       "documentation": "https://grafana.com/docs/k6/latest/",
       "notes": "The open-source k6 CLI is AGPL-3.0. Grafana Cloud k6 is a separate hosted service with its own commercial terms."
+    },
+    {
+      "id": "hurl",
+      "name": "Hurl",
+      "category": "testing-qa",
+      "description": {
+        "en": "Describe HTTP requests and response assertions in plain-text files for reproducible API tests.",
+        "ru": "Описание HTTP-запросов и проверок ответов в текстовых файлах для воспроизводимых API-тестов."
+      },
+      "website": "https://hurl.dev/",
+      "repository": "https://github.com/Orange-OpenSource/hurl",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "http",
+        "api-testing",
+        "integration-testing"
+      ],
+      "documentation": "https://github.com/Orange-OpenSource/hurl",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/Orange-OpenSource/hurl"
+        ]
+      }
     },
     {
       "id": "playwright",

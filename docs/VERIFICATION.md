@@ -2,16 +2,16 @@
 
 Last updated: 2026-12-09
 
-This log records the first source-backed audit pass for the seed catalogue. A project is marked **verified** only when the cited official sources support the relevant identity, licence, pricing, platform, and deployment notes. **Needs review** means an important maintenance or product-status question remains unresolved. **Pending** means the entry has not yet been reviewed; it is not a negative quality judgement.
+This log records the first source-backed audit pass for the seed catalogue. A project is marked **verified** only when the cited official sources support the relevant identity, licence, pricing, platform, and deployment notes. **Needs review** means an important maintenance, product-status, or metadata question remains unresolved. **Pending** means the entry has not yet been reviewed; it is not a negative quality judgement.
 
 ## Progress
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 89 |
-| Needs review | 5 |
+| Verified | 94 |
+| Needs review | 21 |
 | Pending | 0 |
-| **Total** | **94** |
+| **Total** | **115** |
 
 The machine-readable status and source URLs are stored on each entry in [`data/catalog.json`](../data/catalog.json). The validator enforces that reviewed entries include a date and at least one HTTPS source.
 
@@ -114,6 +114,34 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 | pnpm | Verified | The pnpm package manager is MIT-licensed. The separate `pnpr` subproject in the monorepo has distinct PolyForm Shield terms. [Main licence](https://github.com/pnpm/pnpm/blob/main/LICENSE) · [pnpr terms](https://github.com/pnpm/pnpm/blob/main/pnpr/docs/license.md) |
 | mise | Verified | The current CLI package metadata and repository licence both identify MIT. [LICENSE](https://github.com/jdx/mise/blob/main/LICENSE) · [Package metadata](https://github.com/jdx/mise/blob/main/Cargo.toml) |
 
+## Expansion batch — 2026-12-09
+
+Added 21 non-duplicate tools. Five entries have sufficient source evidence for full verification; the other 16 are provisional, not claims of comprehensive verification. Platform lists describe intended common host/client environments, not an exhaustive compatibility matrix.
+
+| Entry | Status | Finding and source |
+| --- | --- | --- |
+| jq | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/jqlang/jq) |
+| bat | Verified | Official repository documents identity, licence and supported desktop installation. [Source](https://github.com/sharkdp/bat) |
+| fd | Verified | Official repository documents identity, licence and supported desktop installation. [Source](https://github.com/sharkdp/fd) |
+| zoxide | Verified | Official repository documents identity, licence and supported desktop installation. [Source](https://github.com/ajeetdsouza/zoxide) |
+| delta | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/dandavison/delta) |
+| just | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/casey/just) |
+| Task | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/go-task/task) |
+| ty | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/astral-sh/ty) |
+| Hurl | Verified | Official repository documents identity, licence and supported desktop installation. [Source](https://github.com/Orange-OpenSource/hurl) |
+| HTTPie CLI | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/httpie/cli) |
+| goose | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/pressly/goose) |
+| DuckDB | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/duckdb/duckdb) |
+| DB Browser for SQLite | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/sqlitebrowser/sqlitebrowser) |
+| lazydocker | Verified | Official repository documents identity, licence and supported desktop installation. [Source](https://github.com/jesseduffield/lazydocker) |
+| GoReleaser | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/goreleaser/goreleaser) |
+| Syft | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/anchore/syft) |
+| Grype | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/anchore/grype) |
+| Uptime Kuma | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/louislam/uptime-kuma) |
+| Renovate | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/renovatebot/renovate) |
+| OpenTofu | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/opentofu/opentofu) |
+| mitmproxy | Needs review | Official project/source reviewed for initial inclusion; finish platform, distribution and pricing checks before marking fully verified. [Source](https://github.com/mitmproxy/mitmproxy) |
+
 ## Audit rules
 
 - Prefer official project documentation, source repositories, and licence files.
@@ -125,4 +153,6 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 
 ## Remaining work
 
-All 94 entries now have a recorded audit outcome. Five entries are explicitly flagged for follow-up: Continue, DevDocs, GitButler, Cursor, and Gitleaks. Follow-up decisions remain open for Continue, DevDocs, GitButler, and Cursor. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.
+- Resolve the five seed follow-ups in [Issue #6](https://github.com/Onmaynec/awesome-dev-workbench/issues/6).
+- Complete outstanding platform, distribution and pricing checks on new provisional entries under [Issue #2](https://github.com/Onmaynec/awesome-dev-workbench/issues/2).
+- The original 94-entry first-pass audit remains recorded above. The catalogue now has 115 entries; the expansion target is at least 150.

@@ -49,7 +49,7 @@ Each entry must include a `verification` object:
 | `checked_on` | string or null | ISO date (`YYYY-MM-DD`) for reviewed entries; null while pending. |
 | `sources` | array | Official HTTPS URLs consulted during the review. |
 
-A `pending` entry must have a null date and an empty source list. A `verified` entry has been checked against its cited official sources. A `needs-review` entry has been inspected but has an unresolved maintenance, licensing, or product-status question. A source URL alone does not imply that every metadata field has been verified.
+A `pending` entry must have a null date and an empty source list. A `verified` entry has been checked against its cited official sources. A `needs-review` entry has been inspected but has an unresolved maintenance, licensing, platform, distribution, pricing, or product-status question. A source URL alone does not imply that every metadata field has been verified.
 
 ## Controlled values
 

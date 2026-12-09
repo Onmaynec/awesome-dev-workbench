@@ -4,6 +4,13 @@ All notable catalogue and project changes are documented here.
 
 ## [Unreleased]
 
+### Added
+- Expanded the catalogue from 94 to 115 entries with 21 tools covering everyday CLI work, builds, APIs, database workflows, release engineering, software supply-chain checks, dependency updates, monitoring, and infrastructure.
+- Recorded primary source URLs and explicit outstanding verification questions for new entries.
+
+### Fixed
+- Removed manually duplicated audit counts from both README introductions to prevent stale totals.
+
 ### Audit
 - Completed source-backed first-pass review of all 94 entries: 89 verified, 5 flagged for follow-up, and 0 pending.
 - Corrected devenv's Apache-2.0 licence, Grafana's AGPL-3.0-only designation, and clarified roadmap.sh content redistribution restrictions.
