@@ -1,0 +1,2555 @@
+{
+  "schema_version": 1,
+  "catalog_version": "0.1.0",
+  "title": "Awesome Dev Workbench",
+  "description": "A curated catalogue of useful tools, software, libraries, services, and learning resources for software developers.",
+  "categories": [
+    {
+      "id": "editors-ides",
+      "name": {
+        "en": "Code Editors & IDEs",
+        "ru": "Редакторы кода и IDE"
+      },
+      "description": {
+        "en": "Editors and integrated development environments for writing, navigating, and refactoring code.",
+        "ru": "Редакторы и интегрированные среды для написания, навигации и рефакторинга кода."
+      }
+    },
+    {
+      "id": "ai-coding",
+      "name": {
+        "en": "AI Coding Assistants",
+        "ru": "ИИ-помощники разработчика"
+      },
+      "description": {
+        "en": "AI-powered coding assistants, agents, and workflows for software engineering.",
+        "ru": "ИИ-помощники, агенты и рабочие процессы для разработки программного обеспечения."
+      }
+    },
+    {
+      "id": "terminal-cli",
+      "name": {
+        "en": "Terminal & CLI",
+        "ru": "Терминал и CLI"
+      },
+      "description": {
+        "en": "Terminals, shells, prompts, and command-line utilities that improve developer workflows.",
+        "ru": "Терминалы, оболочки, командные строки и CLI-утилиты для повседневной разработки."
+      }
+    },
+    {
+      "id": "git-version-control",
+      "name": {
+        "en": "Git & Version Control",
+        "ru": "Git и контроль версий"
+      },
+      "description": {
+        "en": "Version-control clients and tools for branching, reviewing, and managing source history.",
+        "ru": "Клиенты и инструменты для ветвления, ревью и управления историей исходного кода."
+      }
+    },
+    {
+      "id": "code-search",
+      "name": {
+        "en": "Code Search & Navigation",
+        "ru": "Поиск и навигация по коду"
+      },
+      "description": {
+        "en": "Tools for searching large codebases and navigating syntax-aware code structures.",
+        "ru": "Инструменты поиска по большим кодовым базам и навигации по синтаксической структуре."
+      }
+    },
+    {
+      "id": "languages-runtimes",
+      "name": {
+        "en": "Languages & Runtimes",
+        "ru": "Языки и среды выполнения"
+      },
+      "description": {
+        "en": "Programming languages, interpreters, virtual machines, and runtime environments.",
+        "ru": "Языки программирования, интерпретаторы, виртуальные машины и среды выполнения."
+      }
+    },
+    {
+      "id": "package-management",
+      "name": {
+        "en": "Package & Dependency Management",
+        "ru": "Пакеты и зависимости"
+      },
+      "description": {
+        "en": "Package managers, dependency tools, and language or runtime version managers.",
+        "ru": "Менеджеры пакетов, инструменты зависимостей и менеджеры версий языков и сред."
+      }
+    },
+    {
+      "id": "build-systems",
+      "name": {
+        "en": "Build Systems & Bundlers",
+        "ru": "Сборка и бандлеры"
+      },
+      "description": {
+        "en": "Build systems, compilers, bundlers, and monorepo task orchestration.",
+        "ru": "Системы сборки, компиляторы, бандлеры и оркестрация задач монорепозиториев."
+      }
+    },
+    {
+      "id": "code-quality",
+      "name": {
+        "en": "Code Quality & Analysis",
+        "ru": "Качество и анализ кода"
+      },
+      "description": {
+        "en": "Formatters, linters, static analysis, and code-security analysis tools.",
+        "ru": "Форматтеры, линтеры, статический анализ и инструменты анализа безопасности кода."
+      }
+    },
+    {
+      "id": "testing-qa",
+      "name": {
+        "en": "Testing & QA",
+        "ru": "Тестирование и QA"
+      },
+      "description": {
+        "en": "Test frameworks, browser automation, integration testing, and load testing.",
+        "ru": "Тестовые фреймворки, автоматизация браузера, интеграционное и нагрузочное тестирование."
+      }
+    },
+    {
+      "id": "debugging-profiling",
+      "name": {
+        "en": "Debugging & Profiling",
+        "ru": "Отладка и профилирование"
+      },
+      "description": {
+        "en": "Debuggers, profilers, memory analysis, and network inspection tools.",
+        "ru": "Отладчики, профилировщики, анализ памяти и инструменты исследования сети."
+      }
+    },
+    {
+      "id": "api-development",
+      "name": {
+        "en": "API Development",
+        "ru": "Разработка API"
+      },
+      "description": {
+        "en": "API clients, schema editors, and tools for designing and testing HTTP APIs.",
+        "ru": "API-клиенты, редакторы схем и инструменты проектирования и тестирования HTTP API."
+      }
+    },
+    {
+      "id": "database-tools",
+      "name": {
+        "en": "Database Tools",
+        "ru": "Инструменты баз данных"
+      },
+      "description": {
+        "en": "Database clients and administration tools for inspecting and managing data stores.",
+        "ru": "Клиенты и средства администрирования для исследования и управления базами данных."
+      }
+    },
+    {
+      "id": "containers-orchestration",
+      "name": {
+        "en": "Containers & Orchestration",
+        "ru": "Контейнеры и оркестрация"
+      },
+      "description": {
+        "en": "Container engines and orchestration systems for packaging and running workloads.",
+        "ru": "Контейнерные движки и системы оркестрации для упаковки и запуска приложений."
+      }
+    },
+    {
+      "id": "developer-environments",
+      "name": {
+        "en": "Developer Environments",
+        "ru": "Среды разработки"
+      },
+      "description": {
+        "en": "Reproducible environments, dev containers, and cloud development workspaces.",
+        "ru": "Воспроизводимые окружения, dev-контейнеры и облачные рабочие пространства."
+      }
+    },
+    {
+      "id": "ci-cd-automation",
+      "name": {
+        "en": "CI/CD & Automation",
+        "ru": "CI/CD и автоматизация"
+      },
+      "description": {
+        "en": "Continuous integration, delivery pipelines, and software workflow automation.",
+        "ru": "Непрерывная интеграция, доставка и автоматизация процессов разработки."
+      }
+    },
+    {
+      "id": "deployment-hosting",
+      "name": {
+        "en": "Deployment & Hosting",
+        "ru": "Развёртывание и хостинг"
+      },
+      "description": {
+        "en": "Platforms and tools for deploying, hosting, and operating applications.",
+        "ru": "Платформы и инструменты для развёртывания, размещения и эксплуатации приложений."
+      }
+    },
+    {
+      "id": "monitoring-observability",
+      "name": {
+        "en": "Monitoring & Observability",
+        "ru": "Мониторинг и наблюдаемость"
+      },
+      "description": {
+        "en": "Metrics, logs, traces, dashboards, and distributed-system observability.",
+        "ru": "Метрики, логи, трейсы, дашборды и наблюдаемость распределённых систем."
+      }
+    },
+    {
+      "id": "security-secrets",
+      "name": {
+        "en": "Security & Secrets",
+        "ru": "Безопасность и секреты"
+      },
+      "description": {
+        "en": "Vulnerability scanning, secret detection, application security, and secret storage.",
+        "ru": "Поиск уязвимостей и секретов, безопасность приложений и хранение секретов."
+      }
+    },
+    {
+      "id": "documentation-diagrams",
+      "name": {
+        "en": "Documentation & Diagrams",
+        "ru": "Документация и диаграммы"
+      },
+      "description": {
+        "en": "Documentation generators, diagramming languages, and technical knowledge tools.",
+        "ru": "Генераторы документации, языки диаграмм и инструменты технических знаний."
+      }
+    },
+    {
+      "id": "design-prototyping",
+      "name": {
+        "en": "Design & Prototyping",
+        "ru": "Дизайн и прототипирование"
+      },
+      "description": {
+        "en": "Interface design, wireframing, component documentation, and visual collaboration.",
+        "ru": "Дизайн интерфейсов, прототипирование, документация компонентов и визуальная совместная работа."
+      }
+    },
+    {
+      "id": "learning-references",
+      "name": {
+        "en": "Learning & References",
+        "ru": "Обучение и справочники"
+      },
+      "description": {
+        "en": "Developer documentation, learning paths, exercises, and reference libraries.",
+        "ru": "Документация, учебные маршруты, практические задания и справочники разработчика."
+      }
+    }
+  ],
+  "entries": [
+    {
+      "id": "vscode",
+      "name": "Visual Studio Code",
+      "category": "editors-ides",
+      "description": {
+        "en": "An extensible source-code editor with debugging, Git integration, and a large extension ecosystem.",
+        "ru": "Расширяемый редактор кода со встроенной отладкой, Git-интеграцией и большой экосистемой расширений."
+      },
+      "website": "https://code.visualstudio.com/",
+      "repository": "https://github.com/microsoft/vscode",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT (Code - OSS; Microsoft distribution has additional terms)",
+      "deployment": "local",
+      "tags": [
+        "editor",
+        "extensions",
+        "debugging"
+      ]
+    },
+    {
+      "id": "neovim",
+      "name": "Neovim",
+      "category": "editors-ides",
+      "description": {
+        "en": "A highly configurable, terminal-first text editor with a Lua-based extension ecosystem.",
+        "ru": "Гибко настраиваемый редактор с управлением из терминала и экосистемой расширений на Lua."
+      },
+      "website": "https://neovim.io/",
+      "repository": "https://github.com/neovim/neovim",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "editor",
+        "terminal",
+        "lua"
+      ]
+    },
+    {
+      "id": "helix",
+      "name": "Helix",
+      "category": "editors-ides",
+      "description": {
+        "en": "A modal terminal editor with built-in language-server support and tree-sitter-based features.",
+        "ru": "Модальный редактор для терминала со встроенной поддержкой Language Server и Tree-sitter."
+      },
+      "website": "https://helix-editor.com/",
+      "repository": "https://github.com/helix-editor/helix",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MPL-2.0",
+      "deployment": "local",
+      "tags": [
+        "editor",
+        "modal",
+        "terminal"
+      ]
+    },
+    {
+      "id": "jetbrains-ides",
+      "name": "JetBrains IDEs",
+      "category": "editors-ides",
+      "description": {
+        "en": "A family of language-focused IDEs with code intelligence, refactoring, and integrated developer tools.",
+        "ru": "Семейство специализированных IDE с интеллектуальной работой с кодом, рефакторингом и встроенными инструментами."
+      },
+      "website": "https://www.jetbrains.com/",
+      "repository": null,
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "deployment": "local",
+      "tags": [
+        "ide",
+        "refactoring",
+        "language-tools"
+      ]
+    },
+    {
+      "id": "codex-cli",
+      "name": "OpenAI Codex CLI",
+      "category": "ai-coding",
+      "description": {
+        "en": "An open-source coding agent that can inspect a repository, edit files, and run development commands.",
+        "ru": "Открытый coding-агент, который анализирует репозиторий, изменяет файлы и запускает команды разработки."
+      },
+      "website": "https://github.com/openai/codex",
+      "repository": "https://github.com/openai/codex",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "varies",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "ai",
+        "agent",
+        "terminal"
+      ]
+    },
+    {
+      "id": "aider",
+      "name": "Aider",
+      "category": "ai-coding",
+      "description": {
+        "en": "A command-line AI pair programmer that works with existing Git repositories and codebases.",
+        "ru": "ИИ-помощник для парного программирования в командной строке, работающий с Git-репозиториями и существующим кодом."
+      },
+      "website": "https://aider.chat/",
+      "repository": "https://github.com/Aider-AI/aider",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "usage-based",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "ai",
+        "pair-programming",
+        "git"
+      ]
+    },
+    {
+      "id": "continue",
+      "name": "Continue",
+      "category": "ai-coding",
+      "description": {
+        "en": "An open-source platform for bringing AI assistants into IDEs and developer workflows.",
+        "ru": "Открытая платформа для интеграции ИИ-помощников в IDE и рабочие процессы разработчика."
+      },
+      "website": "https://www.continue.dev/",
+      "repository": "https://github.com/continuedev/continue",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "open-core",
+      "license": "Apache-2.0",
+      "deployment": "hybrid",
+      "tags": [
+        "ai",
+        "ide",
+        "agents"
+      ]
+    },
+    {
+      "id": "cline",
+      "name": "Cline",
+      "category": "ai-coding",
+      "description": {
+        "en": "An IDE-based coding agent that can plan tasks, edit project files, and use developer tools with approval.",
+        "ru": "ИИ-агент внутри IDE, который планирует задачи, изменяет файлы проекта и использует инструменты с подтверждением действий."
+      },
+      "website": "https://cline.bot/",
+      "repository": "https://github.com/cline/cline",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "usage-based",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "ai",
+        "agent",
+        "vscode"
+      ]
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "ai-coding",
+      "description": {
+        "en": "An AI-first code editor with codebase-aware chat, generation, and agent workflows.",
+        "ru": "Редактор кода с ИИ-функциями, контекстом всей кодовой базы, генерацией и агентными сценариями."
+      },
+      "website": "https://www.cursor.com/",
+      "repository": null,
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "deployment": "local",
+      "tags": [
+        "ai",
+        "editor",
+        "agents"
+      ]
+    },
+    {
+      "id": "windows-terminal",
+      "name": "Windows Terminal",
+      "category": "terminal-cli",
+      "description": {
+        "en": "A modern terminal host for command-line shells and applications on Windows.",
+        "ru": "Современный терминал для командных оболочек и CLI-приложений в Windows."
+      },
+      "website": "https://learn.microsoft.com/en-us/windows/terminal/",
+      "repository": "https://github.com/microsoft/terminal",
+      "kind": "app",
+      "platforms": [
+        "windows"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "terminal",
+        "windows",
+        "shell"
+      ]
+    },
+    {
+      "id": "wezterm",
+      "name": "WezTerm",
+      "category": "terminal-cli",
+      "description": {
+        "en": "A GPU-accelerated, cross-platform terminal emulator and multiplexer with Lua configuration.",
+        "ru": "Кроссплатформенный терминал с GPU-ускорением, мультиплексированием и настройкой на Lua."
+      },
+      "website": "https://wezterm.org/",
+      "repository": "https://github.com/wez/wezterm",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "terminal",
+        "multiplexer",
+        "lua"
+      ]
+    },
+    {
+      "id": "starship",
+      "name": "Starship",
+      "category": "terminal-cli",
+      "description": {
+        "en": "A fast, customizable shell prompt that works across many shells and operating systems.",
+        "ru": "Быстрый настраиваемый prompt для разных командных оболочек и операционных систем."
+      },
+      "website": "https://starship.rs/",
+      "repository": "https://github.com/starship/starship",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "ISC",
+      "deployment": "local",
+      "tags": [
+        "shell",
+        "prompt",
+        "customization"
+      ]
+    },
+    {
+      "id": "nushell",
+      "name": "Nushell",
+      "category": "terminal-cli",
+      "description": {
+        "en": "A modern shell with structured data pipelines and a consistent command model.",
+        "ru": "Современная командная оболочка со структурированными конвейерами данных и единообразной моделью команд."
+      },
+      "website": "https://www.nushell.sh/",
+      "repository": "https://github.com/nushell/nushell",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "shell",
+        "terminal",
+        "data"
+      ]
+    },
+    {
+      "id": "fzf",
+      "name": "fzf",
+      "category": "terminal-cli",
+      "description": {
+        "en": "A general-purpose command-line fuzzy finder for files, history, processes, and arbitrary lists.",
+        "ru": "Универсальный нечёткий поиск в командной строке по файлам, истории, процессам и произвольным спискам."
+      },
+      "website": "https://junegunn.github.io/fzf/",
+      "repository": "https://github.com/junegunn/fzf",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "search",
+        "terminal",
+        "productivity"
+      ]
+    },
+    {
+      "id": "ripgrep",
+      "name": "ripgrep",
+      "category": "terminal-cli",
+      "description": {
+        "en": "A fast recursive text search tool that respects ignore files and is useful in large repositories.",
+        "ru": "Быстрый рекурсивный поиск по тексту с поддержкой ignore-файлов, удобный для больших репозиториев."
+      },
+      "website": "https://github.com/BurntSushi/ripgrep",
+      "repository": "https://github.com/BurntSushi/ripgrep",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Unlicense OR MIT",
+      "deployment": "local",
+      "tags": [
+        "search",
+        "terminal",
+        "text"
+      ]
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "category": "git-version-control",
+      "description": {
+        "en": "The distributed version-control system used to track source changes and collaborate on software.",
+        "ru": "Распределённая система контроля версий для отслеживания изменений исходного кода и совместной разработки."
+      },
+      "website": "https://git-scm.com/",
+      "repository": "https://github.com/git/git",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "GPL-2.0-only",
+      "deployment": "local",
+      "tags": [
+        "version-control",
+        "source-code",
+        "collaboration"
+      ]
+    },
+    {
+      "id": "github-cli",
+      "name": "GitHub CLI",
+      "category": "git-version-control",
+      "description": {
+        "en": "A command-line interface for working with GitHub repositories, issues, pull requests, and releases.",
+        "ru": "Интерфейс командной строки для работы с репозиториями GitHub, issues, pull requests и релизами."
+      },
+      "website": "https://cli.github.com/",
+      "repository": "https://github.com/cli/cli",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "cloud",
+      "tags": [
+        "github",
+        "git",
+        "automation"
+      ]
+    },
+    {
+      "id": "lazygit",
+      "name": "lazygit",
+      "category": "git-version-control",
+      "description": {
+        "en": "A terminal UI for common Git operations, including staging, commits, branches, and rebasing.",
+        "ru": "Терминальный интерфейс для основных операций Git: staging, коммитов, веток и rebase."
+      },
+      "website": "https://github.com/jesseduffield/lazygit",
+      "repository": "https://github.com/jesseduffield/lazygit",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "git",
+        "tui",
+        "terminal"
+      ]
+    },
+    {
+      "id": "gitbutler",
+      "name": "GitButler",
+      "category": "git-version-control",
+      "description": {
+        "en": "A Git client focused on parallel branches, stacked changes, and flexible commit workflows.",
+        "ru": "Git-клиент с акцентом на параллельные ветки, stacked changes и гибкую работу с коммитами."
+      },
+      "website": "https://gitbutler.com/",
+      "repository": "https://github.com/gitbutlerapp/gitbutler",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "freemium",
+      "license": "AGPL-3.0",
+      "deployment": "local",
+      "tags": [
+        "git",
+        "branches",
+        "workflow"
+      ]
+    },
+    {
+      "id": "ast-grep",
+      "name": "ast-grep",
+      "category": "code-search",
+      "description": {
+        "en": "A structural search and rewrite tool that matches code by syntax rather than plain text alone.",
+        "ru": "Инструмент структурного поиска и переписывания кода, который учитывает синтаксис, а не только текст."
+      },
+      "website": "https://ast-grep.github.io/",
+      "repository": "https://github.com/ast-grep/ast-grep",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "code-search",
+        "ast",
+        "refactoring"
+      ]
+    },
+    {
+      "id": "sourcegraph",
+      "name": "Sourcegraph",
+      "category": "code-search",
+      "description": {
+        "en": "A code intelligence platform for searching, understanding, and navigating large codebases.",
+        "ru": "Платформа code intelligence для поиска, изучения и навигации по большим кодовым базам."
+      },
+      "website": "https://sourcegraph.com/",
+      "repository": "https://github.com/sourcegraph/sourcegraph",
+      "kind": "platform",
+      "platforms": [
+        "web",
+        "linux"
+      ],
+      "pricing": "varies",
+      "license": "Edition-dependent",
+      "deployment": "hybrid",
+      "tags": [
+        "code-search",
+        "code-intelligence",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "opengrok",
+      "name": "OpenGrok",
+      "category": "code-search",
+      "description": {
+        "en": "A source-code search and cross-reference engine designed for browsing large repositories.",
+        "ru": "Движок поиска и перекрёстных ссылок по исходному коду для изучения больших репозиториев."
+      },
+      "website": "https://github.com/oracle/opengrok",
+      "repository": "https://github.com/oracle/opengrok",
+      "kind": "platform",
+      "platforms": [
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "CDDL-1.0",
+      "deployment": "self-hosted",
+      "tags": [
+        "code-search",
+        "indexing",
+        "cross-reference"
+      ]
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "category": "languages-runtimes",
+      "description": {
+        "en": "A systems programming language focused on memory safety, performance, and concurrency.",
+        "ru": "Системный язык программирования с акцентом на безопасность памяти, производительность и параллелизм."
+      },
+      "website": "https://www.rust-lang.org/",
+      "repository": "https://github.com/rust-lang/rust",
+      "kind": "language",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT OR Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "language",
+        "systems",
+        "performance"
+      ]
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "category": "languages-runtimes",
+      "description": {
+        "en": "A compiled language with a simple toolchain and built-in support for concurrency and networking.",
+        "ru": "Компилируемый язык с простым toolchain и встроенными средствами параллелизма и сетевого взаимодействия."
+      },
+      "website": "https://go.dev/",
+      "repository": "https://github.com/golang/go",
+      "kind": "language",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "BSD-3-Clause",
+      "deployment": "local",
+      "tags": [
+        "language",
+        "backend",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "category": "languages-runtimes",
+      "description": {
+        "en": "A general-purpose language with a broad ecosystem for automation, backend services, data, and tooling.",
+        "ru": "Универсальный язык с большой экосистемой для автоматизации, backend-разработки, данных и инструментов."
+      },
+      "website": "https://www.python.org/",
+      "repository": "https://github.com/python/cpython",
+      "kind": "language",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "PSF-2.0",
+      "deployment": "local",
+      "tags": [
+        "language",
+        "automation",
+        "data"
+      ]
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "category": "languages-runtimes",
+      "description": {
+        "en": "A JavaScript runtime for building servers, command-line tools, and developer applications.",
+        "ru": "Среда выполнения JavaScript для создания серверов, CLI-инструментов и приложений разработчика."
+      },
+      "website": "https://nodejs.org/",
+      "repository": "https://github.com/nodejs/node",
+      "kind": "runtime",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "javascript",
+        "runtime",
+        "backend"
+      ]
+    },
+    {
+      "id": "bun",
+      "name": "Bun",
+      "category": "languages-runtimes",
+      "description": {
+        "en": "A JavaScript and TypeScript runtime with an integrated package manager, test runner, and bundler.",
+        "ru": "Среда выполнения JavaScript и TypeScript со встроенными менеджером пакетов, тестовым раннером и бандлером."
+      },
+      "website": "https://bun.sh/",
+      "repository": "https://github.com/oven-sh/bun",
+      "kind": "runtime",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "javascript",
+        "typescript",
+        "runtime"
+      ]
+    },
+    {
+      "id": "deno",
+      "name": "Deno",
+      "category": "languages-runtimes",
+      "description": {
+        "en": "A JavaScript, TypeScript, and WebAssembly runtime with built-in tooling and secure defaults.",
+        "ru": "Среда выполнения JavaScript, TypeScript и WebAssembly со встроенными инструментами и безопасными настройками по умолчанию."
+      },
+      "website": "https://deno.com/",
+      "repository": "https://github.com/denoland/deno",
+      "kind": "runtime",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "javascript",
+        "typescript",
+        "runtime"
+      ]
+    },
+    {
+      "id": "uv",
+      "name": "uv",
+      "category": "package-management",
+      "description": {
+        "en": "A fast Python package and project manager with dependency resolution and Python version management.",
+        "ru": "Быстрый менеджер пакетов и проектов Python с разрешением зависимостей и управлением версиями Python."
+      },
+      "website": "https://docs.astral.sh/uv/",
+      "repository": "https://github.com/astral-sh/uv",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0 OR MIT",
+      "deployment": "local",
+      "tags": [
+        "python",
+        "dependencies",
+        "package-manager"
+      ]
+    },
+    {
+      "id": "poetry",
+      "name": "Poetry",
+      "category": "package-management",
+      "description": {
+        "en": "A Python dependency manager and packaging tool for reproducible project environments.",
+        "ru": "Менеджер зависимостей и инструмент упаковки Python для воспроизводимых окружений проектов."
+      },
+      "website": "https://python-poetry.org/",
+      "repository": "https://github.com/python-poetry/poetry",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "python",
+        "dependencies",
+        "packaging"
+      ]
+    },
+    {
+      "id": "pnpm",
+      "name": "pnpm",
+      "category": "package-management",
+      "description": {
+        "en": "A fast disk-space-efficient package manager for JavaScript and TypeScript projects.",
+        "ru": "Быстрый экономичный по месту на диске менеджер пакетов для JavaScript- и TypeScript-проектов."
+      },
+      "website": "https://pnpm.io/",
+      "repository": "https://github.com/pnpm/pnpm",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "javascript",
+        "dependencies",
+        "package-manager"
+      ]
+    },
+    {
+      "id": "mise",
+      "name": "mise",
+      "category": "package-management",
+      "description": {
+        "en": "A polyglot tool version manager for runtimes, CLIs, and project-specific development tools.",
+        "ru": "Мультиязычный менеджер версий runtime, CLI и инструментов разработки для отдельных проектов."
+      },
+      "website": "https://mise.jdx.dev/",
+      "repository": "https://github.com/jdx/mise",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "tool-versions",
+        "runtime",
+        "environment"
+      ]
+    },
+    {
+      "id": "vite",
+      "name": "Vite",
+      "category": "build-systems",
+      "description": {
+        "en": "A frontend build tool and development server designed for fast feedback and modern web projects.",
+        "ru": "Инструмент сборки и dev-сервер для frontend-проектов, ориентированный на быструю обратную связь."
+      },
+      "website": "https://vite.dev/",
+      "repository": "https://github.com/vitejs/vite",
+      "kind": "framework",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "frontend",
+        "bundler",
+        "javascript"
+      ]
+    },
+    {
+      "id": "esbuild",
+      "name": "esbuild",
+      "category": "build-systems",
+      "description": {
+        "en": "An extremely fast JavaScript and CSS bundler and minifier with a Go-based implementation.",
+        "ru": "Очень быстрый бандлер и минификатор JavaScript и CSS с реализацией на Go."
+      },
+      "website": "https://esbuild.github.io/",
+      "repository": "https://github.com/evanw/esbuild",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "bundler",
+        "javascript",
+        "performance"
+      ]
+    },
+    {
+      "id": "turborepo",
+      "name": "Turborepo",
+      "category": "build-systems",
+      "description": {
+        "en": "A high-performance build system for JavaScript and TypeScript monorepos.",
+        "ru": "Высокопроизводительная система сборки для монорепозиториев на JavaScript и TypeScript."
+      },
+      "website": "https://turbo.build/repo",
+      "repository": "https://github.com/vercel/turborepo",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "monorepo",
+        "build-cache",
+        "javascript"
+      ]
+    },
+    {
+      "id": "nx",
+      "name": "Nx",
+      "category": "build-systems",
+      "description": {
+        "en": "A build system and workspace toolkit for monorepos, task orchestration, and code generation.",
+        "ru": "Система сборки и инструментарий рабочих пространств для монорепозиториев, оркестрации задач и генерации кода."
+      },
+      "website": "https://nx.dev/",
+      "repository": "https://github.com/nrwl/nx",
+      "kind": "platform",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "open-core",
+      "license": "MIT",
+      "deployment": "hybrid",
+      "tags": [
+        "monorepo",
+        "build-system",
+        "workspace"
+      ]
+    },
+    {
+      "id": "bazel",
+      "name": "Bazel",
+      "category": "build-systems",
+      "description": {
+        "en": "A scalable build and test system for large, multi-language codebases.",
+        "ru": "Масштабируемая система сборки и тестирования для крупных кодовых баз на разных языках."
+      },
+      "website": "https://bazel.build/",
+      "repository": "https://github.com/bazelbuild/bazel",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "build-system",
+        "testing",
+        "monorepo"
+      ]
+    },
+    {
+      "id": "ruff",
+      "name": "Ruff",
+      "category": "code-quality",
+      "description": {
+        "en": "A fast Python linter and formatter that replaces many separate Python tooling steps.",
+        "ru": "Быстрый линтер и форматтер Python, который заменяет несколько отдельных этапов проверки кода."
+      },
+      "website": "https://docs.astral.sh/ruff/",
+      "repository": "https://github.com/astral-sh/ruff",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "python",
+        "linter",
+        "formatter"
+      ]
+    },
+    {
+      "id": "biome",
+      "name": "Biome",
+      "category": "code-quality",
+      "description": {
+        "en": "A fast formatter and linter for JavaScript, TypeScript, JSON, and related web files.",
+        "ru": "Быстрый форматтер и линтер для JavaScript, TypeScript, JSON и связанных web-файлов."
+      },
+      "website": "https://biomejs.dev/",
+      "repository": "https://github.com/biomejs/biome",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "javascript",
+        "typescript",
+        "formatter"
+      ]
+    },
+    {
+      "id": "eslint",
+      "name": "ESLint",
+      "category": "code-quality",
+      "description": {
+        "en": "A pluggable JavaScript and TypeScript linting tool for finding patterns and enforcing conventions.",
+        "ru": "Расширяемый линтер JavaScript и TypeScript для поиска проблемных шаблонов и соблюдения соглашений."
+      },
+      "website": "https://eslint.org/",
+      "repository": "https://github.com/eslint/eslint",
+      "kind": "library",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "n/a",
+      "tags": [
+        "javascript",
+        "typescript",
+        "linter"
+      ]
+    },
+    {
+      "id": "prettier",
+      "name": "Prettier",
+      "category": "code-quality",
+      "description": {
+        "en": "An opinionated code formatter that keeps supported files consistently formatted.",
+        "ru": "Opinionated-форматтер, который обеспечивает единообразное оформление поддерживаемых файлов."
+      },
+      "website": "https://prettier.io/",
+      "repository": "https://github.com/prettier/prettier",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "formatter",
+        "javascript",
+        "code-style"
+      ]
+    },
+    {
+      "id": "semgrep",
+      "name": "Semgrep",
+      "category": "code-quality",
+      "description": {
+        "en": "A pattern-based static analysis tool for finding bugs and security issues across many languages.",
+        "ru": "Инструмент статического анализа на основе правил и шаблонов для поиска ошибок и проблем безопасности в разных языках."
+      },
+      "website": "https://semgrep.dev/",
+      "repository": "https://github.com/semgrep/semgrep",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "freemium",
+      "license": "LGPL-2.1-only (Community Edition; commercial offerings differ)",
+      "deployment": "hybrid",
+      "tags": [
+        "static-analysis",
+        "security",
+        "sast"
+      ]
+    },
+    {
+      "id": "playwright",
+      "name": "Playwright",
+      "category": "testing-qa",
+      "description": {
+        "en": "A browser automation framework for reliable end-to-end testing across major browser engines.",
+        "ru": "Фреймворк автоматизации браузера для надёжного end-to-end тестирования в основных браузерных движках."
+      },
+      "website": "https://playwright.dev/",
+      "repository": "https://github.com/microsoft/playwright",
+      "kind": "library",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "browser-testing",
+        "e2e",
+        "automation"
+      ]
+    },
+    {
+      "id": "vitest",
+      "name": "Vitest",
+      "category": "testing-qa",
+      "description": {
+        "en": "A Vite-native test framework with fast execution and a familiar Jest-compatible API.",
+        "ru": "Тестовый фреймворк для Vite с быстрым выполнением и знакомым API, совместимым с Jest."
+      },
+      "website": "https://vitest.dev/",
+      "repository": "https://github.com/vitest-dev/vitest",
+      "kind": "library",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "testing",
+        "javascript",
+        "typescript"
+      ]
+    },
+    {
+      "id": "pytest",
+      "name": "pytest",
+      "category": "testing-qa",
+      "description": {
+        "en": "A mature Python testing framework with expressive assertions and a rich plugin ecosystem.",
+        "ru": "Зрелый тестовый фреймворк Python с выразительными проверками и большой экосистемой плагинов."
+      },
+      "website": "https://pytest.org/",
+      "repository": "https://github.com/pytest-dev/pytest",
+      "kind": "library",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "n/a",
+      "tags": [
+        "testing",
+        "python",
+        "automation"
+      ]
+    },
+    {
+      "id": "k6",
+      "name": "Grafana k6",
+      "category": "testing-qa",
+      "description": {
+        "en": "A developer-focused load-testing tool for performance testing APIs and services.",
+        "ru": "Инструмент нагрузочного тестирования для проверки производительности API и сервисов."
+      },
+      "website": "https://k6.io/",
+      "repository": "https://github.com/grafana/k6",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "AGPL-3.0",
+      "deployment": "local",
+      "tags": [
+        "load-testing",
+        "performance",
+        "api"
+      ]
+    },
+    {
+      "id": "testcontainers",
+      "name": "Testcontainers",
+      "category": "testing-qa",
+      "description": {
+        "en": "Libraries for running real dependencies such as databases and brokers in disposable containers during tests.",
+        "ru": "Библиотеки для запуска настоящих зависимостей — баз данных и брокеров — во временных контейнерах во время тестов."
+      },
+      "website": "https://testcontainers.com/",
+      "repository": "https://github.com/testcontainers/testcontainers-python",
+      "kind": "library",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "integration-testing",
+        "containers",
+        "testing"
+      ]
+    },
+    {
+      "id": "lldb",
+      "name": "LLDB",
+      "category": "debugging-profiling",
+      "description": {
+        "en": "A modular debugger from the LLVM project with support for native and mixed-language debugging.",
+        "ru": "Модульный отладчик проекта LLVM с поддержкой native-разработки и смешанных языков."
+      },
+      "website": "https://lldb.llvm.org/",
+      "repository": "https://github.com/llvm/llvm-project",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0 WITH LLVM-exception",
+      "deployment": "local",
+      "tags": [
+        "debugger",
+        "llvm",
+        "native"
+      ]
+    },
+    {
+      "id": "gdb",
+      "name": "GDB",
+      "category": "debugging-profiling",
+      "description": {
+        "en": "The GNU debugger for inspecting program execution, stack frames, memory, and native binaries.",
+        "ru": "Отладчик GNU для исследования выполнения программ, стека вызовов, памяти и native-бинарников."
+      },
+      "website": "https://www.sourceware.org/gdb/",
+      "repository": null,
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "GPL-3.0-or-later",
+      "deployment": "local",
+      "tags": [
+        "debugger",
+        "native",
+        "gnu"
+      ]
+    },
+    {
+      "id": "valgrind",
+      "name": "Valgrind",
+      "category": "debugging-profiling",
+      "description": {
+        "en": "A framework of tools for dynamic analysis, including memory debugging and profiling on supported systems.",
+        "ru": "Набор инструментов динамического анализа, включая отладку памяти и профилирование на поддерживаемых системах."
+      },
+      "website": "https://valgrind.org/",
+      "repository": null,
+      "kind": "cli",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "GPL-2.0-or-later",
+      "deployment": "local",
+      "tags": [
+        "memory",
+        "debugging",
+        "profiling"
+      ]
+    },
+    {
+      "id": "wireshark",
+      "name": "Wireshark",
+      "category": "debugging-profiling",
+      "description": {
+        "en": "A network protocol analyzer for inspecting traffic and troubleshooting complex network behavior.",
+        "ru": "Анализатор сетевых протоколов для исследования трафика и диагностики сложного сетевого поведения."
+      },
+      "website": "https://www.wireshark.org/",
+      "repository": "https://github.com/wireshark/wireshark",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "GPL-2.0-or-later",
+      "deployment": "local",
+      "tags": [
+        "network",
+        "packet-analysis",
+        "debugging"
+      ]
+    },
+    {
+      "id": "bruno",
+      "name": "Bruno",
+      "category": "api-development",
+      "description": {
+        "en": "An offline-first API client that stores collections as files and works well with Git.",
+        "ru": "API-клиент с offline-first подходом, который хранит коллекции в файлах и хорошо работает с Git."
+      },
+      "website": "https://www.usebruno.com/",
+      "repository": "https://github.com/usebruno/bruno",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "freemium",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "api-client",
+        "git",
+        "offline"
+      ]
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "category": "api-development",
+      "description": {
+        "en": "A collaborative platform for designing, sending, testing, and documenting API requests.",
+        "ru": "Платформа для совместного проектирования, отправки, тестирования и документирования API-запросов."
+      },
+      "website": "https://www.postman.com/",
+      "repository": null,
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "web"
+      ],
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "deployment": "hybrid",
+      "tags": [
+        "api-client",
+        "testing",
+        "collaboration"
+      ]
+    },
+    {
+      "id": "hoppscotch",
+      "name": "Hoppscotch",
+      "category": "api-development",
+      "description": {
+        "en": "An open-source API development ecosystem for sending requests and collaborating on API work.",
+        "ru": "Открытая экосистема для разработки API, отправки запросов и совместной работы."
+      },
+      "website": "https://hoppscotch.io/",
+      "repository": "https://github.com/hoppscotch/hoppscotch",
+      "kind": "app",
+      "platforms": [
+        "web",
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "freemium",
+      "license": "MIT",
+      "deployment": "hybrid",
+      "tags": [
+        "api-client",
+        "open-source",
+        "web"
+      ]
+    },
+    {
+      "id": "swagger-editor",
+      "name": "Swagger Editor",
+      "category": "api-development",
+      "description": {
+        "en": "A browser-based editor for designing and validating OpenAPI descriptions.",
+        "ru": "Браузерный редактор для проектирования и проверки спецификаций OpenAPI."
+      },
+      "website": "https://swagger.io/tools/swagger-editor/",
+      "repository": "https://github.com/swagger-api/swagger-editor",
+      "kind": "app",
+      "platforms": [
+        "web"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "openapi",
+        "api-design",
+        "documentation"
+      ]
+    },
+    {
+      "id": "dbeaver",
+      "name": "DBeaver Community",
+      "category": "database-tools",
+      "description": {
+        "en": "A universal database client for browsing schemas, running queries, and managing database connections.",
+        "ru": "Универсальный клиент баз данных для просмотра схем, выполнения запросов и управления подключениями."
+      },
+      "website": "https://dbeaver.io/",
+      "repository": "https://github.com/dbeaver/dbeaver",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "database",
+        "sql",
+        "client"
+      ]
+    },
+    {
+      "id": "pgadmin",
+      "name": "pgAdmin",
+      "category": "database-tools",
+      "description": {
+        "en": "An open-source administration and development platform for PostgreSQL.",
+        "ru": "Открытая платформа администрирования и разработки для PostgreSQL."
+      },
+      "website": "https://www.pgadmin.org/",
+      "repository": "https://github.com/pgadmin-org/pgadmin4",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "web"
+      ],
+      "pricing": "free",
+      "license": "PostgreSQL License",
+      "deployment": "local",
+      "tags": [
+        "postgresql",
+        "database",
+        "administration"
+      ]
+    },
+    {
+      "id": "beekeeper-studio",
+      "name": "Beekeeper Studio",
+      "category": "database-tools",
+      "description": {
+        "en": "A cross-platform SQL editor and database manager with a modern desktop interface.",
+        "ru": "Кроссплатформенный SQL-редактор и менеджер баз данных с современным настольным интерфейсом."
+      },
+      "website": "https://www.beekeeperstudio.io/",
+      "repository": "https://github.com/beekeeper-studio/beekeeper-studio",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "freemium",
+      "license": "GPL-3.0 (Community Edition; paid edition has separate terms)",
+      "deployment": "local",
+      "tags": [
+        "database",
+        "sql",
+        "client"
+      ]
+    },
+    {
+      "id": "podman",
+      "name": "Podman",
+      "category": "containers-orchestration",
+      "description": {
+        "en": "A daemonless container engine for building, running, and managing OCI containers and pods.",
+        "ru": "Контейнерный движок без постоянного демона для сборки, запуска и управления OCI-контейнерами и pod."
+      },
+      "website": "https://podman.io/",
+      "repository": "https://github.com/containers/podman",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "containers",
+        "oci",
+        "runtime"
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "category": "containers-orchestration",
+      "description": {
+        "en": "A platform for automating deployment, scaling, and management of containerized applications.",
+        "ru": "Платформа для автоматизации развёртывания, масштабирования и управления контейнерными приложениями."
+      },
+      "website": "https://kubernetes.io/",
+      "repository": "https://github.com/kubernetes/kubernetes",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "self-hosted",
+      "tags": [
+        "containers",
+        "orchestration",
+        "cloud-native"
+      ]
+    },
+    {
+      "id": "docker-engine",
+      "name": "Docker Engine",
+      "category": "containers-orchestration",
+      "description": {
+        "en": "A container runtime and tooling foundation for building and running containerized applications.",
+        "ru": "Среда выполнения контейнеров и набор инструментов для сборки и запуска контейнеризированных приложений."
+      },
+      "website": "https://www.docker.com/",
+      "repository": "https://github.com/moby/moby",
+      "kind": "platform",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "containers",
+        "runtime",
+        "images"
+      ]
+    },
+    {
+      "id": "dev-containers",
+      "name": "Development Containers",
+      "category": "developer-environments",
+      "description": {
+        "en": "An open specification and tooling for defining reproducible development environments in containers.",
+        "ru": "Открытая спецификация и инструменты для описания воспроизводимых сред разработки в контейнерах."
+      },
+      "website": "https://containers.dev/",
+      "repository": "https://github.com/devcontainers/spec",
+      "kind": "library",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "dev-environment",
+        "containers",
+        "reproducibility"
+      ]
+    },
+    {
+      "id": "nix",
+      "name": "Nix",
+      "category": "developer-environments",
+      "description": {
+        "en": "A reproducible package manager and build system for declarative development environments.",
+        "ru": "Воспроизводимый менеджер пакетов и система сборки для декларативных окружений разработки."
+      },
+      "website": "https://nixos.org/",
+      "repository": "https://github.com/NixOS/nix",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "LGPL-2.1-only",
+      "deployment": "local",
+      "tags": [
+        "reproducibility",
+        "packages",
+        "environment"
+      ]
+    },
+    {
+      "id": "devenv",
+      "name": "devenv",
+      "category": "developer-environments",
+      "description": {
+        "en": "A tool for creating reproducible developer environments powered by Nix.",
+        "ru": "Инструмент для создания воспроизводимых окружений разработчика на базе Nix."
+      },
+      "website": "https://devenv.sh/",
+      "repository": "https://github.com/cachix/devenv",
+      "kind": "cli",
+      "platforms": [
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "nix",
+        "dev-environment",
+        "reproducibility"
+      ]
+    },
+    {
+      "id": "codespaces",
+      "name": "GitHub Codespaces",
+      "category": "developer-environments",
+      "description": {
+        "en": "Cloud-hosted development environments that can be configured from a repository.",
+        "ru": "Облачные среды разработки, конфигурируемые непосредственно из репозитория."
+      },
+      "website": "https://github.com/features/codespaces",
+      "repository": null,
+      "kind": "service",
+      "platforms": [
+        "web"
+      ],
+      "pricing": "usage-based",
+      "license": "Proprietary",
+      "deployment": "cloud",
+      "tags": [
+        "cloud-development",
+        "github",
+        "dev-environment"
+      ]
+    },
+    {
+      "id": "github-actions",
+      "name": "GitHub Actions",
+      "category": "ci-cd-automation",
+      "description": {
+        "en": "A workflow automation platform integrated with GitHub repositories for CI, delivery, and maintenance tasks.",
+        "ru": "Платформа автоматизации процессов в репозиториях GitHub для CI, доставки и задач сопровождения."
+      },
+      "website": "https://github.com/features/actions",
+      "repository": null,
+      "kind": "service",
+      "platforms": [
+        "web"
+      ],
+      "pricing": "usage-based",
+      "license": "Proprietary",
+      "deployment": "cloud",
+      "tags": [
+        "ci",
+        "automation",
+        "github"
+      ]
+    },
+    {
+      "id": "jenkins",
+      "name": "Jenkins",
+      "category": "ci-cd-automation",
+      "description": {
+        "en": "An extensible automation server for building, testing, and deploying software.",
+        "ru": "Расширяемый сервер автоматизации для сборки, тестирования и развёртывания программного обеспечения."
+      },
+      "website": "https://www.jenkins.io/",
+      "repository": "https://github.com/jenkinsci/jenkins",
+      "kind": "platform",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "self-hosted",
+      "tags": [
+        "ci",
+        "automation",
+        "pipelines"
+      ]
+    },
+    {
+      "id": "woodpecker",
+      "name": "Woodpecker CI",
+      "category": "ci-cd-automation",
+      "description": {
+        "en": "A simple, self-hosted CI/CD engine with pipeline configuration stored alongside source code.",
+        "ru": "Простой self-hosted движок CI/CD с конфигурацией pipeline рядом с исходным кодом."
+      },
+      "website": "https://woodpecker-ci.org/",
+      "repository": "https://github.com/woodpecker-ci/woodpecker",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "self-hosted",
+      "tags": [
+        "ci",
+        "self-hosted",
+        "pipelines"
+      ]
+    },
+    {
+      "id": "gitlab-ci",
+      "name": "GitLab CI/CD",
+      "category": "ci-cd-automation",
+      "description": {
+        "en": "A CI/CD system integrated into GitLab for defining pipelines, runners, and release workflows.",
+        "ru": "Система CI/CD в составе GitLab для описания pipeline, runners и процессов выпуска релизов."
+      },
+      "website": "https://docs.gitlab.com/ci/",
+      "repository": "https://gitlab.com/gitlab-org/gitlab",
+      "kind": "service",
+      "platforms": [
+        "web",
+        "linux"
+      ],
+      "pricing": "freemium",
+      "license": "Edition-dependent",
+      "deployment": "hybrid",
+      "tags": [
+        "ci",
+        "gitlab",
+        "pipelines"
+      ]
+    },
+    {
+      "id": "coolify",
+      "name": "Coolify",
+      "category": "deployment-hosting",
+      "description": {
+        "en": "An open-source, self-hostable platform for deploying applications, databases, and services.",
+        "ru": "Открытая self-hosted платформа для развёртывания приложений, баз данных и сервисов."
+      },
+      "website": "https://coolify.io/",
+      "repository": "https://github.com/coollabsio/coolify",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "self-hosted",
+      "tags": [
+        "deployment",
+        "self-hosted",
+        "platform"
+      ]
+    },
+    {
+      "id": "dokku",
+      "name": "Dokku",
+      "category": "deployment-hosting",
+      "description": {
+        "en": "A lightweight, open-source Platform as a Service that deploys applications to your own server.",
+        "ru": "Лёгкая открытая PaaS-платформа для развёртывания приложений на собственном сервере."
+      },
+      "website": "https://dokku.com/",
+      "repository": "https://github.com/dokku/dokku",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "self-hosted",
+      "tags": [
+        "deployment",
+        "paas",
+        "self-hosted"
+      ]
+    },
+    {
+      "id": "flyio",
+      "name": "Fly.io",
+      "category": "deployment-hosting",
+      "description": {
+        "en": "A platform for deploying applications close to users across a distributed global infrastructure.",
+        "ru": "Платформа для размещения приложений ближе к пользователям в распределённой глобальной инфраструктуре."
+      },
+      "website": "https://fly.io/",
+      "repository": null,
+      "kind": "service",
+      "platforms": [
+        "web"
+      ],
+      "pricing": "usage-based",
+      "license": "Proprietary",
+      "deployment": "cloud",
+      "tags": [
+        "hosting",
+        "deployment",
+        "edge"
+      ]
+    },
+    {
+      "id": "render",
+      "name": "Render",
+      "category": "deployment-hosting",
+      "description": {
+        "en": "A cloud platform for deploying web services, static sites, databases, and background workers.",
+        "ru": "Облачная платформа для размещения web-сервисов, статических сайтов, баз данных и фоновых задач."
+      },
+      "website": "https://render.com/",
+      "repository": null,
+      "kind": "service",
+      "platforms": [
+        "web"
+      ],
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "deployment": "cloud",
+      "tags": [
+        "hosting",
+        "deployment",
+        "platform"
+      ]
+    },
+    {
+      "id": "prometheus",
+      "name": "Prometheus",
+      "category": "monitoring-observability",
+      "description": {
+        "en": "An open-source monitoring system and time-series database with a powerful query language.",
+        "ru": "Открытая система мониторинга и time-series база данных с мощным языком запросов."
+      },
+      "website": "https://prometheus.io/",
+      "repository": "https://github.com/prometheus/prometheus",
+      "kind": "platform",
+      "platforms": [
+        "linux",
+        "windows",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "self-hosted",
+      "tags": [
+        "metrics",
+        "monitoring",
+        "alerting"
+      ]
+    },
+    {
+      "id": "grafana",
+      "name": "Grafana",
+      "category": "monitoring-observability",
+      "description": {
+        "en": "An observability and visualization platform for dashboards, metrics, logs, and traces.",
+        "ru": "Платформа наблюдаемости и визуализации для дашбордов, метрик, логов и трейсов."
+      },
+      "website": "https://grafana.com/",
+      "repository": "https://github.com/grafana/grafana",
+      "kind": "platform",
+      "platforms": [
+        "linux",
+        "windows",
+        "macos",
+        "web"
+      ],
+      "pricing": "open-core",
+      "license": "AGPL-3.0",
+      "deployment": "hybrid",
+      "tags": [
+        "observability",
+        "dashboards",
+        "metrics"
+      ]
+    },
+    {
+      "id": "opentelemetry",
+      "name": "OpenTelemetry",
+      "category": "monitoring-observability",
+      "description": {
+        "en": "A vendor-neutral collection of APIs, SDKs, and tools for generating and collecting telemetry.",
+        "ru": "Независимый от поставщика набор API, SDK и инструментов для создания и сбора телеметрии."
+      },
+      "website": "https://opentelemetry.io/",
+      "repository": "https://github.com/open-telemetry/opentelemetry-collector",
+      "kind": "library",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "n/a",
+      "tags": [
+        "tracing",
+        "metrics",
+        "logs"
+      ]
+    },
+    {
+      "id": "jaeger",
+      "name": "Jaeger",
+      "category": "monitoring-observability",
+      "description": {
+        "en": "A distributed tracing platform for monitoring and troubleshooting microservices.",
+        "ru": "Платформа распределённой трассировки для мониторинга и диагностики микросервисов."
+      },
+      "website": "https://www.jaegertracing.io/",
+      "repository": "https://github.com/jaegertracing/jaeger",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "self-hosted",
+      "tags": [
+        "tracing",
+        "microservices",
+        "observability"
+      ]
+    },
+    {
+      "id": "trivy",
+      "name": "Trivy",
+      "category": "security-secrets",
+      "description": {
+        "en": "A vulnerability and configuration scanner for containers, filesystems, repositories, and cloud environments.",
+        "ru": "Сканер уязвимостей и конфигураций для контейнеров, файловых систем, репозиториев и облачных окружений."
+      },
+      "website": "https://trivy.dev/",
+      "repository": "https://github.com/aquasecurity/trivy",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "security",
+        "vulnerability-scanning",
+        "containers"
+      ]
+    },
+    {
+      "id": "gitleaks",
+      "name": "Gitleaks",
+      "category": "security-secrets",
+      "description": {
+        "en": "A tool for detecting hardcoded secrets in Git repositories and working directories.",
+        "ru": "Инструмент поиска захардкоженных секретов в Git-репозиториях и рабочих каталогах."
+      },
+      "website": "https://gitleaks.io/",
+      "repository": "https://github.com/gitleaks/gitleaks",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "secrets",
+        "security",
+        "git"
+      ]
+    },
+    {
+      "id": "owasp-zap",
+      "name": "OWASP ZAP",
+      "category": "security-secrets",
+      "description": {
+        "en": "An open-source web application security scanner for finding common vulnerabilities.",
+        "ru": "Открытый сканер безопасности web-приложений для поиска распространённых уязвимостей."
+      },
+      "website": "https://www.zaproxy.org/",
+      "repository": "https://github.com/zaproxy/zaproxy",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "security",
+        "web",
+        "dast"
+      ]
+    },
+    {
+      "id": "sops",
+      "name": "Mozilla SOPS",
+      "category": "security-secrets",
+      "description": {
+        "en": "An editor for encrypted files that supports structured configuration and several key-management backends.",
+        "ru": "Редактор зашифрованных файлов с поддержкой структурированных конфигураций и нескольких систем управления ключами."
+      },
+      "website": "https://getsops.io/",
+      "repository": "https://github.com/getsops/sops",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MPL-2.0",
+      "deployment": "local",
+      "tags": [
+        "secrets",
+        "encryption",
+        "configuration"
+      ]
+    },
+    {
+      "id": "docusaurus",
+      "name": "Docusaurus",
+      "category": "documentation-diagrams",
+      "description": {
+        "en": "A documentation website generator designed for technical documentation and project sites.",
+        "ru": "Генератор сайтов документации, предназначенный для технических руководств и сайтов проектов."
+      },
+      "website": "https://docusaurus.io/",
+      "repository": "https://github.com/facebook/docusaurus",
+      "kind": "framework",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "documentation",
+        "static-site",
+        "react"
+      ]
+    },
+    {
+      "id": "mkdocs",
+      "name": "MkDocs",
+      "category": "documentation-diagrams",
+      "description": {
+        "en": "A static site generator focused on project documentation written in Markdown.",
+        "ru": "Генератор статических сайтов для документации проектов, написанной в Markdown."
+      },
+      "website": "https://www.mkdocs.org/",
+      "repository": "https://github.com/mkdocs/mkdocs",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "BSD-2-Clause",
+      "deployment": "local",
+      "tags": [
+        "documentation",
+        "markdown",
+        "static-site"
+      ]
+    },
+    {
+      "id": "mermaid",
+      "name": "Mermaid",
+      "category": "documentation-diagrams",
+      "description": {
+        "en": "A text-based diagramming tool for flowcharts, sequence diagrams, architecture diagrams, and more.",
+        "ru": "Инструмент текстового описания блок-схем, sequence-диаграмм, архитектурных схем и других диаграмм."
+      },
+      "website": "https://mermaid.js.org/",
+      "repository": "https://github.com/mermaid-js/mermaid",
+      "kind": "library",
+      "platforms": [
+        "web",
+        "any"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "n/a",
+      "tags": [
+        "diagrams",
+        "markdown",
+        "documentation"
+      ]
+    },
+    {
+      "id": "plantuml",
+      "name": "PlantUML",
+      "category": "documentation-diagrams",
+      "description": {
+        "en": "A text-based tool for generating UML and other technical diagrams from source descriptions.",
+        "ru": "Инструмент генерации UML и других технических диаграмм из текстовых описаний."
+      },
+      "website": "https://plantuml.com/",
+      "repository": "https://github.com/plantuml/plantuml",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "GPL-3.0",
+      "deployment": "local",
+      "tags": [
+        "uml",
+        "diagrams",
+        "documentation"
+      ]
+    },
+    {
+      "id": "penpot",
+      "name": "Penpot",
+      "category": "design-prototyping",
+      "description": {
+        "en": "An open-source design and prototyping platform for interface design and design-system collaboration.",
+        "ru": "Открытая платформа дизайна и прототипирования интерфейсов с поддержкой совместной работы над дизайн-системами."
+      },
+      "website": "https://penpot.app/",
+      "repository": "https://github.com/penpot/penpot",
+      "kind": "platform",
+      "platforms": [
+        "web"
+      ],
+      "pricing": "freemium",
+      "license": "MPL-2.0",
+      "deployment": "hybrid",
+      "tags": [
+        "design",
+        "prototyping",
+        "open-source"
+      ]
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "category": "design-prototyping",
+      "description": {
+        "en": "A collaborative interface design and prototyping platform used by product and engineering teams.",
+        "ru": "Платформа совместного проектирования интерфейсов и прототипирования для продуктовых и инженерных команд."
+      },
+      "website": "https://www.figma.com/",
+      "repository": null,
+      "kind": "service",
+      "platforms": [
+        "web"
+      ],
+      "pricing": "freemium",
+      "license": "Proprietary",
+      "deployment": "cloud",
+      "tags": [
+        "design",
+        "prototyping",
+        "collaboration"
+      ]
+    },
+    {
+      "id": "storybook",
+      "name": "Storybook",
+      "category": "design-prototyping",
+      "description": {
+        "en": "A development environment for building, testing, and documenting UI components in isolation.",
+        "ru": "Среда разработки для создания, тестирования и документирования UI-компонентов в изоляции."
+      },
+      "website": "https://storybook.js.org/",
+      "repository": "https://github.com/storybookjs/storybook",
+      "kind": "framework",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "components",
+        "ui",
+        "testing"
+      ]
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "category": "design-prototyping",
+      "description": {
+        "en": "A virtual whiteboard for sketching diagrams, flows, and architecture with a hand-drawn style.",
+        "ru": "Виртуальная доска для набросков диаграмм, процессов и архитектуры в стиле от руки."
+      },
+      "website": "https://excalidraw.com/",
+      "repository": "https://github.com/excalidraw/excalidraw",
+      "kind": "app",
+      "platforms": [
+        "web"
+      ],
+      "pricing": "freemium",
+      "license": "MIT",
+      "deployment": "hybrid",
+      "tags": [
+        "whiteboard",
+        "diagrams",
+        "collaboration"
+      ]
+    },
+    {
+      "id": "mdn",
+      "name": "MDN Web Docs",
+      "category": "learning-references",
+      "description": {
+        "en": "A comprehensive reference for web platform technologies, browser APIs, HTML, CSS, and JavaScript.",
+        "ru": "Подробный справочник по web-технологиям, API браузеров, HTML, CSS и JavaScript."
+      },
+      "website": "https://developer.mozilla.org/",
+      "repository": "https://github.com/mdn/content",
+      "kind": "documentation",
+      "platforms": [
+        "web"
+      ],
+      "pricing": "free",
+      "license": "CC-BY-SA-2.5 (content; code samples may differ)",
+      "deployment": "n/a",
+      "tags": [
+        "documentation",
+        "web",
+        "reference"
+      ]
+    },
+    {
+      "id": "devdocs",
+      "name": "DevDocs",
+      "category": "learning-references",
+      "description": {
+        "en": "A fast, searchable documentation browser that combines references for many developer technologies.",
+        "ru": "Быстрый поисковый справочник, объединяющий документацию по множеству технологий разработки."
+      },
+      "website": "https://devdocs.io/",
+      "repository": "https://github.com/freeCodeCamp/devdocs",
+      "kind": "app",
+      "platforms": [
+        "web"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "documentation",
+        "reference",
+        "offline"
+      ]
+    },
+    {
+      "id": "roadmap-sh",
+      "name": "roadmap.sh",
+      "category": "learning-references",
+      "description": {
+        "en": "Community-driven roadmaps and guides that help developers understand learning paths and technology domains.",
+        "ru": "Создаваемые сообществом дорожные карты и руководства, помогающие изучать направления и технологии разработки."
+      },
+      "website": "https://roadmap.sh/",
+      "repository": "https://github.com/kamranahmedse/developer-roadmap",
+      "kind": "learning-resource",
+      "platforms": [
+        "web"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "n/a",
+      "tags": [
+        "learning",
+        "roadmaps",
+        "career"
+      ]
+    },
+    {
+      "id": "exercism",
+      "name": "Exercism",
+      "category": "learning-references",
+      "description": {
+        "en": "A practice platform with coding exercises, automated feedback, and optional mentoring across many languages.",
+        "ru": "Платформа практики с задачами по программированию, автоматической обратной связью и возможностью наставничества."
+      },
+      "website": "https://exercism.org/",
+      "repository": "https://github.com/exercism/website",
+      "kind": "learning-resource",
+      "platforms": [
+        "web"
+      ],
+      "pricing": "free",
+      "license": "Multiple (platform code and exercise content have separate terms)",
+      "deployment": "cloud",
+      "tags": [
+        "learning",
+        "exercises",
+        "mentoring"
+      ]
+    },
+    {
+      "id": "odin-project",
+      "name": "The Odin Project",
+      "category": "learning-references",
+      "description": {
+        "en": "A free, open curriculum for learning full-stack web development through projects and practical exercises.",
+        "ru": "Бесплатная открытая программа изучения full-stack web-разработки через проекты и практические задания."
+      },
+      "website": "https://www.theodinproject.com/",
+      "repository": "https://github.com/TheOdinProject/curriculum",
+      "kind": "learning-resource",
+      "platforms": [
+        "web"
+      ],
+      "pricing": "free",
+      "license": "CC-BY-SA-4.0 (curriculum content)",
+      "deployment": "n/a",
+      "tags": [
+        "learning",
+        "web-development",
+        "curriculum"
+      ]
+    }
+  ]
+}
