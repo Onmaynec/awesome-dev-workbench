@@ -443,10 +443,17 @@
         "offline"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://www.usebruno.com/",
+          "https://github.com/usebruno/bruno/blob/main/license.md",
+          "https://www.usebruno.com/pricing",
+          "https://docs.usebruno.com/"
+        ]
+      },
+      "documentation": "https://docs.usebruno.com/",
+      "notes": "The open-source edition is free and MIT-licensed. Pro and Ultimate plans add paid collaboration, automation, and enterprise features."
     },
     {
       "id": "hoppscotch",
@@ -799,10 +806,15 @@
         "pipelines"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://www.jenkins.io/",
+          "https://www.jenkins.io/doc/",
+          "https://github.com/jenkinsci/jenkins/blob/master/LICENSE.txt"
+        ]
+      },
+      "documentation": "https://www.jenkins.io/doc/"
     },
     {
       "id": "woodpecker",
@@ -827,10 +839,16 @@
         "pipelines"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://woodpecker-ci.org/docs/intro",
+          "https://github.com/woodpecker-ci/woodpecker/blob/main/LICENSE",
+          "https://github.com/woodpecker-ci/woodpecker/blob/main/docs/LICENSE"
+        ]
+      },
+      "documentation": "https://woodpecker-ci.org/docs/intro",
+      "notes": "The Woodpecker software is Apache-2.0 licensed. Its documentation is separately licensed under CC BY-SA 4.0."
     },
     {
       "id": "biome",
@@ -990,7 +1008,7 @@
         "macos"
       ],
       "pricing": "freemium",
-      "license": "LGPL-2.1-only (Community Edition; commercial offerings differ)",
+      "license": "LGPL-2.1-or-later (Community Edition; commercial offerings differ)",
       "deployment": "hybrid",
       "tags": [
         "static-analysis",
@@ -998,10 +1016,17 @@
         "sast"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://semgrep.dev/products/community-edition/",
+          "https://semgrep.dev/pricing/",
+          "https://github.com/semgrep/semgrep/blob/develop/LICENSE",
+          "https://semgrep.dev/docs/"
+        ]
+      },
+      "documentation": "https://semgrep.dev/docs/",
+      "notes": "The Community Edition CLI is open source and runs locally on Windows, macOS, and Linux. Semgrep's hosted Free, Teams, and Enterprise plans add managed scanning and proprietary rules/features."
     },
     {
       "id": "ast-grep",
@@ -1137,7 +1162,8 @@
       "repository": "https://github.com/kubernetes/kubernetes",
       "kind": "platform",
       "platforms": [
-        "linux"
+        "linux",
+        "windows"
       ],
       "pricing": "free",
       "license": "Apache-2.0",
@@ -1148,10 +1174,15 @@
         "cloud-native"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://kubernetes.io/",
+          "https://github.com/kubernetes/kubernetes/blob/master/LICENSE",
+          "https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/"
+        ]
+      },
+      "notes": "Kubernetes control-plane components require Linux. Windows is supported for worker nodes; cluster setup and feature support depend on the node role."
     },
     {
       "id": "podman",
@@ -1208,10 +1239,16 @@
         "client"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://www.beekeeperstudio.io/",
+          "https://github.com/beekeeper-studio/beekeeper-studio",
+          "https://docs.beekeeperstudio.io/"
+        ]
+      },
+      "documentation": "https://docs.beekeeperstudio.io/",
+      "notes": "The Community Edition in the public repository is GPL-3.0. Ultimate Edition adds features under a separate commercial EULA; trademarks are not open source."
     },
     {
       "id": "dbeaver",
@@ -1238,10 +1275,15 @@
         "client"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://dbeaver.io/",
+          "https://github.com/dbeaver/dbeaver",
+          "https://github.com/dbeaver/dbeaver/blob/devel/LICENSE"
+        ]
+      },
+      "documentation": "https://dbeaver.com/docs/dbeaver/"
     },
     {
       "id": "pgadmin",
@@ -1262,17 +1304,22 @@
       ],
       "pricing": "free",
       "license": "PostgreSQL License",
-      "deployment": "local",
+      "deployment": "hybrid",
       "tags": [
         "postgresql",
         "database",
         "administration"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://www.pgadmin.org/",
+          "https://github.com/pgadmin-org/pgadmin4/blob/master/LICENSE/",
+          "https://www.pgadmin.org/docs/pgadmin4/latest/"
+        ]
+      },
+      "documentation": "https://www.pgadmin.org/docs/pgadmin4/latest/"
     },
     {
       "id": "gdb",

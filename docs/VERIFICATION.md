@@ -8,9 +8,9 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 30 |
+| Verified | 38 |
 | Needs review | 1 |
-| Pending | 63 |
+| Pending | 55 |
 | **Total** | **94** |
 
 The machine-readable status and source URLs are stored on each entry in [`data/catalog.json`](../data/catalog.json). The validator enforces that reviewed entries include a date and at least one HTTPS source.
@@ -31,6 +31,14 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 | Testcontainers | Verified | Testcontainers is a family of language-specific libraries rather than one repository. For example, the Java implementation is MIT and the Python implementation is Apache-2.0; a Docker-API-compatible runtime is required. [Language support](https://testcontainers.com/getting-started/) · [Java licence](https://github.com/testcontainers/testcontainers-java/blob/main/LICENSE) · [Python licence](https://github.com/testcontainers/testcontainers-python/blob/main/LICENSE.txt) |
 | OpenTelemetry | Verified | OpenTelemetry is a multi-repository ecosystem. The catalogue now links to the specification repository rather than implying that the Collector repository represents the entire project. [Documentation](https://opentelemetry.io/docs/) · [Specification repository](https://github.com/open-telemetry/opentelemetry-specification) |
 | The Odin Project | Verified | The curriculum repository is CC BY-NC-SA 4.0; the main website source code is MIT. The curriculum cannot be reused commercially without permission. [FAQ](https://www.theodinproject.com/faq) · [Curriculum licence](https://github.com/TheOdinProject/curriculum/blob/main/license.md) |
+| Jenkins | Verified | Jenkins is MIT-licensed and is an automation server that can be self-hosted. [LICENSE](https://github.com/jenkinsci/jenkins/blob/master/LICENSE.txt) · [Documentation](https://www.jenkins.io/doc/) |
+| Woodpecker CI | Verified | The server/agent software is Apache-2.0; project documentation is separately licensed CC BY-SA 4.0. [Software licence](https://github.com/woodpecker-ci/woodpecker/blob/main/LICENSE) · [Docs licence](https://github.com/woodpecker-ci/woodpecker/blob/main/docs/LICENSE) |
+| DBeaver Community | Verified | DBeaver Community is Apache-2.0 licensed and described by its maintainers as a free multi-platform database tool. [Repository](https://github.com/dbeaver/dbeaver) · [Documentation](https://dbeaver.com/docs/dbeaver/) |
+| pgAdmin | Verified | pgAdmin 4 uses the PostgreSQL licence and is an open-source administration client for PostgreSQL. [LICENSE](https://github.com/pgadmin-org/pgadmin4/blob/master/LICENSE/) · [Docs](https://www.pgadmin.org/docs/pgadmin4/latest/) |
+| Beekeeper Studio | Verified | The public Community Edition is GPL-3.0; Ultimate Edition contains extra features under a separate commercial EULA. [Repository and edition terms](https://github.com/beekeeper-studio/beekeeper-studio) · [Docs](https://docs.beekeeperstudio.io/) |
+| Bruno | Verified | The Open Source edition is free and MIT-licensed; Pro and Ultimate are paid plans with additional collaboration, automation, and enterprise features. [LICENSE](https://github.com/usebruno/bruno/blob/main/license.md) · [Pricing](https://www.usebruno.com/pricing) |
+| Semgrep | Verified | The Community Edition is LGPL-2.1-or-later and runs locally on macOS, Windows, and Linux. Hosted Free, Teams, and Enterprise plans add managed scanning and proprietary capabilities. [Community Edition](https://semgrep.dev/products/community-edition/) · [Licence](https://github.com/semgrep/semgrep/blob/develop/LICENSE) · [Pricing](https://semgrep.dev/pricing/) |
+| Kubernetes | Verified | Kubernetes is Apache-2.0 licensed. The control plane requires Linux; Windows is supported for worker nodes. [LICENSE](https://github.com/kubernetes/kubernetes/blob/master/LICENSE) · [Installation guide](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/) |
 | Node.js | Verified | The Node.js core is MIT-licensed; its distribution also includes third-party dependencies with separate licence notices. [LICENSE](https://github.com/nodejs/node/blob/main/LICENSE) · [Downloads](https://nodejs.org/en/download) |
 | esbuild | Verified | esbuild is MIT-licensed and publishes platform-specific native binaries, so dependencies should be installed on the target OS. [Repository](https://github.com/evanw/esbuild) · [Getting started](https://esbuild.github.io/getting-started/) |
 | ESLint | Verified | ESLint is MIT-licensed and requires a supported Node.js runtime. [LICENSE](https://github.com/eslint/eslint/blob/main/LICENSE) · [Getting started](https://eslint.org/docs/latest/use/getting-started) |
@@ -62,4 +70,4 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 
 ## Remaining work
 
-The 63 pending entries still need source checks. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.
+The 55 pending entries still need source checks. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.
