@@ -1,6 +1,6 @@
 # Catalogue Verification Log
 
-Last updated: 2026-12-09
+Last updated: 2026-12-10
 
 This log records the first source-backed audit pass for the seed catalogue. A project is marked **verified** only when the cited official sources support the relevant identity, licence, pricing, platform, and deployment notes. **Needs review** means an important maintenance, product-status, or metadata question remains unresolved. **Pending** means the entry has not yet been reviewed; it is not a negative quality judgement.
 
@@ -8,10 +8,10 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 99 |
-| Needs review | 53 |
+| Verified | 101 |
+| Needs review | 99 |
 | Pending | 0 |
-| **Total** | **152** |
+| **Total** | **200** |
 
 The machine-readable status and source URLs are stored on each entry in [`data/catalog.json`](../data/catalog.json). The validator enforces that reviewed entries include a date and at least one HTTPS source.
 
@@ -193,6 +193,61 @@ Added 17 tools after checking upstream repository identity and archive status. G
 | Pulumi | Needs review | [Repository](https://github.com/pulumi/pulumi) · [Metadata](https://api.github.com/repos/pulumi/pulumi) |
 | k3d | Verified | [Repository](https://github.com/k3d-io/k3d) · [Metadata](https://api.github.com/repos/k3d-io/k3d) · [README](https://github.com/k3d-io/k3d/blob/main/README.md) |
 
+## Expansion batch 4 — 2026-12-10
+
+Added 48 non-duplicate projects to reach 200 entries. All 48 official upstream repositories returned metadata and were not archived. Some selected README files were also inspected. PowerToys and restic have sufficient source evidence for the stated main scope and platform support; other additions remain needs-review. Reported SPDX identifiers are initial evidence rather than a complete licence analysis. Archived candidates Rye, PocketBase and MinIO were not included. Hosted pricing and detailed platform support are not fully verified. Platform entries are common targets or host environments rather than exhaustive compatibility lists.
+
+| Entry | Status | Source |
+| --- | --- | --- |
+| Unleash | Needs review | [Repository](https://github.com/Unleash/unleash) · [Metadata](https://api.github.com/repos/Unleash/unleash) |
+| Flagsmith | Needs review | [Repository](https://github.com/Flagsmith/flagsmith) · [Metadata](https://api.github.com/repos/Flagsmith/flagsmith) |
+| flagd | Needs review | [Repository](https://github.com/open-feature/flagd) · [Metadata](https://api.github.com/repos/open-feature/flagd) |
+| GO Feature Flag | Needs review | [Repository](https://github.com/thomaspoignant/go-feature-flag) · [Metadata](https://api.github.com/repos/thomaspoignant/go-feature-flag) |
+| Umami | Needs review | [Repository](https://github.com/umami-software/umami) · [Metadata](https://api.github.com/repos/umami-software/umami) |
+| Plausible Analytics | Needs review | [Repository](https://github.com/plausible/analytics) · [Metadata](https://api.github.com/repos/plausible/analytics) |
+| axe-core | Needs review | [Repository](https://github.com/dequelabs/axe-core) · [Metadata](https://api.github.com/repos/dequelabs/axe-core) |
+| Pa11y | Needs review | [Repository](https://github.com/pa11y/pa11y) · [Metadata](https://api.github.com/repos/pa11y/pa11y) |
+| FastAPI | Needs review | [Repository](https://github.com/fastapi/fastapi) · [Metadata](https://api.github.com/repos/fastapi/fastapi) |
+| axum | Needs review | [Repository](https://github.com/tokio-rs/axum) · [Metadata](https://api.github.com/repos/tokio-rs/axum) |
+| Hono | Needs review | [Repository](https://github.com/honojs/hono) · [Metadata](https://api.github.com/repos/honojs/hono) |
+| NestJS | Needs review | [Repository](https://github.com/nestjs/nest) · [Metadata](https://api.github.com/repos/nestjs/nest) |
+| Django | Needs review | [Repository](https://github.com/django/django) · [Metadata](https://api.github.com/repos/django/django) |
+| Express | Needs review | [Repository](https://github.com/expressjs/express) · [Metadata](https://api.github.com/repos/expressjs/express) |
+| Gin | Needs review | [Repository](https://github.com/gin-gonic/gin) · [Metadata](https://api.github.com/repos/gin-gonic/gin) |
+| Actix Web | Needs review | [Repository](https://github.com/actix/actix-web) · [Metadata](https://api.github.com/repos/actix/actix-web) |
+| SvelteKit | Needs review | [Repository](https://github.com/sveltejs/kit) · [Metadata](https://api.github.com/repos/sveltejs/kit) |
+| Ollama | Needs review | [Repository](https://github.com/ollama/ollama) · [Metadata](https://api.github.com/repos/ollama/ollama) |
+| llama.cpp | Needs review | [Repository](https://github.com/ggml-org/llama.cpp) · [Metadata](https://api.github.com/repos/ggml-org/llama.cpp) · [README](https://github.com/ggml-org/llama.cpp/blob/master/README.md) |
+| vLLM | Needs review | [Repository](https://github.com/vllm-project/vllm) · [Metadata](https://api.github.com/repos/vllm-project/vllm) |
+| LocalAI | Needs review | [Repository](https://github.com/mudler/LocalAI) · [Metadata](https://api.github.com/repos/mudler/LocalAI) |
+| Pydantic AI | Needs review | [Repository](https://github.com/pydantic/pydantic-ai) · [Metadata](https://api.github.com/repos/pydantic/pydantic-ai) |
+| promptfoo | Needs review | [Repository](https://github.com/promptfoo/promptfoo) · [Metadata](https://api.github.com/repos/promptfoo/promptfoo) |
+| Microsoft PowerToys | Verified | [Repository](https://github.com/microsoft/PowerToys) · [Metadata](https://api.github.com/repos/microsoft/PowerToys) · [README](https://github.com/microsoft/PowerToys/blob/main/README.md) |
+| WinGet | Needs review | [Repository](https://github.com/microsoft/winget-cli) · [Metadata](https://api.github.com/repos/microsoft/winget-cli) |
+| DevToys | Needs review | [Repository](https://github.com/DevToys-app/DevToys) · [Metadata](https://api.github.com/repos/DevToys-app/DevToys) |
+| AutoHotkey | Needs review | [Repository](https://github.com/AutoHotkey/AutoHotkey) · [Metadata](https://api.github.com/repos/AutoHotkey/AutoHotkey) |
+| navi | Needs review | [Repository](https://github.com/denisidoro/navi) · [Metadata](https://api.github.com/repos/denisidoro/navi) · [README](https://github.com/denisidoro/navi/blob/master/README.md) |
+| procs | Needs review | [Repository](https://github.com/dalance/procs) · [Metadata](https://api.github.com/repos/dalance/procs) · [README](https://github.com/dalance/procs/blob/master/README.md) |
+| Supabase | Needs review | [Repository](https://github.com/supabase/supabase) · [Metadata](https://api.github.com/repos/supabase/supabase) |
+| Appwrite | Needs review | [Repository](https://github.com/appwrite/appwrite) · [Metadata](https://api.github.com/repos/appwrite/appwrite) |
+| Valkey | Needs review | [Repository](https://github.com/valkey-io/valkey) · [Metadata](https://api.github.com/repos/valkey-io/valkey) |
+| libSQL | Needs review | [Repository](https://github.com/tursodatabase/libsql) · [Metadata](https://api.github.com/repos/tursodatabase/libsql) |
+| Qdrant | Needs review | [Repository](https://github.com/qdrant/qdrant) · [Metadata](https://api.github.com/repos/qdrant/qdrant) |
+| Typesense | Needs review | [Repository](https://github.com/typesense/typesense) · [Metadata](https://api.github.com/repos/typesense/typesense) |
+| SeaweedFS | Needs review | [Repository](https://github.com/seaweedfs/seaweedfs) · [Metadata](https://api.github.com/repos/seaweedfs/seaweedfs) |
+| rclone | Needs review | [Repository](https://github.com/rclone/rclone) · [Metadata](https://api.github.com/repos/rclone/rclone) · [README](https://github.com/rclone/rclone/blob/master/README.md) |
+| restic | Verified | [Repository](https://github.com/restic/restic) · [Metadata](https://api.github.com/repos/restic/restic) · [README](https://github.com/restic/restic/blob/master/README.md) |
+| Caddy | Needs review | [Repository](https://github.com/caddyserver/caddy) · [Metadata](https://api.github.com/repos/caddyserver/caddy) |
+| Traefik Proxy | Needs review | [Repository](https://github.com/traefik/traefik) · [Metadata](https://api.github.com/repos/traefik/traefik) |
+| Alertmanager | Needs review | [Repository](https://github.com/prometheus/alertmanager) · [Metadata](https://api.github.com/repos/prometheus/alertmanager) |
+| Grafana Loki | Needs review | [Repository](https://github.com/grafana/loki) · [Metadata](https://api.github.com/repos/grafana/loki) |
+| Grafana Tempo | Needs review | [Repository](https://github.com/grafana/tempo) · [Metadata](https://api.github.com/repos/grafana/tempo) |
+| OpenTelemetry Collector | Needs review | [Repository](https://github.com/open-telemetry/opentelemetry-collector) · [Metadata](https://api.github.com/repos/open-telemetry/opentelemetry-collector) |
+| Bubble Tea | Needs review | [Repository](https://github.com/charmbracelet/bubbletea) · [Metadata](https://api.github.com/repos/charmbracelet/bubbletea) · [README](https://github.com/charmbracelet/bubbletea/blob/main/README.md) |
+| Textual | Needs review | [Repository](https://github.com/Textualize/textual) · [Metadata](https://api.github.com/repos/Textualize/textual) |
+| Click | Needs review | [Repository](https://github.com/pallets/click) · [Metadata](https://api.github.com/repos/pallets/click) · [README](https://github.com/pallets/click/blob/main/README.md) |
+| Flask | Needs review | [Repository](https://github.com/pallets/flask) · [Metadata](https://api.github.com/repos/pallets/flask) |
+
 ## Audit rules
 
 - Prefer official project documentation, source repositories, and licence files.
@@ -206,4 +261,4 @@ Added 17 tools after checking upstream repository identity and archive status. G
 
 - Resolve the five seed follow-ups in [Issue #6](https://github.com/Onmaynec/awesome-dev-workbench/issues/6).
 - Complete outstanding platform, distribution and pricing checks on new provisional entries under [Issue #2](https://github.com/Onmaynec/awesome-dev-workbench/issues/2).
-- The original 94-entry first-pass audit remains recorded above. The catalogue now has 152 entries, exceeding the numerical target of 150. The expansion issue stays open until outstanding metadata checks are complete.
+- The original 94-entry first-pass audit remains recorded above. The catalogue now has 200 entries, exceeding the original numerical target of 150 and meeting the follow-up target of 200. The expansion issue stays open until outstanding metadata checks are complete.

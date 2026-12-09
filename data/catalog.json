@@ -278,6 +278,50 @@
         "en": "Message brokers, event streaming, and data workflow orchestration.",
         "ru": "Брокеры сообщений, потоки событий и оркестрация процессов обработки данных."
       }
+    },
+    {
+      "id": "web-frameworks",
+      "name": {
+        "en": "Web & Backend Frameworks",
+        "ru": "Веб- и backend-фреймворки"
+      },
+      "description": {
+        "en": "Frameworks for HTTP APIs, web applications and backend services.",
+        "ru": "Фреймворки для HTTP API, веб-приложений и серверных сервисов."
+      }
+    },
+    {
+      "id": "ai-development",
+      "name": {
+        "en": "AI Development & Inference",
+        "ru": "Разработка ИИ и инференс"
+      },
+      "description": {
+        "en": "Model inference engines, AI application frameworks and evaluation tools.",
+        "ru": "Движки инференса моделей, фреймворки ИИ-приложений и инструменты оценки."
+      }
+    },
+    {
+      "id": "product-analytics",
+      "name": {
+        "en": "Feature Flags & Product Analytics",
+        "ru": "Feature flags и продуктовая аналитика"
+      },
+      "description": {
+        "en": "Feature rollout controls, experiments and application usage measurement.",
+        "ru": "Управление выпуском функций, эксперименты и анализ использования приложений."
+      }
+    },
+    {
+      "id": "cli-development",
+      "name": {
+        "en": "CLI & TUI Development",
+        "ru": "Разработка CLI и TUI"
+      },
+      "description": {
+        "en": "Libraries for building command-line tools and terminal applications.",
+        "ru": "Библиотеки для создания инструментов командной строки и терминальных приложений."
+      }
     }
   ],
   "entries": [
@@ -458,6 +502,209 @@
         ]
       },
       "documentation": "https://github.com/openai/codex/blob/main/docs/install.md"
+    },
+    {
+      "id": "llama-cpp",
+      "name": "llama.cpp",
+      "category": "ai-development",
+      "description": {
+        "en": "Run quantized language models using C/C++ inference across CPUs and supported accelerators.",
+        "ru": "Запуск квантованных языковых моделей с инференсом на C/C++ на CPU и поддерживаемых ускорителях."
+      },
+      "website": "https://llama.app/",
+      "repository": "https://github.com/ggml-org/llama.cpp",
+      "kind": "runtime",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "llm",
+        "inference",
+        "quantization"
+      ],
+      "documentation": "https://github.com/ggml-org/llama.cpp/blob/master/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/ggml-org/llama.cpp",
+          "https://github.com/ggml-org/llama.cpp",
+          "https://github.com/ggml-org/llama.cpp/blob/master/README.md"
+        ]
+      },
+      "notes": "Model licences and accelerator support vary independently."
+    },
+    {
+      "id": "localai",
+      "name": "LocalAI",
+      "category": "ai-development",
+      "description": {
+        "en": "Expose locally hosted AI models through compatible application APIs.",
+        "ru": "Предоставление локально размещённых ИИ-моделей через совместимые API приложений."
+      },
+      "website": "https://localai.io/",
+      "repository": "https://github.com/mudler/LocalAI",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "self-hosted",
+      "tags": [
+        "local-ai",
+        "model-serving",
+        "api"
+      ],
+      "documentation": "https://github.com/mudler/LocalAI",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/mudler/LocalAI",
+          "https://github.com/mudler/LocalAI"
+        ]
+      }
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "category": "ai-development",
+      "description": {
+        "en": "Download and run supported AI models with a local CLI and HTTP API.",
+        "ru": "Загрузка и запуск поддерживаемых ИИ-моделей через локальную CLI и HTTP API."
+      },
+      "website": "https://ollama.com/",
+      "repository": "https://github.com/ollama/ollama",
+      "kind": "runtime",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT (engine repository)",
+      "deployment": "local",
+      "tags": [
+        "llm",
+        "local-ai",
+        "inference"
+      ],
+      "documentation": "https://github.com/ollama/ollama",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/ollama/ollama",
+          "https://github.com/ollama/ollama"
+        ]
+      },
+      "notes": "Model licences, hardware requirements and optional hosted services are separate from the engine."
+    },
+    {
+      "id": "promptfoo",
+      "name": "promptfoo",
+      "category": "ai-development",
+      "description": {
+        "en": "Evaluate prompts, models and AI application behavior using repeatable test configurations.",
+        "ru": "Оценка промптов, моделей и поведения ИИ-приложений с воспроизводимыми конфигурациями тестов."
+      },
+      "website": "https://promptfoo.dev/",
+      "repository": "https://github.com/promptfoo/promptfoo",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "varies",
+      "license": "MIT (core repository)",
+      "deployment": "local",
+      "tags": [
+        "llm",
+        "evaluation",
+        "testing"
+      ],
+      "documentation": "https://github.com/promptfoo/promptfoo",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/promptfoo/promptfoo",
+          "https://github.com/promptfoo/promptfoo"
+        ]
+      },
+      "notes": "Optional services and model usage may incur separate costs."
+    },
+    {
+      "id": "pydantic-ai",
+      "name": "Pydantic AI",
+      "category": "ai-development",
+      "description": {
+        "en": "Develop typed Python AI applications with model integrations and structured results.",
+        "ru": "Разработка типизированных ИИ-приложений на Python с интеграциями моделей и структурированными результатами."
+      },
+      "website": "https://pydantic.dev/pydantic-ai",
+      "repository": "https://github.com/pydantic/pydantic-ai",
+      "kind": "framework",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "python",
+        "agents",
+        "llm"
+      ],
+      "documentation": "https://github.com/pydantic/pydantic-ai",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/pydantic/pydantic-ai",
+          "https://github.com/pydantic/pydantic-ai"
+        ]
+      },
+      "notes": "Model providers may charge for inference."
+    },
+    {
+      "id": "vllm",
+      "name": "vLLM",
+      "category": "ai-development",
+      "description": {
+        "en": "Serve language models with efficient batching and inference scheduling.",
+        "ru": "Обслуживание языковых моделей с эффективной пакетной обработкой и планированием инференса."
+      },
+      "website": "https://vllm.ai/",
+      "repository": "https://github.com/vllm-project/vllm",
+      "kind": "runtime",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "self-hosted",
+      "tags": [
+        "llm",
+        "model-serving",
+        "inference"
+      ],
+      "documentation": "https://github.com/vllm-project/vllm",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/vllm-project/vllm",
+          "https://github.com/vllm-project/vllm"
+        ]
+      }
     },
     {
       "id": "bruno",
@@ -1227,6 +1474,106 @@
       },
       "documentation": "https://woodpecker-ci.org/docs/intro",
       "notes": "The Woodpecker software is Apache-2.0 licensed. Its documentation is separately licensed under CC BY-SA 4.0."
+    },
+    {
+      "id": "bubble-tea",
+      "name": "Bubble Tea",
+      "category": "cli-development",
+      "description": {
+        "en": "Build interactive terminal interfaces in Go using a model-update-view architecture.",
+        "ru": "Создание интерактивных терминальных интерфейсов на Go с архитектурой model-update-view."
+      },
+      "website": "https://github.com/charmbracelet/bubbletea",
+      "repository": "https://github.com/charmbracelet/bubbletea",
+      "kind": "framework",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "go",
+        "tui",
+        "terminal"
+      ],
+      "documentation": "https://github.com/charmbracelet/bubbletea/blob/main/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/charmbracelet/bubbletea",
+          "https://github.com/charmbracelet/bubbletea",
+          "https://github.com/charmbracelet/bubbletea/blob/main/README.md"
+        ]
+      }
+    },
+    {
+      "id": "click",
+      "name": "Click",
+      "category": "cli-development",
+      "description": {
+        "en": "Build composable Python command-line interfaces with arguments, options and subcommands.",
+        "ru": "Создание компонуемых интерфейсов командной строки на Python с аргументами, параметрами и подкомандами."
+      },
+      "website": "https://click.palletsprojects.com/",
+      "repository": "https://github.com/pallets/click",
+      "kind": "library",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "BSD-3-Clause",
+      "deployment": "local",
+      "tags": [
+        "python",
+        "cli",
+        "command-line"
+      ],
+      "documentation": "https://github.com/pallets/click/blob/main/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/pallets/click",
+          "https://github.com/pallets/click",
+          "https://github.com/pallets/click/blob/main/README.md"
+        ]
+      }
+    },
+    {
+      "id": "textual",
+      "name": "Textual",
+      "category": "cli-development",
+      "description": {
+        "en": "Develop rich terminal user interfaces in Python using widgets and layout systems.",
+        "ru": "Разработка насыщенных терминальных интерфейсов на Python с виджетами и системой компоновки."
+      },
+      "website": "https://textual.textualize.io/",
+      "repository": "https://github.com/Textualize/textual",
+      "kind": "framework",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "python",
+        "tui",
+        "terminal"
+      ],
+      "documentation": "https://github.com/Textualize/textual",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/Textualize/textual",
+          "https://github.com/Textualize/textual"
+        ]
+      }
     },
     {
       "id": "biome",
@@ -2057,6 +2404,39 @@
       "notes": "The official README identifies MPL-2.0 for the core server; commercial distributions and plugins may differ."
     },
     {
+      "id": "appwrite",
+      "name": "Appwrite",
+      "category": "database-tools",
+      "description": {
+        "en": "Use backend services for application authentication, data, storage and functions.",
+        "ru": "Использование backend-сервисов для аутентификации, данных, хранения и функций приложений."
+      },
+      "website": "https://appwrite.io/",
+      "repository": "https://github.com/appwrite/appwrite",
+      "kind": "platform",
+      "platforms": [
+        "linux",
+        "web"
+      ],
+      "pricing": "freemium",
+      "license": "BSD-3-Clause (main repository)",
+      "deployment": "hybrid",
+      "tags": [
+        "backend",
+        "baas",
+        "authentication"
+      ],
+      "documentation": "https://github.com/appwrite/appwrite",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/appwrite/appwrite",
+          "https://github.com/appwrite/appwrite"
+        ]
+      }
+    },
+    {
       "id": "beekeeper-studio",
       "name": "Beekeeper Studio",
       "category": "database-tools",
@@ -2228,6 +2608,39 @@
       }
     },
     {
+      "id": "libsql",
+      "name": "libSQL",
+      "category": "database-tools",
+      "description": {
+        "en": "Embed a SQLite-derived SQL database in applications and explore replication capabilities.",
+        "ru": "Встраивание SQL-базы на основе SQLite в приложения и использование возможностей репликации."
+      },
+      "website": "https://turso.tech/libsql",
+      "repository": "https://github.com/tursodatabase/libsql",
+      "kind": "library",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "MIT (repository metadata)",
+      "deployment": "local",
+      "tags": [
+        "sqlite",
+        "embedded-database",
+        "sql"
+      ],
+      "documentation": "https://github.com/tursodatabase/libsql",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/tursodatabase/libsql",
+          "https://github.com/tursodatabase/libsql"
+        ]
+      },
+      "notes": "Hosted Turso services and separate SDKs have their own terms."
+    },
+    {
       "id": "pgadmin",
       "name": "pgAdmin",
       "category": "database-tools",
@@ -2264,6 +2677,38 @@
       "documentation": "https://www.pgadmin.org/docs/pgadmin4/latest/"
     },
     {
+      "id": "qdrant",
+      "name": "Qdrant",
+      "category": "database-tools",
+      "description": {
+        "en": "Store and search vectors with similarity queries and metadata filtering.",
+        "ru": "Хранение и поиск векторов с запросами по сходству и фильтрацией метаданных."
+      },
+      "website": "https://qdrant.tech/",
+      "repository": "https://github.com/qdrant/qdrant",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "freemium",
+      "license": "Apache-2.0",
+      "deployment": "hybrid",
+      "tags": [
+        "vector-database",
+        "search",
+        "ai"
+      ],
+      "documentation": "https://github.com/qdrant/qdrant",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/qdrant/qdrant",
+          "https://github.com/qdrant/qdrant"
+        ]
+      }
+    },
+    {
       "id": "sqlc",
       "name": "sqlc",
       "category": "database-tools",
@@ -2294,6 +2739,103 @@
         "sources": [
           "https://github.com/sqlc-dev/sqlc",
           "https://api.github.com/repos/sqlc-dev/sqlc"
+        ]
+      }
+    },
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "category": "database-tools",
+      "description": {
+        "en": "Build applications on a PostgreSQL-based backend with APIs, authentication and storage.",
+        "ru": "Разработка приложений на backend с PostgreSQL, API, аутентификацией и хранилищем."
+      },
+      "website": "https://supabase.com/",
+      "repository": "https://github.com/supabase/supabase",
+      "kind": "platform",
+      "platforms": [
+        "linux",
+        "web"
+      ],
+      "pricing": "freemium",
+      "license": "Apache-2.0 (main repository; components vary)",
+      "deployment": "hybrid",
+      "tags": [
+        "postgresql",
+        "backend",
+        "baas"
+      ],
+      "documentation": "https://github.com/supabase/supabase",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/supabase/supabase",
+          "https://github.com/supabase/supabase"
+        ]
+      }
+    },
+    {
+      "id": "typesense",
+      "name": "Typesense",
+      "category": "database-tools",
+      "description": {
+        "en": "Build fast application search with typo tolerance and faceted filtering.",
+        "ru": "Создание быстрого поиска в приложениях с устойчивостью к опечаткам и фасетной фильтрацией."
+      },
+      "website": "https://typesense.org/",
+      "repository": "https://github.com/typesense/typesense",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "varies",
+      "license": "GPL-3.0 (server repository)",
+      "deployment": "hybrid",
+      "tags": [
+        "search-engine",
+        "full-text",
+        "database"
+      ],
+      "documentation": "https://github.com/typesense/typesense",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/typesense/typesense",
+          "https://github.com/typesense/typesense"
+        ]
+      }
+    },
+    {
+      "id": "valkey",
+      "name": "Valkey",
+      "category": "database-tools",
+      "description": {
+        "en": "Operate a distributed key-value store for caching and real-time application workloads.",
+        "ru": "Эксплуатация распределённого хранилища ключ-значение для кеширования и задач реального времени."
+      },
+      "website": "https://valkey.io/",
+      "repository": "https://github.com/valkey-io/valkey",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "BSD-3-Clause",
+      "deployment": "self-hosted",
+      "tags": [
+        "cache",
+        "key-value",
+        "database"
+      ],
+      "documentation": "https://github.com/valkey-io/valkey",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/valkey-io/valkey",
+          "https://github.com/valkey-io/valkey"
         ]
       }
     },
@@ -2471,6 +3013,42 @@
       }
     },
     {
+      "id": "procs",
+      "name": "procs",
+      "category": "debugging-profiling",
+      "description": {
+        "en": "Inspect running processes through a modern terminal-oriented process listing.",
+        "ru": "Просмотр запущенных процессов с помощью современного терминального списка процессов."
+      },
+      "website": "https://github.com/dalance/procs",
+      "repository": "https://github.com/dalance/procs",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "processes",
+        "system-monitoring",
+        "cli"
+      ],
+      "documentation": "https://github.com/dalance/procs/blob/master/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/dalance/procs",
+          "https://github.com/dalance/procs",
+          "https://github.com/dalance/procs/blob/master/README.md"
+        ]
+      },
+      "notes": "The upstream README describes macOS support as experimental."
+    },
+    {
       "id": "valgrind",
       "name": "Valgrind",
       "category": "debugging-profiling",
@@ -2574,6 +3152,40 @@
         ]
       },
       "notes": "Control-node and managed-node support differ; commercial automation products are separate."
+    },
+    {
+      "id": "caddy",
+      "name": "Caddy",
+      "category": "deployment-hosting",
+      "description": {
+        "en": "Serve web applications and reverse-proxy services with automatic HTTPS.",
+        "ru": "Обслуживание веб-приложений и проксирование сервисов с автоматическим HTTPS."
+      },
+      "website": "https://caddyserver.com/",
+      "repository": "https://github.com/caddyserver/caddy",
+      "kind": "platform",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "self-hosted",
+      "tags": [
+        "web-server",
+        "reverse-proxy",
+        "tls"
+      ],
+      "documentation": "https://github.com/caddyserver/caddy",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/caddyserver/caddy",
+          "https://github.com/caddyserver/caddy"
+        ]
+      }
     },
     {
       "id": "coolify",
@@ -2747,6 +3359,42 @@
       "notes": "The CLI and SDK are open source; hosted state management and cloud infrastructure may incur costs."
     },
     {
+      "id": "rclone",
+      "name": "rclone",
+      "category": "deployment-hosting",
+      "description": {
+        "en": "Copy, synchronize and manage files across local and cloud storage systems.",
+        "ru": "Копирование, синхронизация и управление файлами между локальными и облачными хранилищами."
+      },
+      "website": "https://rclone.org/",
+      "repository": "https://github.com/rclone/rclone",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "storage",
+        "sync",
+        "automation"
+      ],
+      "documentation": "https://github.com/rclone/rclone/blob/master/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/rclone/rclone",
+          "https://github.com/rclone/rclone",
+          "https://github.com/rclone/rclone/blob/master/README.md"
+        ]
+      },
+      "notes": "Remote storage providers may have separate fees."
+    },
+    {
       "id": "render",
       "name": "Render",
       "category": "deployment-hosting",
@@ -2779,6 +3427,107 @@
         ]
       },
       "documentation": "https://render.com/docs"
+    },
+    {
+      "id": "restic",
+      "name": "restic",
+      "category": "deployment-hosting",
+      "description": {
+        "en": "Create encrypted, deduplicated backups and restore data from supported storage backends.",
+        "ru": "Создание зашифрованных резервных копий с дедупликацией и восстановление данных из поддерживаемых хранилищ."
+      },
+      "website": "https://restic.net/",
+      "repository": "https://github.com/restic/restic",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "BSD-2-Clause",
+      "deployment": "local",
+      "tags": [
+        "backup",
+        "recovery",
+        "storage"
+      ],
+      "documentation": "https://github.com/restic/restic/blob/master/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/restic/restic",
+          "https://github.com/restic/restic",
+          "https://github.com/restic/restic/blob/master/README.md"
+        ]
+      },
+      "notes": "Remote storage may incur separate costs."
+    },
+    {
+      "id": "seaweedfs",
+      "name": "SeaweedFS",
+      "category": "deployment-hosting",
+      "description": {
+        "en": "Operate distributed file and object storage, including S3-compatible access.",
+        "ru": "Эксплуатация распределённого файлового и объектного хранилища, включая S3-совместимый доступ."
+      },
+      "website": "https://seaweedfs.com/",
+      "repository": "https://github.com/seaweedfs/seaweedfs",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "self-hosted",
+      "tags": [
+        "storage",
+        "object-storage",
+        "distributed-systems"
+      ],
+      "documentation": "https://github.com/seaweedfs/seaweedfs",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/seaweedfs/seaweedfs",
+          "https://github.com/seaweedfs/seaweedfs"
+        ]
+      }
+    },
+    {
+      "id": "traefik",
+      "name": "Traefik Proxy",
+      "category": "deployment-hosting",
+      "description": {
+        "en": "Route requests to containerized services with dynamic configuration and reverse proxying.",
+        "ru": "Маршрутизация запросов к контейнерным сервисам с динамической конфигурацией и обратным проксированием."
+      },
+      "website": "https://traefik.io/",
+      "repository": "https://github.com/traefik/traefik",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "MIT (proxy repository)",
+      "deployment": "self-hosted",
+      "tags": [
+        "reverse-proxy",
+        "containers",
+        "routing"
+      ],
+      "documentation": "https://github.com/traefik/traefik",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/traefik/traefik",
+          "https://github.com/traefik/traefik"
+        ]
+      },
+      "notes": "Commercial Traefik products are separate from the proxy."
     },
     {
       "id": "excalidraw",
@@ -2990,6 +3739,40 @@
       "notes": "The current devenv repository is Apache-2.0 licensed. It is Nix-based and the documented native development targets are Linux and macOS."
     },
     {
+      "id": "devtoys",
+      "name": "DevToys",
+      "category": "developer-environments",
+      "description": {
+        "en": "Use developer utilities for formatting, conversion, encoding and text inspection.",
+        "ru": "Использование утилит разработчика для форматирования, конвертации, кодирования и анализа текста."
+      },
+      "website": "https://devtoys.app/",
+      "repository": "https://github.com/DevToys-app/DevToys",
+      "kind": "app",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "productivity",
+        "developer-tools",
+        "conversion"
+      ],
+      "documentation": "https://github.com/DevToys-app/DevToys",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/DevToys-app/DevToys",
+          "https://github.com/DevToys-app/DevToys"
+        ]
+      }
+    },
+    {
       "id": "codespaces",
       "name": "GitHub Codespaces",
       "category": "developer-environments",
@@ -3022,6 +3805,39 @@
         ]
       },
       "documentation": "https://docs.github.com/en/billing/concepts/product-billing/github-codespaces"
+    },
+    {
+      "id": "powertoys",
+      "name": "Microsoft PowerToys",
+      "category": "developer-environments",
+      "description": {
+        "en": "Use Windows productivity utilities including file previews, window layouts and keyboard remapping.",
+        "ru": "Использование утилит Windows для просмотра файлов, организации окон и переназначения клавиш."
+      },
+      "website": "https://github.com/microsoft/PowerToys",
+      "repository": "https://github.com/microsoft/PowerToys",
+      "kind": "app",
+      "platforms": [
+        "windows"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "windows",
+        "productivity",
+        "desktop"
+      ],
+      "documentation": "https://github.com/microsoft/PowerToys/blob/main/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/microsoft/PowerToys",
+          "https://github.com/microsoft/PowerToys",
+          "https://github.com/microsoft/PowerToys/blob/main/README.md"
+        ]
+      }
     },
     {
       "id": "nix",
@@ -4329,6 +5145,38 @@
       "notes": "Host toolchains determine which native application targets can be built."
     },
     {
+      "id": "alertmanager",
+      "name": "Alertmanager",
+      "category": "monitoring-observability",
+      "description": {
+        "en": "Group, deduplicate and route alerts from Prometheus-compatible systems.",
+        "ru": "Группировка, дедупликация и маршрутизация оповещений от Prometheus-совместимых систем."
+      },
+      "website": "https://github.com/prometheus/alertmanager",
+      "repository": "https://github.com/prometheus/alertmanager",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "self-hosted",
+      "tags": [
+        "alerting",
+        "monitoring",
+        "prometheus"
+      ],
+      "documentation": "https://github.com/prometheus/alertmanager",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/prometheus/alertmanager",
+          "https://github.com/prometheus/alertmanager"
+        ]
+      }
+    },
+    {
       "id": "grafana",
       "name": "Grafana",
       "category": "monitoring-observability",
@@ -4364,6 +5212,70 @@
       },
       "documentation": "https://grafana.com/docs/grafana/latest/",
       "notes": "The default Grafana OSS project licence is AGPL-3.0-only, with explicit Apache-2.0 and upstream-licence exceptions for some directories. Grafana Enterprise and Grafana Cloud are separate commercial offerings."
+    },
+    {
+      "id": "loki",
+      "name": "Grafana Loki",
+      "category": "monitoring-observability",
+      "description": {
+        "en": "Aggregate and query application logs using labels and a distributed storage architecture.",
+        "ru": "Агрегация и запросы к логам приложений с использованием меток и распределённого хранения."
+      },
+      "website": "https://grafana.com/oss/loki",
+      "repository": "https://github.com/grafana/loki",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "AGPL-3.0 (repository metadata)",
+      "deployment": "self-hosted",
+      "tags": [
+        "logging",
+        "observability",
+        "grafana"
+      ],
+      "documentation": "https://github.com/grafana/loki",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/grafana/loki",
+          "https://github.com/grafana/loki"
+        ]
+      }
+    },
+    {
+      "id": "tempo",
+      "name": "Grafana Tempo",
+      "category": "monitoring-observability",
+      "description": {
+        "en": "Store and query distributed application traces for troubleshooting service interactions.",
+        "ru": "Хранение и запросы распределённых трассировок для диагностики взаимодействия сервисов."
+      },
+      "website": "https://grafana.com/oss/tempo/",
+      "repository": "https://github.com/grafana/tempo",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "AGPL-3.0 (repository metadata)",
+      "deployment": "self-hosted",
+      "tags": [
+        "tracing",
+        "observability",
+        "grafana"
+      ],
+      "documentation": "https://github.com/grafana/tempo",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/grafana/tempo",
+          "https://github.com/grafana/tempo"
+        ]
+      }
     },
     {
       "id": "jaeger",
@@ -4433,6 +5345,41 @@
       },
       "documentation": "https://opentelemetry.io/docs/",
       "notes": "OpenTelemetry is a multi-repository ecosystem. The linked repository contains the specification; SDKs, collectors, and language implementations are maintained separately."
+    },
+    {
+      "id": "otel-collector",
+      "name": "OpenTelemetry Collector",
+      "category": "monitoring-observability",
+      "description": {
+        "en": "Receive, process and export telemetry across supported observability backends.",
+        "ru": "Приём, обработка и экспорт телеметрии в поддерживаемые системы наблюдаемости."
+      },
+      "website": "https://github.com/open-telemetry/opentelemetry-collector",
+      "repository": "https://github.com/open-telemetry/opentelemetry-collector",
+      "kind": "platform",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "self-hosted",
+      "tags": [
+        "telemetry",
+        "observability",
+        "collector"
+      ],
+      "documentation": "https://github.com/open-telemetry/opentelemetry-collector",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/open-telemetry/opentelemetry-collector",
+          "https://github.com/open-telemetry/opentelemetry-collector"
+        ]
+      },
+      "notes": "Distinct from the existing OpenTelemetry ecosystem entry: this is the collector implementation."
     },
     {
       "id": "prometheus",
@@ -4680,6 +5627,235 @@
       "documentation": "https://docs.astral.sh/uv/"
     },
     {
+      "id": "winget",
+      "name": "WinGet",
+      "category": "package-management",
+      "description": {
+        "en": "Install, upgrade and manage Windows application packages from the command line.",
+        "ru": "Установка, обновление и управление пакетами приложений Windows через командную строку."
+      },
+      "website": "https://learn.microsoft.com/windows/package-manager/",
+      "repository": "https://github.com/microsoft/winget-cli",
+      "kind": "cli",
+      "platforms": [
+        "windows"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "windows",
+        "package-manager",
+        "automation"
+      ],
+      "documentation": "https://github.com/microsoft/winget-cli",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/microsoft/winget-cli",
+          "https://github.com/microsoft/winget-cli"
+        ]
+      }
+    },
+    {
+      "id": "flagd",
+      "name": "flagd",
+      "category": "product-analytics",
+      "description": {
+        "en": "Serve feature flag evaluations using OpenFeature-compatible interfaces.",
+        "ru": "Обслуживание вычислений флагов функций через интерфейсы OpenFeature."
+      },
+      "website": "https://flagd.dev/",
+      "repository": "https://github.com/open-feature/flagd",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "self-hosted",
+      "tags": [
+        "openfeature",
+        "feature-flags",
+        "daemon"
+      ],
+      "documentation": "https://github.com/open-feature/flagd",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/open-feature/flagd",
+          "https://github.com/open-feature/flagd"
+        ]
+      }
+    },
+    {
+      "id": "flagsmith",
+      "name": "Flagsmith",
+      "category": "product-analytics",
+      "description": {
+        "en": "Manage feature flags and remote configuration for application environments.",
+        "ru": "Управление флагами функций и удалённой конфигурацией для окружений приложений."
+      },
+      "website": "https://www.flagsmith.com/",
+      "repository": "https://github.com/Flagsmith/flagsmith",
+      "kind": "platform",
+      "platforms": [
+        "linux",
+        "web"
+      ],
+      "pricing": "freemium",
+      "license": "BSD-3-Clause (core repository)",
+      "deployment": "hybrid",
+      "tags": [
+        "feature-flags",
+        "remote-config",
+        "rollouts"
+      ],
+      "documentation": "https://github.com/Flagsmith/flagsmith",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/Flagsmith/flagsmith",
+          "https://github.com/Flagsmith/flagsmith"
+        ]
+      }
+    },
+    {
+      "id": "go-feature-flag",
+      "name": "GO Feature Flag",
+      "category": "product-analytics",
+      "description": {
+        "en": "Evaluate feature flags from configuration using a lightweight OpenFeature-compatible service.",
+        "ru": "Вычисление флагов функций по конфигурации через лёгкий OpenFeature-совместимый сервис."
+      },
+      "website": "https://gofeatureflag.org/",
+      "repository": "https://github.com/thomaspoignant/go-feature-flag",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "self-hosted",
+      "tags": [
+        "feature-flags",
+        "openfeature",
+        "configuration"
+      ],
+      "documentation": "https://github.com/thomaspoignant/go-feature-flag",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/thomaspoignant/go-feature-flag",
+          "https://github.com/thomaspoignant/go-feature-flag"
+        ]
+      }
+    },
+    {
+      "id": "plausible",
+      "name": "Plausible Analytics",
+      "category": "product-analytics",
+      "description": {
+        "en": "Collect lightweight website analytics with a privacy-oriented dashboard.",
+        "ru": "Сбор лёгкой веб-аналитики с панелью показателей, ориентированной на конфиденциальность."
+      },
+      "website": "https://plausible.io/",
+      "repository": "https://github.com/plausible/analytics",
+      "kind": "platform",
+      "platforms": [
+        "linux",
+        "web"
+      ],
+      "pricing": "varies",
+      "license": "AGPL-3.0 (core repository)",
+      "deployment": "hybrid",
+      "tags": [
+        "analytics",
+        "privacy",
+        "web"
+      ],
+      "documentation": "https://github.com/plausible/analytics",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/plausible/analytics",
+          "https://github.com/plausible/analytics"
+        ]
+      },
+      "notes": "Self-hosted community code and hosted service have different terms."
+    },
+    {
+      "id": "umami",
+      "name": "Umami",
+      "category": "product-analytics",
+      "description": {
+        "en": "Measure website traffic, events and conversions with a self-hostable analytics application.",
+        "ru": "Измерение посещаемости сайтов, событий и конверсий через самостоятельно развёртываемую аналитику."
+      },
+      "website": "https://umami.is/",
+      "repository": "https://github.com/umami-software/umami",
+      "kind": "platform",
+      "platforms": [
+        "linux",
+        "web"
+      ],
+      "pricing": "freemium",
+      "license": "MIT (core repository)",
+      "deployment": "hybrid",
+      "tags": [
+        "analytics",
+        "events",
+        "privacy"
+      ],
+      "documentation": "https://github.com/umami-software/umami",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/umami-software/umami",
+          "https://github.com/umami-software/umami"
+        ]
+      }
+    },
+    {
+      "id": "unleash",
+      "name": "Unleash",
+      "category": "product-analytics",
+      "description": {
+        "en": "Control feature rollouts with targeting, activation strategies and SDKs.",
+        "ru": "Управление выпуском функций с таргетингом, стратегиями активации и SDK."
+      },
+      "website": "https://www.getunleash.io/",
+      "repository": "https://github.com/Unleash/unleash",
+      "kind": "platform",
+      "platforms": [
+        "linux",
+        "web"
+      ],
+      "pricing": "freemium",
+      "license": "AGPL-3.0 (community code)",
+      "deployment": "hybrid",
+      "tags": [
+        "feature-flags",
+        "rollouts",
+        "experiments"
+      ],
+      "documentation": "https://github.com/Unleash/unleash",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/Unleash/unleash",
+          "https://github.com/Unleash/unleash"
+        ]
+      }
+    },
+    {
       "id": "gitleaks",
       "name": "Gitleaks",
       "category": "security-secrets",
@@ -4890,6 +6066,38 @@
       "documentation": "https://trivy.dev/latest/"
     },
     {
+      "id": "autohotkey",
+      "name": "AutoHotkey",
+      "category": "terminal-cli",
+      "description": {
+        "en": "Automate Windows desktop workflows using scripts, hotkeys and macros.",
+        "ru": "Автоматизация рабочих процессов Windows с помощью скриптов, горячих клавиш и макросов."
+      },
+      "website": "https://autohotkey.com/",
+      "repository": "https://github.com/AutoHotkey/AutoHotkey",
+      "kind": "language",
+      "platforms": [
+        "windows"
+      ],
+      "pricing": "free",
+      "license": "GPL-2.0 (repository metadata)",
+      "deployment": "local",
+      "tags": [
+        "windows",
+        "automation",
+        "scripting"
+      ],
+      "documentation": "https://github.com/AutoHotkey/AutoHotkey",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/AutoHotkey/AutoHotkey",
+          "https://github.com/AutoHotkey/AutoHotkey"
+        ]
+      }
+    },
+    {
       "id": "bat",
       "name": "bat",
       "category": "terminal-cli",
@@ -5056,6 +6264,41 @@
         ]
       },
       "notes": "Core is MIT; documentation uses CC BY 3.0 and bundled decNumber code uses the ICU licence."
+    },
+    {
+      "id": "navi",
+      "name": "navi",
+      "category": "terminal-cli",
+      "description": {
+        "en": "Search and reuse interactive command-line cheatsheets from the terminal.",
+        "ru": "Поиск и повторное использование интерактивных шпаргалок команд в терминале."
+      },
+      "website": "https://github.com/denisidoro/navi",
+      "repository": "https://github.com/denisidoro/navi",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "shell",
+        "cheatsheets",
+        "productivity"
+      ],
+      "documentation": "https://github.com/denisidoro/navi/blob/master/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/denisidoro/navi",
+          "https://github.com/denisidoro/navi",
+          "https://github.com/denisidoro/navi/blob/master/README.md"
+        ]
+      }
     },
     {
       "id": "nushell",
@@ -5267,6 +6510,39 @@
       }
     },
     {
+      "id": "axe-core",
+      "name": "axe-core",
+      "category": "testing-qa",
+      "description": {
+        "en": "Automate accessibility checks of web interfaces within browser tests.",
+        "ru": "Автоматизация проверок доступности веб-интерфейсов в браузерных тестах."
+      },
+      "website": "https://www.deque.com/axe/",
+      "repository": "https://github.com/dequelabs/axe-core",
+      "kind": "library",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "MPL-2.0",
+      "deployment": "local",
+      "tags": [
+        "accessibility",
+        "web",
+        "testing"
+      ],
+      "documentation": "https://github.com/dequelabs/axe-core",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/dequelabs/axe-core",
+          "https://github.com/dequelabs/axe-core"
+        ]
+      },
+      "notes": "Automated checks complement rather than replace manual accessibility testing."
+    },
+    {
       "id": "k6",
       "name": "Grafana k6",
       "category": "testing-qa",
@@ -5367,6 +6643,40 @@
           "https://github.com/axllent/mailpit",
           "https://api.github.com/repos/axllent/mailpit",
           "https://github.com/axllent/mailpit/blob/develop/README.md"
+        ]
+      }
+    },
+    {
+      "id": "pa11y",
+      "name": "Pa11y",
+      "category": "testing-qa",
+      "description": {
+        "en": "Run automated accessibility audits of web pages from a command line.",
+        "ru": "Автоматизированный аудит доступности веб-страниц из командной строки."
+      },
+      "website": "https://pa11y.org/",
+      "repository": "https://github.com/pa11y/pa11y",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "LGPL-3.0",
+      "deployment": "local",
+      "tags": [
+        "accessibility",
+        "web",
+        "ci"
+      ],
+      "documentation": "https://github.com/pa11y/pa11y",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/pa11y/pa11y",
+          "https://github.com/pa11y/pa11y"
         ]
       }
     },
@@ -5580,6 +6890,326 @@
       },
       "documentation": "https://vitest.dev/guide/",
       "notes": "Current Vitest requires Vite 6.4 or newer and Node.js 22.12 or newer. It can also run in browser environments through supported browser-mode integrations."
+    },
+    {
+      "id": "actix-web",
+      "name": "Actix Web",
+      "category": "web-frameworks",
+      "description": {
+        "en": "Build asynchronous web servers and HTTP APIs in Rust.",
+        "ru": "Создание асинхронных веб-серверов и HTTP API на Rust."
+      },
+      "website": "https://actix.rs/",
+      "repository": "https://github.com/actix/actix-web",
+      "kind": "framework",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0 (repository metadata; confirm dual licence)",
+      "deployment": "local",
+      "tags": [
+        "rust",
+        "http",
+        "backend"
+      ],
+      "documentation": "https://github.com/actix/actix-web",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/actix/actix-web",
+          "https://github.com/actix/actix-web"
+        ]
+      }
+    },
+    {
+      "id": "axum",
+      "name": "axum",
+      "category": "web-frameworks",
+      "description": {
+        "en": "Build asynchronous HTTP services in Rust with composable routing and extractors.",
+        "ru": "Разработка асинхронных HTTP-сервисов на Rust с компонуемой маршрутизацией и экстракторами."
+      },
+      "website": "https://github.com/tokio-rs/axum",
+      "repository": "https://github.com/tokio-rs/axum",
+      "kind": "framework",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "rust",
+        "http",
+        "backend"
+      ],
+      "documentation": "https://github.com/tokio-rs/axum",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/tokio-rs/axum",
+          "https://github.com/tokio-rs/axum"
+        ]
+      }
+    },
+    {
+      "id": "django",
+      "name": "Django",
+      "category": "web-frameworks",
+      "description": {
+        "en": "Develop Python web applications with ORM, routing, authentication and administration.",
+        "ru": "Разработка веб-приложений на Python с ORM, маршрутизацией, аутентификацией и администрированием."
+      },
+      "website": "https://www.djangoproject.com/",
+      "repository": "https://github.com/django/django",
+      "kind": "framework",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "BSD-3-Clause",
+      "deployment": "local",
+      "tags": [
+        "python",
+        "web",
+        "orm"
+      ],
+      "documentation": "https://github.com/django/django",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/django/django",
+          "https://github.com/django/django"
+        ]
+      }
+    },
+    {
+      "id": "express",
+      "name": "Express",
+      "category": "web-frameworks",
+      "description": {
+        "en": "Build Node.js web servers and APIs with routing and middleware.",
+        "ru": "Создание веб-серверов и API на Node.js с маршрутизацией и middleware."
+      },
+      "website": "https://expressjs.com/",
+      "repository": "https://github.com/expressjs/express",
+      "kind": "framework",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "nodejs",
+        "http",
+        "middleware"
+      ],
+      "documentation": "https://github.com/expressjs/express",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/expressjs/express",
+          "https://github.com/expressjs/express"
+        ]
+      }
+    },
+    {
+      "id": "fastapi",
+      "name": "FastAPI",
+      "category": "web-frameworks",
+      "description": {
+        "en": "Build typed Python HTTP APIs with validation and generated OpenAPI documentation.",
+        "ru": "Создание типизированных HTTP API на Python с валидацией и генерацией документации OpenAPI."
+      },
+      "website": "https://fastapi.tiangolo.com/",
+      "repository": "https://github.com/fastapi/fastapi",
+      "kind": "framework",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "python",
+        "api",
+        "backend"
+      ],
+      "documentation": "https://github.com/fastapi/fastapi",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/fastapi/fastapi",
+          "https://github.com/fastapi/fastapi"
+        ]
+      }
+    },
+    {
+      "id": "flask",
+      "name": "Flask",
+      "category": "web-frameworks",
+      "description": {
+        "en": "Create Python web services using a small extensible framework with routing and templates.",
+        "ru": "Создание веб-сервисов на Python с небольшим расширяемым фреймворком, маршрутизацией и шаблонами."
+      },
+      "website": "https://flask.palletsprojects.com/",
+      "repository": "https://github.com/pallets/flask",
+      "kind": "framework",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "BSD-3-Clause",
+      "deployment": "local",
+      "tags": [
+        "python",
+        "web",
+        "backend"
+      ],
+      "documentation": "https://github.com/pallets/flask",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/pallets/flask",
+          "https://github.com/pallets/flask"
+        ]
+      }
+    },
+    {
+      "id": "gin",
+      "name": "Gin",
+      "category": "web-frameworks",
+      "description": {
+        "en": "Develop Go HTTP APIs using routing, middleware and request binding.",
+        "ru": "Разработка HTTP API на Go с маршрутизацией, middleware и привязкой параметров запросов."
+      },
+      "website": "https://gin-gonic.com/",
+      "repository": "https://github.com/gin-gonic/gin",
+      "kind": "framework",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "go",
+        "api",
+        "http"
+      ],
+      "documentation": "https://github.com/gin-gonic/gin",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/gin-gonic/gin",
+          "https://github.com/gin-gonic/gin"
+        ]
+      }
+    },
+    {
+      "id": "hono",
+      "name": "Hono",
+      "category": "web-frameworks",
+      "description": {
+        "en": "Create web APIs using standard web interfaces across JavaScript runtimes.",
+        "ru": "Создание веб-API на основе стандартных веб-интерфейсов в разных средах JavaScript."
+      },
+      "website": "https://hono.dev/",
+      "repository": "https://github.com/honojs/hono",
+      "kind": "framework",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "typescript",
+        "api",
+        "edge"
+      ],
+      "documentation": "https://github.com/honojs/hono",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/honojs/hono",
+          "https://github.com/honojs/hono"
+        ]
+      }
+    },
+    {
+      "id": "nestjs",
+      "name": "NestJS",
+      "category": "web-frameworks",
+      "description": {
+        "en": "Structure TypeScript backend applications with modules, dependency injection and controllers.",
+        "ru": "Структурирование backend-приложений на TypeScript с модулями, внедрением зависимостей и контроллерами."
+      },
+      "website": "https://nestjs.com/",
+      "repository": "https://github.com/nestjs/nest",
+      "kind": "framework",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "typescript",
+        "backend",
+        "api"
+      ],
+      "documentation": "https://github.com/nestjs/nest",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/nestjs/nest",
+          "https://github.com/nestjs/nest"
+        ]
+      }
+    },
+    {
+      "id": "sveltekit",
+      "name": "SvelteKit",
+      "category": "web-frameworks",
+      "description": {
+        "en": "Build full-stack Svelte applications with routing, server rendering and deployment adapters.",
+        "ru": "Создание full-stack приложений на Svelte с маршрутизацией, серверным рендерингом и адаптерами развёртывания."
+      },
+      "website": "https://svelte.dev/docs/kit",
+      "repository": "https://github.com/sveltejs/kit",
+      "kind": "framework",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "svelte",
+        "web",
+        "full-stack"
+      ],
+      "documentation": "https://github.com/sveltejs/kit",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/sveltejs/kit",
+          "https://github.com/sveltejs/kit"
+        ]
+      }
     }
   ]
 }

@@ -4,6 +4,11 @@ All notable catalogue and project changes are documented here.
 
 ## [Unreleased]
 
+### Expansion batch 4
+- Added 48 projects to reach 200 entries across 29 categories.
+- Added dedicated categories for web and backend frameworks, AI development and inference, feature flags and product analytics, and CLI/TUI development.
+- Recorded official repository metadata and explicitly provisional verification status for new entries.
+
 ### Expansion batch 3
 - Added 17 developer tools, bringing the catalogue to 152 entries in 25 categories.
 - Introduced mobile development, game development and graphics, and data engineering and messaging categories.

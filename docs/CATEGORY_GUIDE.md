@@ -16,7 +16,7 @@ Use the category that best describes the tool's primary job. Do not duplicate an
 | `testing-qa` | Unit, integration, end-to-end, browser, and load testing. |
 | `debugging-profiling` | Debuggers, profilers, memory tools, and network inspection. |
 | `api-development` | API clients, API design, schemas, and request tooling. |
-| `database-tools` | Database clients, administration, and inspection. |
+| `database-tools` | Database engines, clients, search backends, backend data platforms, administration, and inspection. |
 | `containers-orchestration` | Container engines and orchestration platforms. |
 | `developer-environments` | Reproducible workspaces and development environments. |
 | `ci-cd-automation` | CI pipelines, delivery workflows, and automation servers. |
@@ -29,5 +29,9 @@ Use the category that best describes the tool's primary job. Do not duplicate an
 | `mobile-development` | Mobile application frameworks, release automation, and mobile-focused test tooling. |
 | `game-development` | Game engines, game programming frameworks, and graphics libraries. |
 | `data-streaming` | Message brokers, event streaming platforms, and data workflow orchestration. |
+| `web-frameworks` | Web frameworks, HTTP routing, and backend application development. |
+| `ai-development` | Model runtimes, AI application development, and evaluation; coding assistants belong in ai-coding. |
+| `product-analytics` | Feature flag services, rollout controls, and product analytics. |
+| `cli-development` | Libraries for building CLI and interactive terminal user interfaces. |
 
 New categories should be introduced only when several useful entries do not fit the current taxonomy.
