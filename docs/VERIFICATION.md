@@ -8,9 +8,9 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 62 |
+| Verified | 71 |
 | Needs review | 4 |
-| Pending | 28 |
+| Pending | 19 |
 | **Total** | **94** |
 
 The machine-readable status and source URLs are stored on each entry in [`data/catalog.json`](../data/catalog.json). The validator enforces that reviewed entries include a date and at least one HTTPS source.
@@ -31,6 +31,15 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 | Testcontainers | Verified | Testcontainers is a family of language-specific libraries rather than one repository. For example, the Java implementation is MIT and the Python implementation is Apache-2.0; a Docker-API-compatible runtime is required. [Language support](https://testcontainers.com/getting-started/) · [Java licence](https://github.com/testcontainers/testcontainers-java/blob/main/LICENSE) · [Python licence](https://github.com/testcontainers/testcontainers-python/blob/main/LICENSE.txt) |
 | OpenTelemetry | Verified | OpenTelemetry is a multi-repository ecosystem. The catalogue now links to the specification repository rather than implying that the Collector repository represents the entire project. [Documentation](https://opentelemetry.io/docs/) · [Specification repository](https://github.com/open-telemetry/opentelemetry-specification) |
 | The Odin Project | Verified | The curriculum repository is CC BY-NC-SA 4.0; the main website source code is MIT. The curriculum cannot be reused commercially without permission. [FAQ](https://www.theodinproject.com/faq) · [Curriculum licence](https://github.com/TheOdinProject/curriculum/blob/main/license.md) |
+| Hoppscotch | Verified | The Community Edition is free, self-hostable, and MIT-licensed. Enterprise Edition adds SSO, audit logs, and other enterprise features. [README](https://github.com/hoppscotch/hoppscotch/blob/main/README.md) · [Self-hosting](https://docs.hoppscotch.io/documentation/self-host/getting-started) |
+| Swagger Editor | Verified | Swagger Editor is Apache-2.0 licensed and can be used in the browser or self-hosted with the official Docker image. [README and licence](https://github.com/swagger-api/swagger-editor/blob/main/README.md) · [NOTICE](https://github.com/swagger-api/swagger-editor/blob/main/NOTICE) |
+| GitHub Actions | Verified | Standard GitHub-hosted runner usage is free for public repositories and self-hosted runners. Private repositories receive plan-dependent included compute; eligible overages are billed. [Billing and usage](https://docs.github.com/en/actions/concepts/billing-and-usage) |
+| GitLab CI/CD | Verified | GitLab CI/CD is available on GitLab.com, Self-Managed, and Dedicated across Free, Premium, and Ultimate tiers. Hosted runners include Linux, Windows, and macOS options; self-managed runners are supported. [CI docs](https://docs.gitlab.com/ci/) · [Runner docs](https://docs.gitlab.com/runner/) |
+| Podman | Verified | Podman is Apache-2.0 licensed. Linux is native; Windows and macOS use a managed Linux VM via `podman machine`. [LICENSE](https://github.com/podman-container-tools/podman/blob/main/LICENSE) · [Install docs](https://podman.io/docs/installation) |
+| GDB | Verified | GDB is distributed under GPL-3.0-or-later. [Copying](https://www.sourceware.org/gdb/current/onlinedocs/gdb.html/Copying.html) · [Official site](https://www.sourceware.org/gdb/) |
+| LLDB | Verified | LLDB is licensed Apache-2.0 WITH LLVM-exception. It is the default debugger in Xcode on macOS and is also distributed with LLVM toolchains on other supported hosts. [Official docs](https://lldb.llvm.org/) |
+| Valgrind | Verified | The Valgrind software distribution is GPL version 2 only and supports Linux plus selected macOS architectures. Documentation has separate licence terms. [Source COPYING](https://sourceware.org/git/?p=valgrind.git;a=blob_plain;f=COPYING;hb=HEAD) · [Manual](https://valgrind.org/docs/manual/) |
+| Wireshark | Verified | The source distribution is GPL version 2; bundled components and individual files can carry additional notices or exceptions. [COPYING](https://github.com/wireshark/wireshark/blob/master/COPYING) · [Documentation](https://www.wireshark.org/docs/) |
 | Git | Verified | Git's source distribution includes the GNU General Public License, Version 2. [COPYING](https://github.com/git/git/blob/master/COPYING) · [Documentation](https://git-scm.com/docs) |
 | Neovim | Verified | Neovim is primarily Apache-2.0 licensed; contributions copied from Vim retain the Vim licence unless separately relicensed. [LICENSE](https://github.com/neovim/neovim/blob/master/LICENSE.txt) · [User docs](https://neovim.io/doc/user/) |
 | Helix | Verified | Helix is MPL-2.0 licensed. [LICENSE](https://github.com/helix-editor/helix/blob/master/LICENSE) · [Documentation](https://docs.helix-editor.com/) |
@@ -97,4 +106,4 @@ The machine-readable status and source URLs are stored on each entry in [`data/c
 
 ## Remaining work
 
-The 28 pending entries still need source checks. Follow-up decisions remain open for Continue, DevDocs, GitButler, and Cursor. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.
+The 19 pending entries still need source checks. Follow-up decisions remain open for Continue, DevDocs, GitButler, and Cursor. The Continue entry needs a product-status decision. The next audit batch should also review the remaining build tools and JavaScript tooling, including Node.js, Vite, esbuild, Turborepo, Nx, and Bazel. Do not close [Issue #1](https://github.com/Onmaynec/awesome-dev-workbench/issues/1) until all entries have been reviewed and the full acceptance checklist is satisfied.

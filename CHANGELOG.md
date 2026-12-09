@@ -5,7 +5,8 @@ All notable catalogue and project changes are documented here.
 ## [Unreleased]
 
 ### Audit
-- Expanded source-backed verification to 62 entries; 4 additional entries are flagged for follow-up and 28 remain pending.
+- Expanded source-backed verification to 71 entries; 4 additional entries are flagged for follow-up and 19 remain pending.
+- Corrected Valgrind's software licence and platform coverage; clarified Podman's Windows/macOS VM requirement and the usage-based billing boundaries for GitHub Actions.
 - Corrected GitButler's Fair Source licence, clarified Neovim's Vim-derived licence exceptions, and added current pricing/usage notes for Cline and Postman.
 - Flagged Cursor for product-identity review after its current pricing documentation redirected to Grok Build / X Subscription.
 - Verified core language runtimes, package managers, build tools, code-quality tools, API/database clients, CI servers, Semgrep CE, and Kubernetes.

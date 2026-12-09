@@ -489,10 +489,16 @@
         "web"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/hoppscotch/hoppscotch/blob/main/LICENSE",
+          "https://github.com/hoppscotch/hoppscotch/blob/main/README.md",
+          "https://docs.hoppscotch.io/documentation/self-host/getting-started"
+        ]
+      },
+      "documentation": "https://docs.hoppscotch.io/documentation/self-host/getting-started",
+      "notes": "The Community Edition is free, self-hostable, and MIT-licensed. Enterprise Edition adds managed/on-prem features such as SSO, audit logs, and enterprise support."
     },
     {
       "id": "postman",
@@ -548,17 +554,23 @@
       ],
       "pricing": "free",
       "license": "Apache-2.0",
-      "deployment": "local",
+      "deployment": "hybrid",
       "tags": [
         "openapi",
         "api-design",
         "documentation"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/swagger-api/swagger-editor/blob/main/README.md",
+          "https://github.com/swagger-api/swagger-editor/blob/main/NOTICE",
+          "https://github.com/swagger-api/swagger-editor/blob/main/package.json"
+        ]
+      },
+      "documentation": "https://swagger.io/tools/swagger-editor/",
+      "notes": "Swagger Editor is Apache-2.0 licensed and can be used in the browser or self-hosted with the official Docker image. The repository includes a NOTICE file for third-party components."
     },
     {
       "id": "bazel",
@@ -758,12 +770,16 @@
         "automation",
         "github"
       ],
-      "notes": "Usage quotas and billing depend on repository visibility and account plan.",
+      "notes": "Standard GitHub-hosted runner usage is free for public repositories and self-hosted runners. Private repositories receive plan-dependent included minutes/storage; eligible overages are billed.",
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://github.com/features/actions",
+          "https://docs.github.com/en/actions/concepts/billing-and-usage"
+        ]
+      },
+      "documentation": "https://docs.github.com/en/actions/concepts/billing-and-usage"
     },
     {
       "id": "gitlab-ci",
@@ -788,12 +804,17 @@
         "gitlab",
         "pipelines"
       ],
-      "notes": "GitLab components and editions have different licensing and feature terms.",
+      "notes": "GitLab CI/CD is available on GitLab.com, Self-Managed, and Dedicated across Free, Premium, and Ultimate tiers. GitLab-hosted runners include Linux, Windows, and macOS options; self-managed runners are also supported.",
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://docs.gitlab.com/ci/",
+          "https://docs.gitlab.com/ci/quick_start/",
+          "https://docs.gitlab.com/runner/"
+        ]
+      },
+      "documentation": "https://docs.gitlab.com/ci/"
     },
     {
       "id": "jenkins",
@@ -1216,7 +1237,7 @@
         "ru": "Контейнерный движок без постоянного демона для сборки, запуска и управления OCI-контейнерами и pod."
       },
       "website": "https://podman.io/",
-      "repository": "https://github.com/containers/podman",
+      "repository": "https://github.com/podman-container-tools/podman",
       "kind": "cli",
       "platforms": [
         "windows",
@@ -1232,10 +1253,17 @@
         "runtime"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://podman.io/",
+          "https://github.com/podman-container-tools/podman/blob/main/LICENSE",
+          "https://github.com/podman-container-tools/podman/blob/main/README.md",
+          "https://podman.io/docs/installation"
+        ]
+      },
+      "documentation": "https://podman.io/docs/installation",
+      "notes": "Podman runs natively on Linux. On macOS and Windows it uses a managed Linux VM via podman machine; Windows setup requires WSL2 or Hyper-V."
     },
     {
       "id": "beekeeper-studio",
@@ -1369,10 +1397,15 @@
         "gnu"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://www.sourceware.org/gdb/",
+          "https://www.sourceware.org/gdb/current/onlinedocs/gdb.html/Copying.html"
+        ]
+      },
+      "documentation": "https://www.sourceware.org/gdb/documentation/",
+      "notes": "GDB is GPL-3.0-or-later. The official manual documents supported targets and host configurations; availability depends on the target/host build."
     },
     {
       "id": "lldb",
@@ -1399,10 +1432,15 @@
         "native"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://lldb.llvm.org/",
+          "https://lldb.llvm.org/index.html"
+        ]
+      },
+      "documentation": "https://lldb.llvm.org/",
+      "notes": "LLDB is licensed Apache-2.0 WITH LLVM-exception. It is the default debugger in Xcode on macOS and is also distributed with LLVM toolchains on other supported hosts."
     },
     {
       "id": "valgrind",
@@ -1416,10 +1454,11 @@
       "repository": null,
       "kind": "cli",
       "platforms": [
-        "linux"
+        "linux",
+        "macos"
       ],
       "pricing": "free",
-      "license": "GPL-2.0-or-later",
+      "license": "GPL-2.0-only (software; documentation has separate terms)",
       "deployment": "local",
       "tags": [
         "memory",
@@ -1427,10 +1466,16 @@
         "profiling"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://valgrind.org/",
+          "https://sourceware.org/git/?p=valgrind.git;a=blob_plain;f=COPYING;hb=HEAD",
+          "https://valgrind.org/docs/manual/"
+        ]
+      },
+      "documentation": "https://valgrind.org/docs/manual/",
+      "notes": "The Valgrind software distribution is GPL version 2 only and supports Linux plus selected macOS architectures. The documentation licence is separate; the official documentation page presents GPL-3.0 text."
     },
     {
       "id": "wireshark",
@@ -1449,7 +1494,7 @@
         "macos"
       ],
       "pricing": "free",
-      "license": "GPL-2.0-or-later",
+      "license": "GPL-2.0 (source distribution; inspect file-level notices)",
       "deployment": "local",
       "tags": [
         "network",
@@ -1457,10 +1502,16 @@
         "debugging"
       ],
       "verification": {
-        "status": "pending",
-        "checked_on": null,
-        "sources": []
-      }
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://www.wireshark.org/",
+          "https://github.com/wireshark/wireshark/blob/master/COPYING",
+          "https://www.wireshark.org/docs/"
+        ]
+      },
+      "documentation": "https://www.wireshark.org/docs/",
+      "notes": "The source distribution is GPL version 2; bundled components and individual files can carry additional notices or exceptions."
     },
     {
       "id": "coolify",
