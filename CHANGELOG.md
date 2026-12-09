@@ -4,6 +4,11 @@ All notable catalogue and project changes are documented here.
 
 ## [Unreleased]
 
+### Expansion batch 3
+- Added 17 developer tools, bringing the catalogue to 152 entries in 25 categories.
+- Introduced mobile development, game development and graphics, and data engineering and messaging categories.
+- Reached the 150-entry numerical expansion target; outstanding source verification remains tracked separately.
+
 ### Expansion batch 2
 - Added 20 tools for benchmarking, structured diffs, version control, release automation, API and email testing, database code generation, CI validation, configuration linting, and editor productivity.
 - Catalogue now contains 135 entries. Repository identity, archive status and reported licences were checked for each new entry; outstanding metadata checks are recorded explicitly.

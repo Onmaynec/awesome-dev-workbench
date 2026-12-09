@@ -245,6 +245,39 @@
         "en": "Developer documentation, learning paths, exercises, and reference libraries.",
         "ru": "Документация, учебные маршруты, практические задания и справочники разработчика."
       }
+    },
+    {
+      "id": "mobile-development",
+      "name": {
+        "en": "Mobile Development",
+        "ru": "Мобильная разработка"
+      },
+      "description": {
+        "en": "Frameworks, build and release tooling, and mobile application testing.",
+        "ru": "Фреймворки, инструменты сборки, выпуска и тестирования мобильных приложений."
+      }
+    },
+    {
+      "id": "game-development",
+      "name": {
+        "en": "Game Development & Graphics",
+        "ru": "Разработка игр и графика"
+      },
+      "description": {
+        "en": "Game engines, game programming frameworks, and graphics libraries.",
+        "ru": "Игровые движки, фреймворки и библиотеки для игровой графики."
+      }
+    },
+    {
+      "id": "data-streaming",
+      "name": {
+        "en": "Data Engineering & Messaging",
+        "ru": "Инженерия данных и обмен сообщениями"
+      },
+      "description": {
+        "en": "Message brokers, event streaming, and data workflow orchestration.",
+        "ru": "Брокеры сообщений, потоки событий и оркестрация процессов обработки данных."
+      }
     }
   ],
   "entries": [
@@ -1715,6 +1748,42 @@
       "notes": "Docker Engine is the Linux daemon. On Windows and macOS, Docker Desktop provides a managed Linux environment for running the engine; Docker Desktop has separate licensing terms."
     },
     {
+      "id": "k3d",
+      "name": "k3d",
+      "category": "containers-orchestration",
+      "description": {
+        "en": "Run lightweight k3s Kubernetes clusters in Docker for local development and testing.",
+        "ru": "Запуск лёгких Kubernetes-кластеров k3s в Docker для локальной разработки и тестирования."
+      },
+      "website": "https://k3d.io/",
+      "repository": "https://github.com/k3d-io/k3d",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "kubernetes",
+        "containers",
+        "local-development"
+      ],
+      "documentation": "https://github.com/k3d-io/k3d/blob/main/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/k3d-io/k3d",
+          "https://github.com/k3d-io/k3d",
+          "https://github.com/k3d-io/k3d/blob/main/README.md"
+        ]
+      },
+      "notes": "Requires a compatible Docker installation."
+    },
+    {
       "id": "kubernetes",
       "name": "Kubernetes",
       "category": "containers-orchestration",
@@ -1818,6 +1887,174 @@
       },
       "documentation": "https://podman.io/docs/installation",
       "notes": "Podman runs natively on Linux. On macOS and Windows it uses a managed Linux VM via podman machine; Windows setup requires WSL2 or Hyper-V."
+    },
+    {
+      "id": "apache-airflow",
+      "name": "Apache Airflow",
+      "category": "data-streaming",
+      "description": {
+        "en": "Author, schedule and monitor data workflows defined as directed acyclic graphs.",
+        "ru": "Описание, планирование и мониторинг процессов обработки данных в виде направленных ациклических графов."
+      },
+      "website": "https://airflow.apache.org/",
+      "repository": "https://github.com/apache/airflow",
+      "kind": "platform",
+      "platforms": [
+        "linux",
+        "web"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "self-hosted",
+      "tags": [
+        "data-pipelines",
+        "orchestration",
+        "workflow"
+      ],
+      "documentation": "https://github.com/apache/airflow",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/apache/airflow",
+          "https://github.com/apache/airflow"
+        ]
+      }
+    },
+    {
+      "id": "apache-kafka",
+      "name": "Apache Kafka",
+      "category": "data-streaming",
+      "description": {
+        "en": "Store and process distributed event streams for data integration and event-driven services.",
+        "ru": "Хранение и обработка распределённых потоков событий для интеграции данных и событийных сервисов."
+      },
+      "website": "https://kafka.apache.org/",
+      "repository": "https://github.com/apache/kafka",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "self-hosted",
+      "tags": [
+        "event-streaming",
+        "messaging",
+        "distributed-systems"
+      ],
+      "documentation": "https://github.com/apache/kafka/blob/trunk/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/apache/kafka",
+          "https://github.com/apache/kafka",
+          "https://github.com/apache/kafka/blob/trunk/README.md"
+        ]
+      },
+      "notes": "Linux is the common server deployment target; client libraries and development setups are separate."
+    },
+    {
+      "id": "dagster",
+      "name": "Dagster",
+      "category": "data-streaming",
+      "description": {
+        "en": "Define and orchestrate data assets with dependencies, lineage and execution monitoring.",
+        "ru": "Описание и оркестрация объектов данных с зависимостями, отслеживанием происхождения и мониторингом выполнения."
+      },
+      "website": "https://dagster.io/",
+      "repository": "https://github.com/dagster-io/dagster",
+      "kind": "platform",
+      "platforms": [
+        "linux",
+        "web"
+      ],
+      "pricing": "freemium",
+      "license": "Apache-2.0 (open-source repository)",
+      "deployment": "hybrid",
+      "tags": [
+        "data-pipelines",
+        "data-assets",
+        "orchestration"
+      ],
+      "documentation": "https://github.com/dagster-io/dagster",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/dagster-io/dagster",
+          "https://github.com/dagster-io/dagster"
+        ]
+      },
+      "notes": "Open-source Dagster and hosted Dagster services have distinct terms."
+    },
+    {
+      "id": "nats",
+      "name": "NATS",
+      "category": "data-streaming",
+      "description": {
+        "en": "Provide lightweight publish-subscribe messaging, request-reply communication and JetStream persistence.",
+        "ru": "Лёгкий обмен сообщениями publish-subscribe, взаимодействие запрос-ответ и персистентность JetStream."
+      },
+      "website": "https://nats.io/",
+      "repository": "https://github.com/nats-io/nats-server",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "self-hosted",
+      "tags": [
+        "messaging",
+        "pubsub",
+        "event-streaming"
+      ],
+      "documentation": "https://github.com/nats-io/nats-server/blob/main/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/nats-io/nats-server",
+          "https://github.com/nats-io/nats-server",
+          "https://github.com/nats-io/nats-server/blob/main/README.md"
+        ]
+      }
+    },
+    {
+      "id": "rabbitmq",
+      "name": "RabbitMQ",
+      "category": "data-streaming",
+      "description": {
+        "en": "Route and queue messages between services with delivery acknowledgements and routing policies.",
+        "ru": "Маршрутизация и постановка сообщений в очереди между сервисами с подтверждением доставки и правилами маршрутизации."
+      },
+      "website": "https://www.rabbitmq.com/",
+      "repository": "https://github.com/rabbitmq/rabbitmq-server",
+      "kind": "platform",
+      "platforms": [
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "MPL-2.0 (core server)",
+      "deployment": "self-hosted",
+      "tags": [
+        "message-broker",
+        "queues",
+        "amqp"
+      ],
+      "documentation": "https://github.com/rabbitmq/rabbitmq-server/blob/main/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/rabbitmq/rabbitmq-server",
+          "https://github.com/rabbitmq/rabbitmq-server",
+          "https://github.com/rabbitmq/rabbitmq-server/blob/main/README.md"
+        ]
+      },
+      "notes": "The official README identifies MPL-2.0 for the core server; commercial distributions and plugins may differ."
     },
     {
       "id": "beekeeper-studio",
@@ -2305,6 +2542,40 @@
       "notes": "The source distribution is GPL version 2; bundled components and individual files can carry additional notices or exceptions."
     },
     {
+      "id": "ansible",
+      "name": "Ansible",
+      "category": "deployment-hosting",
+      "description": {
+        "en": "Automate system configuration and application deployment with declarative playbooks and agentless connections.",
+        "ru": "Автоматизация настройки систем и развёртывания приложений с помощью декларативных playbook и подключений без агентов."
+      },
+      "website": "https://www.ansible.com/",
+      "repository": "https://github.com/ansible/ansible",
+      "kind": "cli",
+      "platforms": [
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "GPL-3.0 (core; check collection licences)",
+      "deployment": "local",
+      "tags": [
+        "configuration-management",
+        "infrastructure",
+        "automation"
+      ],
+      "documentation": "https://github.com/ansible/ansible",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/ansible/ansible",
+          "https://github.com/ansible/ansible"
+        ]
+      },
+      "notes": "Control-node and managed-node support differ; commercial automation products are separate."
+    },
+    {
       "id": "coolify",
       "name": "Coolify",
       "category": "deployment-hosting",
@@ -2439,6 +2710,41 @@
         ]
       },
       "notes": "The CLI is open source; infrastructure resources provisioned through providers may incur charges."
+    },
+    {
+      "id": "pulumi",
+      "name": "Pulumi",
+      "category": "deployment-hosting",
+      "description": {
+        "en": "Define infrastructure using general-purpose programming languages and deploy it with state management.",
+        "ru": "Описание инфраструктуры на языках программирования общего назначения и развёртывание с управлением состоянием."
+      },
+      "website": "https://www.pulumi.com/",
+      "repository": "https://github.com/pulumi/pulumi",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "freemium",
+      "license": "Apache-2.0 (open-source CLI and SDK)",
+      "deployment": "hybrid",
+      "tags": [
+        "infrastructure-as-code",
+        "cloud",
+        "provisioning"
+      ],
+      "documentation": "https://github.com/pulumi/pulumi",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/pulumi/pulumi",
+          "https://github.com/pulumi/pulumi"
+        ]
+      },
+      "notes": "The CLI and SDK are open source; hosted state management and cloud infrastructure may incur costs."
     },
     {
       "id": "render",
@@ -3070,6 +3376,155 @@
       "documentation": "https://code.visualstudio.com/docs/supporting/faq"
     },
     {
+      "id": "bevy",
+      "name": "Bevy",
+      "category": "game-development",
+      "description": {
+        "en": "Build data-oriented games and interactive applications in Rust using an entity-component-system architecture.",
+        "ru": "Разработка игр и интерактивных приложений на Rust с архитектурой Entity Component System."
+      },
+      "website": "https://bevy.org/",
+      "repository": "https://github.com/bevyengine/bevy",
+      "kind": "framework",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT OR Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "rust",
+        "game-engine",
+        "ecs"
+      ],
+      "documentation": "https://github.com/bevyengine/bevy/blob/main/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/bevyengine/bevy",
+          "https://github.com/bevyengine/bevy",
+          "https://github.com/bevyengine/bevy/blob/main/README.md"
+        ]
+      },
+      "notes": "The upstream README confirms dual licensing, with exceptions for some assets and third-party code."
+    },
+    {
+      "id": "godot",
+      "name": "Godot Engine",
+      "category": "game-development",
+      "description": {
+        "en": "Develop 2D and 3D games using an integrated editor, scene system and scripting tools.",
+        "ru": "Разработка 2D- и 3D-игр со встроенным редактором, системой сцен и инструментами скриптинга."
+      },
+      "website": "https://godotengine.org/",
+      "repository": "https://github.com/godotengine/godot",
+      "kind": "framework",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "game-engine",
+        "2d",
+        "3d"
+      ],
+      "documentation": "https://github.com/godotengine/godot/blob/master/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/godotengine/godot",
+          "https://github.com/godotengine/godot",
+          "https://github.com/godotengine/godot/blob/master/README.md"
+        ]
+      },
+      "notes": "Platform list describes game targets; editor and export toolchain requirements differ."
+    },
+    {
+      "id": "libgdx",
+      "name": "libGDX",
+      "category": "game-development",
+      "description": {
+        "en": "Create cross-platform games with a Java-based framework for graphics, audio, input and game loops.",
+        "ru": "Создание кроссплатформенных игр на Java с поддержкой графики, звука, ввода и игрового цикла."
+      },
+      "website": "https://github.com/libgdx/libgdx",
+      "repository": "https://github.com/libgdx/libgdx",
+      "kind": "framework",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "java",
+        "game-development",
+        "graphics"
+      ],
+      "documentation": "https://github.com/libgdx/libgdx",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/libgdx/libgdx",
+          "https://github.com/libgdx/libgdx"
+        ]
+      }
+    },
+    {
+      "id": "raylib",
+      "name": "raylib",
+      "category": "game-development",
+      "description": {
+        "en": "Create games and graphical applications with a compact C library for rendering, input and audio.",
+        "ru": "Создание игр и графических приложений с помощью компактной библиотеки C для рендеринга, ввода и звука."
+      },
+      "website": "https://github.com/raysan5/raylib",
+      "repository": "https://github.com/raysan5/raylib",
+      "kind": "library",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "android",
+        "web"
+      ],
+      "pricing": "free",
+      "license": "Zlib",
+      "deployment": "local",
+      "tags": [
+        "c",
+        "graphics",
+        "game-development"
+      ],
+      "documentation": "https://github.com/raysan5/raylib/blob/master/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/raysan5/raylib",
+          "https://github.com/raysan5/raylib",
+          "https://github.com/raysan5/raylib/blob/master/README.md"
+        ]
+      }
+    },
+    {
       "id": "delta",
       "name": "delta",
       "category": "git-version-control",
@@ -3694,6 +4149,184 @@
       },
       "documentation": "https://www.theodinproject.com/faq",
       "notes": "The linked curriculum repository is licensed CC BY-NC-SA 4.0; the main website source code is MIT. Curriculum content is restricted from commercial reuse without permission."
+    },
+    {
+      "id": "expo",
+      "name": "Expo",
+      "category": "mobile-development",
+      "description": {
+        "en": "Build universal native applications using React Native, development tooling and optional hosted build services.",
+        "ru": "Разработка универсальных приложений на React Native с инструментами разработки и дополнительными облачными сервисами сборки."
+      },
+      "website": "https://docs.expo.dev/",
+      "repository": "https://github.com/expo/expo",
+      "kind": "framework",
+      "platforms": [
+        "android",
+        "ios",
+        "web"
+      ],
+      "pricing": "freemium",
+      "license": "MIT (open-source framework)",
+      "deployment": "hybrid",
+      "tags": [
+        "react-native",
+        "mobile",
+        "cross-platform"
+      ],
+      "documentation": "https://github.com/expo/expo",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/expo/expo",
+          "https://github.com/expo/expo"
+        ]
+      },
+      "notes": "The framework is open source; Expo Application Services have separate service plans."
+    },
+    {
+      "id": "fastlane",
+      "name": "fastlane",
+      "category": "mobile-development",
+      "description": {
+        "en": "Automate mobile application builds, signing, screenshots and distribution workflows.",
+        "ru": "Автоматизация сборки, подписания, создания скриншотов и распространения мобильных приложений."
+      },
+      "website": "https://fastlane.tools/",
+      "repository": "https://github.com/fastlane/fastlane",
+      "kind": "cli",
+      "platforms": [
+        "macos",
+        "linux"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "mobile",
+        "release",
+        "automation"
+      ],
+      "documentation": "https://github.com/fastlane/fastlane",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/fastlane/fastlane",
+          "https://github.com/fastlane/fastlane"
+        ]
+      },
+      "notes": "iOS builds require macOS and Xcode; available actions vary by host and target."
+    },
+    {
+      "id": "flutter",
+      "name": "Flutter",
+      "category": "mobile-development",
+      "description": {
+        "en": "Build applications for mobile, desktop and web from a shared Dart codebase.",
+        "ru": "Разработка приложений для мобильных устройств, ПК и браузеров из общей кодовой базы на Dart."
+      },
+      "website": "https://flutter.dev/",
+      "repository": "https://github.com/flutter/flutter",
+      "kind": "framework",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "pricing": "free",
+      "license": "BSD-3-Clause",
+      "deployment": "local",
+      "tags": [
+        "dart",
+        "mobile",
+        "cross-platform"
+      ],
+      "documentation": "https://github.com/flutter/flutter/blob/master/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/flutter/flutter",
+          "https://github.com/flutter/flutter",
+          "https://github.com/flutter/flutter/blob/master/README.md"
+        ]
+      },
+      "notes": "The platform list describes application targets. Building iOS and macOS applications requires the appropriate Apple toolchain."
+    },
+    {
+      "id": "maestro",
+      "name": "Maestro",
+      "category": "mobile-development",
+      "description": {
+        "en": "Describe end-to-end mobile and web UI tests with readable declarative flows.",
+        "ru": "Описание сквозных тестов мобильных и веб-интерфейсов с помощью читаемых декларативных сценариев."
+      },
+      "website": "https://maestro.dev/",
+      "repository": "https://github.com/mobile-dev-inc/Maestro",
+      "kind": "cli",
+      "platforms": [
+        "android",
+        "ios",
+        "web"
+      ],
+      "pricing": "freemium",
+      "license": "Apache-2.0 (open-source repository)",
+      "deployment": "hybrid",
+      "tags": [
+        "mobile",
+        "end-to-end",
+        "ui-testing"
+      ],
+      "documentation": "https://github.com/mobile-dev-inc/Maestro",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/mobile-dev-inc/Maestro",
+          "https://github.com/mobile-dev-inc/Maestro"
+        ]
+      },
+      "notes": "Platform list describes test targets; cloud execution and host prerequisites require separate checks."
+    },
+    {
+      "id": "react-native-cli",
+      "name": "React Native Community CLI",
+      "category": "mobile-development",
+      "description": {
+        "en": "Command-line tooling for creating and working with React Native projects.",
+        "ru": "Инструменты командной строки для создания и работы с проектами React Native."
+      },
+      "website": "https://github.com/react-native-community/cli",
+      "repository": "https://github.com/react-native-community/cli",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "react-native",
+        "mobile",
+        "cli"
+      ],
+      "documentation": "https://github.com/react-native-community/cli",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-09",
+        "sources": [
+          "https://api.github.com/repos/react-native-community/cli",
+          "https://github.com/react-native-community/cli"
+        ]
+      },
+      "notes": "Host toolchains determine which native application targets can be built."
     },
     {
       "id": "grafana",

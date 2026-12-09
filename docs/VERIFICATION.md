@@ -8,10 +8,10 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 95 |
-| Needs review | 40 |
+| Verified | 99 |
+| Needs review | 53 |
 | Pending | 0 |
-| **Total** | **135** |
+| **Total** | **152** |
 
 The machine-readable status and source URLs are stored on each entry in [`data/catalog.json`](../data/catalog.json). The validator enforces that reviewed entries include a date and at least one HTTPS source.
 
@@ -169,6 +169,30 @@ All 20 upstream repositories were checked using the GitHub API: none were archiv
 | Gum | Needs review | [Repository](https://github.com/charmbracelet/gum) · [Metadata](https://api.github.com/repos/charmbracelet/gum) |
 | Taplo | Needs review | [Repository](https://github.com/tamasfe/taplo) · [Metadata](https://api.github.com/repos/tamasfe/taplo) |
 
+## Expansion batch 3 — 2026-12-09
+
+Added 17 tools after checking upstream repository identity and archive status. GitHub licence metadata is not exhaustive: the upstream README establishes Bevy's dual licence and RabbitMQ's MPL-2.0 core licence. Flutter, Godot, raylib and k3d have primary README evidence for the main scope and platforms. The other entries retain provisional status until platform, edition, pricing and licence details have been fully reviewed. Mobile and game entries list target platforms where indicated; infrastructure and data entries list common host environments, not exhaustive compatibility.
+
+| Entry | Status | Source |
+| --- | --- | --- |
+| Flutter | Verified | [Repository](https://github.com/flutter/flutter) · [Metadata](https://api.github.com/repos/flutter/flutter) · [README](https://github.com/flutter/flutter/blob/master/README.md) |
+| Expo | Needs review | [Repository](https://github.com/expo/expo) · [Metadata](https://api.github.com/repos/expo/expo) |
+| React Native Community CLI | Needs review | [Repository](https://github.com/react-native-community/cli) · [Metadata](https://api.github.com/repos/react-native-community/cli) |
+| fastlane | Needs review | [Repository](https://github.com/fastlane/fastlane) · [Metadata](https://api.github.com/repos/fastlane/fastlane) |
+| Maestro | Needs review | [Repository](https://github.com/mobile-dev-inc/Maestro) · [Metadata](https://api.github.com/repos/mobile-dev-inc/Maestro) |
+| Godot Engine | Verified | [Repository](https://github.com/godotengine/godot) · [Metadata](https://api.github.com/repos/godotengine/godot) · [README](https://github.com/godotengine/godot/blob/master/README.md) |
+| Bevy | Needs review | [Repository](https://github.com/bevyengine/bevy) · [Metadata](https://api.github.com/repos/bevyengine/bevy) · [README](https://github.com/bevyengine/bevy/blob/main/README.md) |
+| libGDX | Needs review | [Repository](https://github.com/libgdx/libgdx) · [Metadata](https://api.github.com/repos/libgdx/libgdx) |
+| raylib | Verified | [Repository](https://github.com/raysan5/raylib) · [Metadata](https://api.github.com/repos/raysan5/raylib) · [README](https://github.com/raysan5/raylib/blob/master/README.md) |
+| Apache Kafka | Needs review | [Repository](https://github.com/apache/kafka) · [Metadata](https://api.github.com/repos/apache/kafka) · [README](https://github.com/apache/kafka/blob/trunk/README.md) |
+| NATS | Needs review | [Repository](https://github.com/nats-io/nats-server) · [Metadata](https://api.github.com/repos/nats-io/nats-server) · [README](https://github.com/nats-io/nats-server/blob/main/README.md) |
+| RabbitMQ | Needs review | [Repository](https://github.com/rabbitmq/rabbitmq-server) · [Metadata](https://api.github.com/repos/rabbitmq/rabbitmq-server) · [README](https://github.com/rabbitmq/rabbitmq-server/blob/main/README.md) |
+| Apache Airflow | Needs review | [Repository](https://github.com/apache/airflow) · [Metadata](https://api.github.com/repos/apache/airflow) |
+| Dagster | Needs review | [Repository](https://github.com/dagster-io/dagster) · [Metadata](https://api.github.com/repos/dagster-io/dagster) |
+| Ansible | Needs review | [Repository](https://github.com/ansible/ansible) · [Metadata](https://api.github.com/repos/ansible/ansible) |
+| Pulumi | Needs review | [Repository](https://github.com/pulumi/pulumi) · [Metadata](https://api.github.com/repos/pulumi/pulumi) |
+| k3d | Verified | [Repository](https://github.com/k3d-io/k3d) · [Metadata](https://api.github.com/repos/k3d-io/k3d) · [README](https://github.com/k3d-io/k3d/blob/main/README.md) |
+
 ## Audit rules
 
 - Prefer official project documentation, source repositories, and licence files.
@@ -182,4 +206,4 @@ All 20 upstream repositories were checked using the GitHub API: none were archiv
 
 - Resolve the five seed follow-ups in [Issue #6](https://github.com/Onmaynec/awesome-dev-workbench/issues/6).
 - Complete outstanding platform, distribution and pricing checks on new provisional entries under [Issue #2](https://github.com/Onmaynec/awesome-dev-workbench/issues/2).
-- The original 94-entry first-pass audit remains recorded above. The catalogue now has 135 entries; the expansion target is at least 150.
+- The original 94-entry first-pass audit remains recorded above. The catalogue now has 152 entries, exceeding the numerical target of 150. The expansion issue stays open until outstanding metadata checks are complete.
