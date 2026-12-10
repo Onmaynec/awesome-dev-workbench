@@ -4,6 +4,12 @@ All notable catalogue and project changes are documented here.
 
 ## [Unreleased]
 
+### Full flagged-entry follow-up
+- Reviewed all 97 previously flagged records, resolving 78; 19 have explicit outstanding questions. Added a per-entry source and decision report.
+- Updated Cursor to Grok Build while retaining its stable ID. Marked Continue as legacy and clarified DevDocs/Gitleaks maintenance and GitButler licensing/pricing.
+- Corrected licence and platform details for wasm-tools, Ansible, Grafana Loki/Tempo, cargo-binstall, Unleash, Pa11y, Valkey, Typesense, LocalAI and other records.
+- No entries added or removed; 209 entries remain.
+
 ### Expansion batch 5 and focused audit
 - Added nine Rust and WebAssembly tools, reaching 209 entries.
 - Audited eight existing web frameworks; corrected Actix Web's dual licence and ripgrep's MIT OR Unlicense designation.

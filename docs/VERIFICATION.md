@@ -8,8 +8,8 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 112 |
-| Needs review | 97 |
+| Verified | 190 |
+| Needs review | 19 |
 | Pending | 0 |
 | **Total** | **209** |
 
@@ -276,6 +276,10 @@ Added nine Rust and WebAssembly developer tools. All upstream repositories were 
 | SvelteKit | Verified core framework, MIT | [Source 1](https://github.com/sveltejs/kit/blob/main/README.md) |
 | ripgrep | Corrected MIT OR Unlicense | [README](https://github.com/BurntSushi/ripgrep/blob/master/README.md) |
 
+## Full flagged-entry follow-up — 2026-12-10
+
+Reviewed all 97 previously flagged entries; 78 resolved to verified and 19 retain specific outstanding questions. See the [individual audit report](audits/2026-12-10.md) for all results and sources. The earlier tables are historical snapshots; the current status is shown at the top and in the JSON catalogue. A verified maintenance warning is not a claim of active maintenance.
+
 ## Audit rules
 
 - Prefer official project documentation, source repositories, and licence files.
@@ -287,6 +291,6 @@ Added nine Rust and WebAssembly developer tools. All upstream repositories were 
 
 ## Remaining work
 
-- Resolve the five seed follow-ups in [Issue #6](https://github.com/Onmaynec/awesome-dev-workbench/issues/6).
-- Complete outstanding platform, distribution and pricing checks on new provisional entries under [Issue #2](https://github.com/Onmaynec/awesome-dev-workbench/issues/2).
-- The original 94-entry first-pass audit remains recorded above. The catalogue now has 209 entries; the next numerical milestone is 300. The expansion issue stays open until outstanding metadata checks are complete.
+- Finish the 19 specific metadata questions listed in the [follow-up audit](audits/2026-12-10.md).
+- Five original maintenance/product-identity follow-ups in [Issue #6](https://github.com/Onmaynec/awesome-dev-workbench/issues/6) have documented decisions.
+- [Issue #2](https://github.com/Onmaynec/awesome-dev-workbench/issues/2) remains open for the remaining metadata checks. Catalogue size is 209; no expansion in this audit.

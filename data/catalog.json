@@ -400,7 +400,7 @@
     },
     {
       "id": "continue",
-      "name": "Continue",
+      "name": "Continue (legacy)",
       "category": "ai-coding",
       "description": {
         "en": "An open-source coding agent available as a CLI, a VS Code extension, and a JetBrains plugin.",
@@ -414,58 +414,66 @@
         "linux",
         "macos"
       ],
-      "pricing": "open-core",
+      "pricing": "free",
       "license": "Apache-2.0",
-      "deployment": "hybrid",
+      "deployment": "local",
       "tags": [
         "ai",
         "ide",
         "agents"
       ],
-      "notes": "The linked GitHub repository states that it is read-only and no longer actively maintained after the final 2.0.0 release. Official installation docs remain available; verify current maintenance before adopting.",
+      "notes": "Legacy reference only: upstream declares the repository read-only and no longer actively maintained. The Apache-2.0 client is free; model-provider costs are separate. Prefer maintained alternatives for new projects.",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/continuedev/continue",
-          "https://docs.continue.dev/ide-extensions/install"
+          "https://docs.continue.dev/ide-extensions/install",
+          "https://github.com/continuedev/continue/blob/main/README.md"
         ]
       },
       "documentation": "https://docs.continue.dev/ide-extensions/install"
     },
     {
       "id": "cursor",
-      "name": "Cursor",
+      "name": "Grok Build (formerly Cursor)",
       "category": "ai-coding",
       "description": {
-        "en": "An AI-first code editor with codebase-aware chat, generation, and agent workflows.",
-        "ru": "Редактор кода с ИИ-функциями, контекстом всей кодовой базы, генерацией и агентными сценариями."
+        "en": "AI coding workspace with desktop editor, terminal interface, and local or cloud coding agents.",
+        "ru": "Рабочая среда с ИИ для разработки: настольный редактор, терминальный интерфейс и локальные или облачные агенты."
       },
-      "website": "https://www.cursor.com/",
+      "website": "https://grok.com/product/build",
       "repository": null,
       "kind": "app",
       "platforms": [
         "windows",
         "linux",
-        "macos"
+        "macos",
+        "web",
+        "ios"
       ],
       "pricing": "freemium",
       "license": "Proprietary",
-      "deployment": "local",
+      "deployment": "hybrid",
       "tags": [
         "ai",
         "editor",
         "agents"
       ],
-      "notes": "Needs follow-up: the current cursor.com models-and-pricing documentation redirects to Grok Build / X Subscription documentation. Confirm product identity, ownership, and current catalogue scope before treating this as the standalone Cursor code editor.",
+      "notes": "Official rebrand announced 2026-11-30. Limited free access and paid Grok subscriptions; third-party model usage can be billed separately. Stable catalogue ID cursor is retained.",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://cursor.com/",
-          "https://cursor.com/docs/models-and-pricing"
+          "https://cursor.com/docs/models-and-pricing",
+          "https://grok.com/news/cursor-is-now-grok-build",
+          "https://grok.com/product/build",
+          "https://grok.com/product/download",
+          "https://grok.com/pricing"
         ]
-      }
+      },
+      "documentation": "https://grok.com/news/cursor-is-now-grok-build"
     },
     {
       "id": "codex-cli",
@@ -529,7 +537,7 @@
       ],
       "documentation": "https://github.com/ggml-org/llama.cpp/blob/master/README.md",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/ggml-org/llama.cpp",
@@ -551,7 +559,8 @@
       "repository": "https://github.com/mudler/LocalAI",
       "kind": "platform",
       "platforms": [
-        "linux"
+        "linux",
+        "macos"
       ],
       "pricing": "free",
       "license": "MIT",
@@ -563,13 +572,15 @@
       ],
       "documentation": "https://github.com/mudler/LocalAI",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/mudler/LocalAI",
-          "https://github.com/mudler/LocalAI"
+          "https://github.com/mudler/LocalAI",
+          "https://github.com/mudler/LocalAI/blob/master/README.md"
         ]
-      }
+      },
+      "notes": "Linux and macOS downloads are documented; model/backend requirements vary."
     },
     {
       "id": "ollama",
@@ -597,11 +608,13 @@
       ],
       "documentation": "https://github.com/ollama/ollama",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/ollama/ollama",
-          "https://github.com/ollama/ollama"
+          "https://github.com/ollama/ollama",
+          "https://github.com/ollama/ollama/blob/main/README.md",
+          "https://github.com/ollama/ollama/blob/main/LICENSE"
         ]
       },
       "notes": "Model licences, hardware requirements and optional hosted services are separate from the engine."
@@ -636,7 +649,8 @@
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/promptfoo/promptfoo",
-          "https://github.com/promptfoo/promptfoo"
+          "https://github.com/promptfoo/promptfoo",
+          "https://github.com/promptfoo/promptfoo/blob/main/README.md"
         ]
       },
       "notes": "Optional services and model usage may incur separate costs."
@@ -669,7 +683,8 @@
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/pydantic/pydantic-ai",
-          "https://github.com/pydantic/pydantic-ai"
+          "https://github.com/pydantic/pydantic-ai",
+          "https://github.com/pydantic/pydantic-ai/blob/main/README.md"
         ]
       },
       "notes": "Model providers may charge for inference."
@@ -702,7 +717,9 @@
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/vllm-project/vllm",
-          "https://github.com/vllm-project/vllm"
+          "https://github.com/vllm-project/vllm",
+          "https://github.com/vllm-project/vllm/blob/main/README.md",
+          "https://docs.vllm.ai/en/latest/getting_started/installation/"
         ]
       }
     },
@@ -806,11 +823,13 @@
       ],
       "documentation": "https://github.com/httpie/cli",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/httpie/cli",
-          "https://github.com/httpie/cli/blob/master/LICENSE"
+          "https://github.com/httpie/cli/blob/master/LICENSE",
+          "https://github.com/httpie/cli/blob/master/README.md",
+          "https://httpie.io/docs/cli/installation"
         ]
       },
       "notes": "This entry covers the open-source CLI, not the separate commercial HTTPie products."
@@ -833,7 +852,7 @@
       ],
       "pricing": "freemium",
       "license": "MIT (open-source repository)",
-      "deployment": "local",
+      "deployment": "hybrid",
       "tags": [
         "api",
         "mocking",
@@ -841,14 +860,15 @@
       ],
       "documentation": "https://github.com/mockoon/mockoon",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/mockoon/mockoon",
-          "https://api.github.com/repos/mockoon/mockoon"
+          "https://api.github.com/repos/mockoon/mockoon",
+          "https://github.com/mockoon/mockoon/blob/main/README.md"
         ]
       },
-      "notes": "The local open-source application and separate hosted offerings have different terms."
+      "notes": "Open-source local desktop app and CLI; separate paid Pro platform adds self-hosted collaboration and deployment management."
     },
     {
       "id": "postman",
@@ -1018,10 +1038,12 @@
       ],
       "documentation": "https://github.com/casey/just",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
-          "https://github.com/casey/just"
+          "https://github.com/casey/just",
+          "https://github.com/casey/just/blob/master/README.md",
+          "https://github.com/casey/just/blob/master/LICENSE"
         ]
       }
     },
@@ -1087,10 +1109,13 @@
       ],
       "documentation": "https://github.com/go-task/task",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
-          "https://github.com/go-task/task"
+          "https://github.com/go-task/task",
+          "https://github.com/go-task/task/blob/main/README.md",
+          "https://github.com/go-task/task/blob/main/LICENSE",
+          "https://taskfile.dev/docs/installation"
         ]
       }
     },
@@ -1181,7 +1206,7 @@
         "macos"
       ],
       "pricing": "free",
-      "license": "Apache-2.0 (reported; exceptions require review)",
+      "license": "Apache-2.0 OR Apache-2.0 WITH LLVM-exception OR MIT",
       "deployment": "local",
       "tags": [
         "webassembly",
@@ -1190,13 +1215,14 @@
       ],
       "documentation": "https://github.com/bytecodealliance/wasm-tools/blob/main/README.md",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/bytecodealliance/wasm-tools",
           "https://github.com/bytecodealliance/wasm-tools/blob/main/README.md"
         ]
-      }
+      },
+      "notes": "Upstream declares triple licensing; inspect individual component terms where applicable."
     },
     {
       "id": "watchexec",
@@ -1224,12 +1250,13 @@
       ],
       "documentation": "https://github.com/watchexec/watchexec/blob/main/README.md",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/watchexec/watchexec",
           "https://api.github.com/repos/watchexec/watchexec",
-          "https://github.com/watchexec/watchexec/blob/main/README.md"
+          "https://github.com/watchexec/watchexec/blob/main/README.md",
+          "https://github.com/watchexec/watchexec/blob/main/crates/cli/Cargo.toml"
         ]
       }
     },
@@ -1260,10 +1287,11 @@
       "documentation": "https://github.com/nektos/act",
       "verification": {
         "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/nektos/act",
-          "https://api.github.com/repos/nektos/act"
+          "https://api.github.com/repos/nektos/act",
+          "https://github.com/nektos/act/blob/main/README.md"
         ]
       },
       "notes": "Requires a compatible container runtime; hosted runner behavior is not reproduced exactly."
@@ -1294,8 +1322,8 @@
       ],
       "documentation": "https://github.com/rhysd/actionlint/blob/main/README.md",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/rhysd/actionlint",
           "https://api.github.com/repos/rhysd/actionlint",
@@ -1329,12 +1357,13 @@
       ],
       "documentation": "https://github.com/orhun/git-cliff/blob/main/README.md",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/orhun/git-cliff",
           "https://api.github.com/repos/orhun/git-cliff",
-          "https://github.com/orhun/git-cliff/blob/main/README.md"
+          "https://github.com/orhun/git-cliff/blob/main/README.md",
+          "https://git-cliff.org/docs/installation/"
         ]
       }
     },
@@ -1433,9 +1462,10 @@
       "documentation": "https://github.com/goreleaser/goreleaser",
       "verification": {
         "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "checked_on": "2026-12-10",
         "sources": [
-          "https://github.com/goreleaser/goreleaser"
+          "https://github.com/goreleaser/goreleaser",
+          "https://github.com/goreleaser/goreleaser/blob/main/README.md"
         ]
       },
       "notes": "The open-source edition is MIT-licensed; GoReleaser Pro is separate."
@@ -1533,7 +1563,7 @@
       ],
       "documentation": "https://github.com/charmbracelet/bubbletea/blob/main/README.md",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/charmbracelet/bubbletea",
@@ -1566,12 +1596,13 @@
       ],
       "documentation": "https://github.com/pallets/click/blob/main/README.md",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/pallets/click",
           "https://github.com/pallets/click",
-          "https://github.com/pallets/click/blob/main/README.md"
+          "https://github.com/pallets/click/blob/main/README.md",
+          "https://github.com/pallets/click/blob/main/LICENSE.txt"
         ]
       }
     },
@@ -1601,11 +1632,13 @@
       ],
       "documentation": "https://github.com/Textualize/textual",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/Textualize/textual",
-          "https://github.com/Textualize/textual"
+          "https://github.com/Textualize/textual",
+          "https://github.com/Textualize/textual/blob/main/README.md",
+          "https://github.com/Textualize/textual/blob/main/LICENSE"
         ]
       }
     },
@@ -1672,7 +1705,7 @@
       ],
       "documentation": "https://doc.rust-lang.org/clippy/",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/rust-lang/rust-clippy",
@@ -1741,10 +1774,11 @@
       "documentation": "https://github.com/hadolint/hadolint",
       "verification": {
         "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/hadolint/hadolint",
-          "https://api.github.com/repos/hadolint/hadolint"
+          "https://api.github.com/repos/hadolint/hadolint",
+          "https://github.com/hadolint/hadolint/blob/master/README.md"
         ]
       }
     },
@@ -1775,10 +1809,11 @@
       "documentation": "https://github.com/pre-commit/pre-commit",
       "verification": {
         "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/pre-commit/pre-commit",
-          "https://api.github.com/repos/pre-commit/pre-commit"
+          "https://api.github.com/repos/pre-commit/pre-commit",
+          "https://github.com/pre-commit/pre-commit/blob/main/README.md"
         ]
       }
     },
@@ -1916,11 +1951,12 @@
       ],
       "documentation": "https://github.com/koalaman/shellcheck",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/koalaman/shellcheck",
-          "https://api.github.com/repos/koalaman/shellcheck"
+          "https://api.github.com/repos/koalaman/shellcheck",
+          "https://github.com/koalaman/shellcheck/blob/master/README.md"
         ]
       }
     },
@@ -1951,10 +1987,11 @@
       "documentation": "https://github.com/sqlfluff/sqlfluff",
       "verification": {
         "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/sqlfluff/sqlfluff",
-          "https://api.github.com/repos/sqlfluff/sqlfluff"
+          "https://api.github.com/repos/sqlfluff/sqlfluff",
+          "https://github.com/sqlfluff/sqlfluff/blob/main/README.md"
         ]
       }
     },
@@ -1985,10 +2022,11 @@
       "documentation": "https://github.com/tamasfe/taplo",
       "verification": {
         "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/tamasfe/taplo",
-          "https://api.github.com/repos/tamasfe/taplo"
+          "https://api.github.com/repos/tamasfe/taplo",
+          "https://github.com/tamasfe/taplo/blob/master/README.md"
         ]
       }
     },
@@ -2018,11 +2056,13 @@
       ],
       "documentation": "https://github.com/astral-sh/ty",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/astral-sh/ty",
-          "https://github.com/astral-sh/ty/blob/main/LICENSE"
+          "https://github.com/astral-sh/ty/blob/main/LICENSE",
+          "https://github.com/astral-sh/ty/blob/main/README.md",
+          "https://docs.astral.sh/ty/installation/"
         ]
       }
     },
@@ -2329,11 +2369,12 @@
       ],
       "documentation": "https://github.com/apache/airflow",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/apache/airflow",
-          "https://github.com/apache/airflow"
+          "https://github.com/apache/airflow",
+          "https://github.com/apache/airflow/blob/main/README.md"
         ]
       }
     },
@@ -2361,8 +2402,8 @@
       ],
       "documentation": "https://github.com/apache/kafka/blob/trunk/README.md",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/apache/kafka",
           "https://github.com/apache/kafka",
@@ -2397,10 +2438,11 @@
       "documentation": "https://github.com/dagster-io/dagster",
       "verification": {
         "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/dagster-io/dagster",
-          "https://github.com/dagster-io/dagster"
+          "https://github.com/dagster-io/dagster",
+          "https://github.com/dagster-io/dagster/blob/master/README.md"
         ]
       },
       "notes": "Open-source Dagster and hosted Dagster services have distinct terms."
@@ -2429,8 +2471,8 @@
       ],
       "documentation": "https://github.com/nats-io/nats-server/blob/main/README.md",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/nats-io/nats-server",
           "https://github.com/nats-io/nats-server",
@@ -2462,8 +2504,8 @@
       ],
       "documentation": "https://github.com/rabbitmq/rabbitmq-server/blob/main/README.md",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/rabbitmq/rabbitmq-server",
           "https://github.com/rabbitmq/rabbitmq-server",
@@ -2497,11 +2539,12 @@
       ],
       "documentation": "https://github.com/appwrite/appwrite",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/appwrite/appwrite",
-          "https://github.com/appwrite/appwrite"
+          "https://github.com/appwrite/appwrite",
+          "https://github.com/appwrite/appwrite/blob/main/README.md"
         ]
       }
     },
@@ -2558,7 +2601,7 @@
         "macos"
       ],
       "pricing": "free",
-      "license": "MPL-2.0 OR GPL-3.0-or-later",
+      "license": "MPL-2.0 OR GPL-3.0-or-later (core; bundled components vary)",
       "deployment": "local",
       "tags": [
         "sqlite",
@@ -2567,11 +2610,12 @@
       ],
       "documentation": "https://github.com/sqlitebrowser/sqlitebrowser",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/sqlitebrowser/sqlitebrowser",
-          "https://github.com/sqlitebrowser/sqlitebrowser/blob/master/LICENSE"
+          "https://github.com/sqlitebrowser/sqlitebrowser/blob/master/LICENSE",
+          "https://github.com/sqlitebrowser/sqlitebrowser/blob/master/README.md"
         ]
       }
     },
@@ -2637,9 +2681,11 @@
       "documentation": "https://github.com/duckdb/duckdb",
       "verification": {
         "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "checked_on": "2026-12-10",
         "sources": [
-          "https://github.com/duckdb/duckdb"
+          "https://github.com/duckdb/duckdb",
+          "https://github.com/duckdb/duckdb/blob/main/README.md",
+          "https://github.com/duckdb/duckdb/blob/main/LICENSE"
         ]
       }
     },
@@ -2669,10 +2715,11 @@
       ],
       "documentation": "https://github.com/pressly/goose",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
-          "https://github.com/pressly/goose"
+          "https://github.com/pressly/goose",
+          "https://github.com/pressly/goose/blob/main/README.md"
         ]
       }
     },
@@ -2704,7 +2751,8 @@
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/tursodatabase/libsql",
-          "https://github.com/tursodatabase/libsql"
+          "https://github.com/tursodatabase/libsql",
+          "https://github.com/tursodatabase/libsql/blob/main/README.md"
         ]
       },
       "notes": "Hosted Turso services and separate SDKs have their own terms."
@@ -2769,11 +2817,12 @@
       ],
       "documentation": "https://github.com/qdrant/qdrant",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/qdrant/qdrant",
-          "https://github.com/qdrant/qdrant"
+          "https://github.com/qdrant/qdrant",
+          "https://github.com/qdrant/qdrant/blob/master/README.md"
         ]
       }
     },
@@ -2804,10 +2853,11 @@
       "documentation": "https://github.com/sqlc-dev/sqlc",
       "verification": {
         "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/sqlc-dev/sqlc",
-          "https://api.github.com/repos/sqlc-dev/sqlc"
+          "https://api.github.com/repos/sqlc-dev/sqlc",
+          "https://github.com/sqlc-dev/sqlc/blob/main/README.md"
         ]
       }
     },
@@ -2836,11 +2886,12 @@
       ],
       "documentation": "https://github.com/supabase/supabase",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/supabase/supabase",
-          "https://github.com/supabase/supabase"
+          "https://github.com/supabase/supabase",
+          "https://github.com/supabase/supabase/blob/master/README.md"
         ]
       }
     },
@@ -2856,7 +2907,8 @@
       "repository": "https://github.com/typesense/typesense",
       "kind": "platform",
       "platforms": [
-        "linux"
+        "linux",
+        "macos"
       ],
       "pricing": "varies",
       "license": "GPL-3.0 (server repository)",
@@ -2868,13 +2920,15 @@
       ],
       "documentation": "https://github.com/typesense/typesense",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/typesense/typesense",
-          "https://github.com/typesense/typesense"
+          "https://github.com/typesense/typesense",
+          "https://github.com/typesense/typesense/blob/v31/README.md"
         ]
-      }
+      },
+      "notes": "Free self-hosted server, paid managed cloud; listed platforms refer to native server binaries."
     },
     {
       "id": "valkey",
@@ -2888,7 +2942,8 @@
       "repository": "https://github.com/valkey-io/valkey",
       "kind": "platform",
       "platforms": [
-        "linux"
+        "linux",
+        "macos"
       ],
       "pricing": "free",
       "license": "BSD-3-Clause",
@@ -2900,13 +2955,15 @@
       ],
       "documentation": "https://github.com/valkey-io/valkey",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/valkey-io/valkey",
-          "https://github.com/valkey-io/valkey"
+          "https://github.com/valkey-io/valkey",
+          "https://github.com/valkey-io/valkey/blob/unstable/README.md"
         ]
-      }
+      },
+      "notes": "Upstream also supports several BSD systems; Windows is not listed as a native server target."
     },
     {
       "id": "bottom",
@@ -2934,11 +2991,12 @@
       ],
       "documentation": "https://github.com/ClementTsang/bottom",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/ClementTsang/bottom",
-          "https://api.github.com/repos/ClementTsang/bottom"
+          "https://api.github.com/repos/ClementTsang/bottom",
+          "https://github.com/ClementTsang/bottom/blob/main/README.md"
         ]
       }
     },
@@ -3003,8 +3061,8 @@
       ],
       "documentation": "https://github.com/sharkdp/hyperfine/blob/master/README.md",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/sharkdp/hyperfine",
           "https://api.github.com/repos/sharkdp/hyperfine",
@@ -3074,10 +3132,11 @@
       "documentation": "https://github.com/mitmproxy/mitmproxy",
       "verification": {
         "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/mitmproxy/mitmproxy",
-          "https://github.com/mitmproxy/mitmproxy/blob/main/LICENSE"
+          "https://github.com/mitmproxy/mitmproxy/blob/main/LICENSE",
+          "https://github.com/mitmproxy/mitmproxy/blob/main/README.md"
         ]
       }
     },
@@ -3107,12 +3166,13 @@
       ],
       "documentation": "https://github.com/dalance/procs/blob/master/README.md",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/dalance/procs",
           "https://github.com/dalance/procs",
-          "https://github.com/dalance/procs/blob/master/README.md"
+          "https://github.com/dalance/procs/blob/master/README.md",
+          "https://github.com/dalance/procs/blob/master/Cargo.toml"
         ]
       },
       "notes": "The upstream README describes macOS support as experimental."
@@ -3204,7 +3264,7 @@
         "macos"
       ],
       "pricing": "free",
-      "license": "GPL-3.0 (core; check collection licences)",
+      "license": "GPL-3.0-or-later (core; collections vary)",
       "deployment": "local",
       "tags": [
         "configuration-management",
@@ -3213,11 +3273,12 @@
       ],
       "documentation": "https://github.com/ansible/ansible",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/ansible/ansible",
-          "https://github.com/ansible/ansible"
+          "https://github.com/ansible/ansible",
+          "https://github.com/ansible/ansible/blob/devel/README.md"
         ]
       },
       "notes": "Control-node and managed-node support differ; commercial automation products are separate."
@@ -3248,11 +3309,12 @@
       ],
       "documentation": "https://github.com/caddyserver/caddy",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/caddyserver/caddy",
-          "https://github.com/caddyserver/caddy"
+          "https://github.com/caddyserver/caddy",
+          "https://github.com/caddyserver/caddy/blob/master/README.md"
         ]
       }
     },
@@ -3384,10 +3446,12 @@
       ],
       "documentation": "https://github.com/opentofu/opentofu",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
-          "https://github.com/opentofu/opentofu"
+          "https://github.com/opentofu/opentofu",
+          "https://github.com/opentofu/opentofu/blob/main/README.md",
+          "https://opentofu.org/docs/intro/install/"
         ]
       },
       "notes": "The CLI is open source; infrastructure resources provisioned through providers may incur charges."
@@ -3419,10 +3483,11 @@
       "documentation": "https://github.com/pulumi/pulumi",
       "verification": {
         "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/pulumi/pulumi",
-          "https://github.com/pulumi/pulumi"
+          "https://github.com/pulumi/pulumi",
+          "https://github.com/pulumi/pulumi/blob/master/README.md"
         ]
       },
       "notes": "The CLI and SDK are open source; hosted state management and cloud infrastructure may incur costs."
@@ -3453,12 +3518,13 @@
       ],
       "documentation": "https://github.com/rclone/rclone/blob/master/README.md",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/rclone/rclone",
           "https://github.com/rclone/rclone",
-          "https://github.com/rclone/rclone/blob/master/README.md"
+          "https://github.com/rclone/rclone/blob/master/README.md",
+          "https://rclone.org/install/"
         ]
       },
       "notes": "Remote storage providers may have separate fees."
@@ -3557,11 +3623,12 @@
       ],
       "documentation": "https://github.com/seaweedfs/seaweedfs",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/seaweedfs/seaweedfs",
-          "https://github.com/seaweedfs/seaweedfs"
+          "https://github.com/seaweedfs/seaweedfs",
+          "https://github.com/seaweedfs/seaweedfs/blob/master/README.md"
         ]
       }
     },
@@ -3589,11 +3656,12 @@
       ],
       "documentation": "https://github.com/traefik/traefik",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/traefik/traefik",
-          "https://github.com/traefik/traefik"
+          "https://github.com/traefik/traefik",
+          "https://github.com/traefik/traefik/blob/master/README.md"
         ]
       },
       "notes": "Commercial Traefik products are separate from the proxy."
@@ -3837,7 +3905,8 @@
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/DevToys-app/DevToys",
-          "https://github.com/DevToys-app/DevToys"
+          "https://github.com/DevToys-app/DevToys",
+          "https://github.com/DevToys-app/DevToys/blob/main/README.md"
         ]
       }
     },
@@ -4004,7 +4073,7 @@
       ],
       "documentation": "https://rust-lang.github.io/mdBook/",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/rust-lang/mdBook",
@@ -4214,11 +4283,12 @@
       ],
       "documentation": "https://github.com/lapce/lapce",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/lapce/lapce",
-          "https://api.github.com/repos/lapce/lapce"
+          "https://api.github.com/repos/lapce/lapce",
+          "https://github.com/lapce/lapce/blob/master/README.md"
         ]
       }
     },
@@ -4284,7 +4354,7 @@
       ],
       "documentation": "https://rust-analyzer.github.io/book/installation.html",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/rust-lang/rust-analyzer",
@@ -4355,8 +4425,8 @@
       ],
       "documentation": "https://github.com/bevyengine/bevy/blob/main/README.md",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/bevyengine/bevy",
           "https://github.com/bevyengine/bevy",
@@ -4433,11 +4503,12 @@
       ],
       "documentation": "https://github.com/libgdx/libgdx",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/libgdx/libgdx",
-          "https://github.com/libgdx/libgdx"
+          "https://github.com/libgdx/libgdx",
+          "https://github.com/libgdx/libgdx/blob/master/README.md"
         ]
       }
     },
@@ -4504,11 +4575,13 @@
       ],
       "documentation": "https://github.com/dandavison/delta",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/dandavison/delta",
-          "https://github.com/dandavison/delta/blob/main/Cargo.toml"
+          "https://github.com/dandavison/delta/blob/main/Cargo.toml",
+          "https://github.com/dandavison/delta/blob/main/README.md",
+          "https://dandavison.github.io/delta/installation.html"
         ]
       }
     },
@@ -4538,12 +4611,13 @@
       ],
       "documentation": "https://github.com/Wilfred/difftastic/blob/master/README.md",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/Wilfred/difftastic",
           "https://api.github.com/repos/Wilfred/difftastic",
-          "https://github.com/Wilfred/difftastic/blob/master/README.md"
+          "https://github.com/Wilfred/difftastic/blob/master/README.md",
+          "https://difftastic.wilfred.me.uk/installation.html"
         ]
       }
     },
@@ -4598,7 +4672,7 @@
         "linux",
         "macos"
       ],
-      "pricing": "freemium",
+      "pricing": "free",
       "license": "FSL-1.1-MIT (Functional Source License; MIT future licence)",
       "deployment": "local",
       "tags": [
@@ -4607,16 +4681,20 @@
         "workflow"
       ],
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/gitbutlerapp/gitbutler/blob/master/LICENSE.md",
           "https://docs.gitbutler.com/",
-          "https://gitbutler.com/pricing"
+          "https://gitbutler.com/pricing",
+          "https://github.com/gitbutlerapp/gitbutler/blob/master/README.md",
+          "https://docs.gitbutler.com/releases",
+          "https://docs.gitbutler.com/community/supporters",
+          "https://docs.gitbutler.com/getting-started"
         ]
       },
       "documentation": "https://docs.gitbutler.com/",
-      "notes": "GitButler uses Fair Source FSL-1.1-MIT, not an OSI-approved open-source licence. It restricts competing commercial use; an MIT licence becomes available on the second anniversary of each version's release. Pricing needs a separate confirmation."
+      "notes": "Core desktop/CLI is available without payment or account; optional supporter perks and cloud services are separate. FSL-1.1-MIT restricts competing use and becomes MIT after two years; not OSI-approved open source."
     },
     {
       "id": "github-cli",
@@ -4679,11 +4757,13 @@
       ],
       "documentation": "https://github.com/jj-vcs/jj",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/jj-vcs/jj",
-          "https://api.github.com/repos/jj-vcs/jj"
+          "https://api.github.com/repos/jj-vcs/jj",
+          "https://github.com/jj-vcs/jj/blob/main/README.md",
+          "https://docs.jj-vcs.dev/latest/install-and-setup/"
         ]
       }
     },
@@ -4985,23 +5065,24 @@
       ],
       "pricing": "free",
       "license": "MPL-2.0",
-      "deployment": "local",
+      "deployment": "hybrid",
       "tags": [
         "documentation",
         "reference",
         "offline"
       ],
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://devdocs.io/",
           "https://github.com/freeCodeCamp/devdocs",
-          "https://github.com/freeCodeCamp/devdocs/blob/main/LICENSE"
+          "https://github.com/freeCodeCamp/devdocs/blob/main/LICENSE",
+          "https://github.com/freeCodeCamp/devdocs/blob/main/README.md"
         ]
       },
       "documentation": "https://devdocs.io/",
-      "notes": "The DevDocs repository is MPL-2.0, not MIT. Its maintainers currently state that they are searching for additional maintainers, so long-term maintenance needs follow-up."
+      "notes": "Free hosted browser and self-hosted build; maintainers are currently recruiting additional maintainers. Retained with maintenance caveat."
     },
     {
       "id": "exercism",
@@ -5166,11 +5247,12 @@
       ],
       "documentation": "https://github.com/expo/expo",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/expo/expo",
-          "https://github.com/expo/expo"
+          "https://github.com/expo/expo",
+          "https://github.com/expo/expo/blob/main/README.md"
         ]
       },
       "notes": "The framework is open source; Expo Application Services have separate service plans."
@@ -5200,11 +5282,12 @@
       ],
       "documentation": "https://github.com/fastlane/fastlane",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/fastlane/fastlane",
-          "https://github.com/fastlane/fastlane"
+          "https://github.com/fastlane/fastlane",
+          "https://github.com/fastlane/fastlane/blob/master/README.md"
         ]
       },
       "notes": "iOS builds require macOS and Xcode; available actions vary by host and target."
@@ -5274,14 +5357,15 @@
       ],
       "documentation": "https://github.com/mobile-dev-inc/Maestro",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/mobile-dev-inc/Maestro",
-          "https://github.com/mobile-dev-inc/Maestro"
+          "https://github.com/mobile-dev-inc/Maestro",
+          "https://github.com/mobile-dev-inc/Maestro/blob/main/README.md"
         ]
       },
-      "notes": "Platform list describes test targets; cloud execution and host prerequisites require separate checks."
+      "notes": "Apache-2.0 testing CLI; Maestro Studio Desktop is free but proprietary; Maestro Cloud has separate pricing. Platform list describes test targets."
     },
     {
       "id": "react-native-cli",
@@ -5309,11 +5393,12 @@
       ],
       "documentation": "https://github.com/react-native-community/cli",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/react-native-community/cli",
-          "https://github.com/react-native-community/cli"
+          "https://github.com/react-native-community/cli",
+          "https://github.com/react-native-community/cli/blob/main/README.md"
         ]
       },
       "notes": "Host toolchains determine which native application targets can be built."
@@ -5379,11 +5464,12 @@
       ],
       "documentation": "https://github.com/prometheus/alertmanager",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/prometheus/alertmanager",
-          "https://github.com/prometheus/alertmanager"
+          "https://github.com/prometheus/alertmanager",
+          "https://github.com/prometheus/alertmanager/blob/main/README.md"
         ]
       }
     },
@@ -5439,7 +5525,7 @@
         "linux"
       ],
       "pricing": "free",
-      "license": "AGPL-3.0 (repository metadata)",
+      "license": "AGPL-3.0-only (Apache-2.0 exceptions)",
       "deployment": "self-hosted",
       "tags": [
         "logging",
@@ -5448,11 +5534,12 @@
       ],
       "documentation": "https://github.com/grafana/loki",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/grafana/loki",
-          "https://github.com/grafana/loki"
+          "https://github.com/grafana/loki",
+          "https://github.com/grafana/loki/blob/main/README.md"
         ]
       }
     },
@@ -5471,7 +5558,7 @@
         "linux"
       ],
       "pricing": "free",
-      "license": "AGPL-3.0 (repository metadata)",
+      "license": "AGPL-3.0-only (Apache-2.0 exceptions)",
       "deployment": "self-hosted",
       "tags": [
         "tracing",
@@ -5480,11 +5567,12 @@
       ],
       "documentation": "https://github.com/grafana/tempo",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/grafana/tempo",
-          "https://github.com/grafana/tempo"
+          "https://github.com/grafana/tempo",
+          "https://github.com/grafana/tempo/blob/main/README.md"
         ]
       }
     },
@@ -5587,7 +5675,8 @@
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/open-telemetry/opentelemetry-collector",
-          "https://github.com/open-telemetry/opentelemetry-collector"
+          "https://github.com/open-telemetry/opentelemetry-collector",
+          "https://github.com/open-telemetry/opentelemetry-collector/blob/main/README.md"
         ]
       },
       "notes": "Distinct from the existing OpenTelemetry ecosystem entry: this is the collector implementation."
@@ -5653,11 +5742,12 @@
       ],
       "documentation": "https://github.com/louislam/uptime-kuma",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/louislam/uptime-kuma",
-          "https://github.com/louislam/uptime-kuma/blob/master/LICENSE"
+          "https://github.com/louislam/uptime-kuma/blob/master/LICENSE",
+          "https://github.com/louislam/uptime-kuma/blob/master/README.md"
         ]
       }
     },
@@ -5713,7 +5803,7 @@
         "macos"
       ],
       "pricing": "free",
-      "license": "GPL-3.0 (reported; confirm exact terms)",
+      "license": "GPL-3.0-only (binary crate; components vary)",
       "deployment": "local",
       "tags": [
         "rust",
@@ -5726,7 +5816,8 @@
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/cargo-bins/cargo-binstall",
-          "https://github.com/cargo-bins/cargo-binstall/blob/main/README.md"
+          "https://github.com/cargo-bins/cargo-binstall/blob/main/README.md",
+          "https://github.com/cargo-bins/cargo-binstall/blob/main/crates/bin/Cargo.toml"
         ]
       },
       "notes": "Downloaded binary provenance and publisher trust should be assessed separately."
@@ -5862,8 +5953,8 @@
       ],
       "documentation": "https://github.com/renovatebot/renovate",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/renovatebot/renovate",
           "https://github.com/renovatebot/renovate/blob/main/docs/usage/index.md",
@@ -5931,11 +6022,13 @@
       ],
       "documentation": "https://github.com/microsoft/winget-cli",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/microsoft/winget-cli",
-          "https://github.com/microsoft/winget-cli"
+          "https://github.com/microsoft/winget-cli",
+          "https://github.com/microsoft/winget-cli/blob/master/README.md",
+          "https://github.com/microsoft/winget-cli/blob/master/LICENSE"
         ]
       }
     },
@@ -5963,11 +6056,12 @@
       ],
       "documentation": "https://github.com/open-feature/flagd",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/open-feature/flagd",
-          "https://github.com/open-feature/flagd"
+          "https://github.com/open-feature/flagd",
+          "https://github.com/open-feature/flagd/blob/main/README.md"
         ]
       }
     },
@@ -5996,11 +6090,12 @@
       ],
       "documentation": "https://github.com/Flagsmith/flagsmith",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/Flagsmith/flagsmith",
-          "https://github.com/Flagsmith/flagsmith"
+          "https://github.com/Flagsmith/flagsmith",
+          "https://github.com/Flagsmith/flagsmith/blob/main/README.md"
         ]
       }
     },
@@ -6028,11 +6123,12 @@
       ],
       "documentation": "https://github.com/thomaspoignant/go-feature-flag",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/thomaspoignant/go-feature-flag",
-          "https://github.com/thomaspoignant/go-feature-flag"
+          "https://github.com/thomaspoignant/go-feature-flag",
+          "https://github.com/thomaspoignant/go-feature-flag/blob/main/README.md"
         ]
       }
     },
@@ -6061,11 +6157,12 @@
       ],
       "documentation": "https://github.com/plausible/analytics",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/plausible/analytics",
-          "https://github.com/plausible/analytics"
+          "https://github.com/plausible/analytics",
+          "https://github.com/plausible/analytics/blob/master/README.md"
         ]
       },
       "notes": "Self-hosted community code and hosted service have different terms."
@@ -6095,11 +6192,12 @@
       ],
       "documentation": "https://github.com/umami-software/umami",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/umami-software/umami",
-          "https://github.com/umami-software/umami"
+          "https://github.com/umami-software/umami",
+          "https://github.com/umami-software/umami/blob/master/README.md"
         ]
       }
     },
@@ -6119,7 +6217,7 @@
         "web"
       ],
       "pricing": "freemium",
-      "license": "AGPL-3.0 (community code)",
+      "license": "AGPL-3.0-or-later (community code)",
       "deployment": "hybrid",
       "tags": [
         "feature-flags",
@@ -6128,11 +6226,12 @@
       ],
       "documentation": "https://github.com/Unleash/unleash",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/Unleash/unleash",
-          "https://github.com/Unleash/unleash"
+          "https://github.com/Unleash/unleash",
+          "https://github.com/Unleash/unleash/blob/main/README.md"
         ]
       }
     },
@@ -6161,16 +6260,17 @@
         "git"
       ],
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://gitleaks.io/",
           "https://github.com/gitleaks/gitleaks",
-          "https://github.com/gitleaks/gitleaks/blob/master/README.md"
+          "https://github.com/gitleaks/gitleaks/blob/master/README.md",
+          "https://github.com/gitleaks/gitleaks/blob/master/LICENSE"
         ]
       },
       "documentation": "https://github.com/gitleaks/gitleaks",
-      "notes": "The maintainer describes Gitleaks as feature-complete: no new features are planned, and future releases are intended to be security patches while development focus moves to Betterleaks. Keep under review for long-term maintenance."
+      "notes": "Maintenance mode: upstream states new features will not be merged and future releases are security patches only; maintainer focus has shifted to Betterleaks. Retained as a mature tool; evaluate a maintained alternative for new integrations."
     },
     {
       "id": "grype",
@@ -6198,11 +6298,12 @@
       ],
       "documentation": "https://github.com/anchore/grype",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/anchore/grype",
-          "https://github.com/anchore/grype/blob/main/LICENSE"
+          "https://github.com/anchore/grype/blob/main/LICENSE",
+          "https://github.com/anchore/grype/blob/main/README.md"
         ]
       }
     },
@@ -6304,10 +6405,11 @@
       ],
       "documentation": "https://github.com/anchore/syft",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
-          "https://github.com/anchore/syft"
+          "https://github.com/anchore/syft",
+          "https://github.com/anchore/syft/blob/main/README.md"
         ]
       }
     },
@@ -6361,7 +6463,7 @@
         "windows"
       ],
       "pricing": "free",
-      "license": "GPL-2.0 (repository metadata)",
+      "license": "GPL-2.0 (licence text; exact grant may vary by file)",
       "deployment": "local",
       "tags": [
         "windows",
@@ -6370,11 +6472,13 @@
       ],
       "documentation": "https://github.com/AutoHotkey/AutoHotkey",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/AutoHotkey/AutoHotkey",
-          "https://github.com/AutoHotkey/AutoHotkey"
+          "https://github.com/AutoHotkey/AutoHotkey",
+          "https://github.com/AutoHotkey/AutoHotkey/blob/alpha/README.md",
+          "https://github.com/AutoHotkey/AutoHotkey/blob/alpha/license.txt"
         ]
       }
     },
@@ -6504,11 +6608,12 @@
       ],
       "documentation": "https://github.com/charmbracelet/gum",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/charmbracelet/gum",
-          "https://api.github.com/repos/charmbracelet/gum"
+          "https://api.github.com/repos/charmbracelet/gum",
+          "https://github.com/charmbracelet/gum/blob/main/README.md"
         ]
       }
     },
@@ -6538,10 +6643,11 @@
       ],
       "documentation": "https://github.com/jqlang/jq",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
-          "https://github.com/jqlang/jq"
+          "https://github.com/jqlang/jq",
+          "https://github.com/jqlang/jq/blob/master/README.md"
         ]
       },
       "notes": "Core is MIT; documentation uses CC BY 3.0 and bundled decNumber code uses the ICU licence."
@@ -6803,7 +6909,7 @@
       "repository": "https://github.com/dequelabs/axe-core",
       "kind": "library",
       "platforms": [
-        "any"
+        "web"
       ],
       "pricing": "free",
       "license": "MPL-2.0",
@@ -6815,14 +6921,15 @@
       ],
       "documentation": "https://github.com/dequelabs/axe-core",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/dequelabs/axe-core",
-          "https://github.com/dequelabs/axe-core"
+          "https://github.com/dequelabs/axe-core",
+          "https://github.com/dequelabs/axe-core/blob/develop/README.md"
         ]
       },
-      "notes": "Automated checks complement rather than replace manual accessibility testing."
+      "notes": "Core browser testing engine only; commercial Axe products separate. Automated checks complement manual accessibility testing."
     },
     {
       "id": "cargo-llvm-cov",
@@ -6850,14 +6957,14 @@
       ],
       "documentation": "https://github.com/taiki-e/cargo-llvm-cov/blob/main/README.md",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/taiki-e/cargo-llvm-cov",
           "https://github.com/taiki-e/cargo-llvm-cov/blob/main/README.md"
         ]
       },
-      "notes": "Supported instrumentation targets and LLVM versions depend on the Rust toolchain."
+      "notes": "Supported instrumentation targets vary by Rust/LLVM version. Upstream documents Windows GNU and ARM64 MSVC default-setup exceptions."
     },
     {
       "id": "k6",
@@ -6980,7 +7087,7 @@
         "macos"
       ],
       "pricing": "free",
-      "license": "LGPL-3.0",
+      "license": "LGPL-3.0-only",
       "deployment": "local",
       "tags": [
         "accessibility",
@@ -6989,11 +7096,12 @@
       ],
       "documentation": "https://github.com/pa11y/pa11y",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/pa11y/pa11y",
-          "https://github.com/pa11y/pa11y"
+          "https://github.com/pa11y/pa11y",
+          "https://github.com/pa11y/pa11y/blob/main/README.md"
         ]
       }
     },
@@ -7093,11 +7201,12 @@
       ],
       "documentation": "https://github.com/schemathesis/schemathesis",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/schemathesis/schemathesis",
-          "https://api.github.com/repos/schemathesis/schemathesis"
+          "https://api.github.com/repos/schemathesis/schemathesis",
+          "https://github.com/schemathesis/schemathesis/blob/master/README.md"
         ]
       }
     },
@@ -7164,11 +7273,13 @@
       ],
       "documentation": "https://github.com/Shopify/toxiproxy",
       "verification": {
-        "status": "needs-review",
-        "checked_on": "2026-12-09",
+        "status": "verified",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/Shopify/toxiproxy",
-          "https://api.github.com/repos/Shopify/toxiproxy"
+          "https://api.github.com/repos/Shopify/toxiproxy",
+          "https://github.com/Shopify/toxiproxy/blob/main/README.md",
+          "https://github.com/Shopify/toxiproxy/blob/main/LICENSE"
         ]
       }
     },
@@ -7292,7 +7403,9 @@
       "repository": "https://github.com/django/django",
       "kind": "framework",
       "platforms": [
-        "any"
+        "windows",
+        "linux",
+        "macos"
       ],
       "pricing": "free",
       "license": "BSD-3-Clause",
@@ -7302,15 +7415,18 @@
         "web",
         "orm"
       ],
-      "documentation": "https://github.com/django/django",
+      "documentation": "https://docs.djangoproject.com/en/stable/",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/django/django",
-          "https://github.com/django/django"
+          "https://github.com/django/django",
+          "https://github.com/django/django/blob/main/README.rst",
+          "https://github.com/django/django/blob/main/LICENSE"
         ]
-      }
+      },
+      "notes": "Supported Python runtime and production deployment requirements vary."
     },
     {
       "id": "express",
@@ -7507,7 +7623,9 @@
       "repository": "https://github.com/nestjs/nest",
       "kind": "framework",
       "platforms": [
-        "any"
+        "windows",
+        "linux",
+        "macos"
       ],
       "pricing": "free",
       "license": "MIT",
@@ -7519,13 +7637,16 @@
       ],
       "documentation": "https://github.com/nestjs/nest",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/nestjs/nest",
-          "https://github.com/nestjs/nest"
+          "https://github.com/nestjs/nest",
+          "https://github.com/nestjs/nest/blob/master/package.json",
+          "https://github.com/nestjs/nest/blob/master/LICENSE"
         ]
-      }
+      },
+      "notes": "Requires a supported Node.js/TypeScript environment."
     },
     {
       "id": "sveltekit",
