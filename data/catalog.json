@@ -953,6 +953,42 @@
       "notes": "Swagger Editor is Apache-2.0 licensed and can be used in the browser or self-hosted with the official Docker image. The repository includes a NOTICE file for third-party components."
     },
     {
+      "id": "xh",
+      "name": "xh",
+      "category": "api-development",
+      "description": {
+        "en": "Send HTTP requests using a concise HTTPie-style command-line syntax and inspect formatted responses.",
+        "ru": "Отправка HTTP-запросов с кратким синтаксисом в стиле HTTPie и просмотр форматированных ответов."
+      },
+      "website": "https://github.com/ducaale/xh",
+      "repository": "https://github.com/ducaale/xh",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "android"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "http",
+        "api",
+        "cli"
+      ],
+      "documentation": "https://github.com/ducaale/xh/blob/master/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/ducaale/xh",
+          "https://github.com/ducaale/xh/blob/master/README.md",
+          "https://github.com/ducaale/xh/blob/master/Cargo.toml"
+        ]
+      }
+    },
+    {
       "id": "bazel",
       "name": "Bazel",
       "category": "build-systems",
@@ -1657,6 +1693,41 @@
       }
     },
     {
+      "id": "usage",
+      "name": "Usage",
+      "category": "cli-development",
+      "description": {
+        "en": "Define CLI interfaces in a portable specification and generate completions, documentation and validation.",
+        "ru": "Описание интерфейсов командной строки в переносимой спецификации с генерацией автодополнения, документации и проверок."
+      },
+      "website": "https://usage.jdx.dev/",
+      "repository": "https://github.com/jdx/usage",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "cli",
+        "specification",
+        "shell-completion"
+      ],
+      "documentation": "https://github.com/jdx/usage/blob/main/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/jdx/usage",
+          "https://github.com/jdx/usage/blob/main/README.md",
+          "https://github.com/jdx/usage/releases/tag/v7.6.0"
+        ]
+      }
+    },
+    {
       "id": "biome",
       "name": "Biome",
       "category": "code-quality",
@@ -2054,6 +2125,42 @@
           "https://github.com/tamasfe/taplo/releases/tag/0.10.0"
         ]
       }
+    },
+    {
+      "id": "tokei",
+      "name": "Tokei",
+      "category": "code-quality",
+      "description": {
+        "en": "Count lines of code, comments and blanks by programming language across a repository.",
+        "ru": "Подсчёт строк кода, комментариев и пустых строк по языкам программирования в репозитории."
+      },
+      "website": "https://github.com/XAMPPRocky/tokei",
+      "repository": "https://github.com/XAMPPRocky/tokei",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT OR Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "code-metrics",
+        "statistics",
+        "rust"
+      ],
+      "documentation": "https://github.com/XAMPPRocky/tokei/blob/master/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/XAMPPRocky/tokei",
+          "https://github.com/XAMPPRocky/tokei/blob/master/README.md",
+          "https://github.com/XAMPPRocky/tokei/blob/master/Cargo.toml"
+        ]
+      },
+      "notes": "Line counts describe project size, not code quality or developer productivity."
     },
     {
       "id": "ty",
@@ -3037,6 +3144,42 @@
       }
     },
     {
+      "id": "duf",
+      "name": "duf",
+      "category": "debugging-profiling",
+      "description": {
+        "en": "Inspect disk usage and available filesystem space in a readable terminal table.",
+        "ru": "Просмотр использования дисков и свободного места файловых систем в читаемой таблице терминала."
+      },
+      "website": "https://github.com/muesli/duf",
+      "repository": "https://github.com/muesli/duf",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "android"
+      ],
+      "pricing": "free",
+      "license": "MIT (main code; bundled portions have separate notices)",
+      "deployment": "local",
+      "tags": [
+        "disk",
+        "system-monitoring",
+        "cli"
+      ],
+      "documentation": "https://github.com/muesli/duf/blob/master/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/muesli/duf",
+          "https://github.com/muesli/duf/blob/master/README.md",
+          "https://github.com/muesli/duf/blob/master/LICENSE"
+        ]
+      }
+    },
+    {
       "id": "gdb",
       "name": "GDB",
       "category": "debugging-profiling",
@@ -3070,6 +3213,42 @@
       },
       "documentation": "https://www.sourceware.org/gdb/documentation/",
       "notes": "GDB is GPL-3.0-or-later. The official manual documents supported targets and host configurations; availability depends on the target/host build."
+    },
+    {
+      "id": "hexyl",
+      "name": "hexyl",
+      "category": "debugging-profiling",
+      "description": {
+        "en": "Inspect binary files with a colour-coded hexadecimal viewer in the terminal.",
+        "ru": "Исследование бинарных файлов в терминале с цветным шестнадцатеричным представлением."
+      },
+      "website": "https://github.com/sharkdp/hexyl",
+      "repository": "https://github.com/sharkdp/hexyl",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT OR Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "binary",
+        "hex",
+        "debugging"
+      ],
+      "documentation": "https://github.com/sharkdp/hexyl/blob/master/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/sharkdp/hexyl",
+          "https://github.com/sharkdp/hexyl/blob/master/README.md",
+          "https://github.com/sharkdp/hexyl/blob/master/Cargo.toml",
+          "https://github.com/sharkdp/hexyl/releases/tag/v0.17.0"
+        ]
+      }
     },
     {
       "id": "hyperfine",
@@ -5265,6 +5444,40 @@
       "notes": "The linked curriculum repository is licensed CC BY-NC-SA 4.0; the main website source code is MIT. Curriculum content is restricted from commercial reuse without permission."
     },
     {
+      "id": "tldr-pages",
+      "name": "tldr pages",
+      "category": "learning-references",
+      "description": {
+        "en": "Read community-maintained concise command examples for common command-line tools.",
+        "ru": "Чтение кратких примеров использования распространённых команд, поддерживаемых сообществом."
+      },
+      "website": "https://tldr.sh/",
+      "repository": "https://github.com/tldr-pages/tldr",
+      "kind": "documentation",
+      "platforms": [
+        "any"
+      ],
+      "pricing": "free",
+      "license": "CC-BY-4.0 (content); MIT (scripts)",
+      "deployment": "hybrid",
+      "tags": [
+        "cheatsheets",
+        "cli",
+        "reference"
+      ],
+      "documentation": "https://github.com/tldr-pages/tldr/blob/main/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/tldr-pages/tldr",
+          "https://github.com/tldr-pages/tldr/blob/main/README.md",
+          "https://github.com/tldr-pages/tldr/blob/main/LICENSE.md"
+        ]
+      },
+      "notes": "This entry is the documentation collection; client software has separate licences."
+    },
+    {
       "id": "expo",
       "name": "Expo",
       "category": "mobile-development",
@@ -6562,6 +6775,78 @@
       }
     },
     {
+      "id": "broot",
+      "name": "broot",
+      "category": "terminal-cli",
+      "description": {
+        "en": "Explore directory trees interactively, filter file names and navigate large project directories.",
+        "ru": "Интерактивный просмотр деревьев каталогов, фильтрация имён файлов и навигация по большим проектам."
+      },
+      "website": "https://dystroy.org/broot/",
+      "repository": "https://github.com/Canop/broot",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "files",
+        "navigation",
+        "tui"
+      ],
+      "documentation": "https://dystroy.org/broot/documentation/installation/",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/Canop/broot",
+          "https://github.com/Canop/broot/blob/main/README.md",
+          "https://github.com/Canop/broot/blob/main/Cargo.toml",
+          "https://dystroy.org/broot/documentation/installation/"
+        ]
+      },
+      "notes": "Shell integration and optional features may differ by platform."
+    },
+    {
+      "id": "eza",
+      "name": "eza",
+      "category": "terminal-cli",
+      "description": {
+        "en": "List files with readable metadata, tree views, Git status and configurable terminal output.",
+        "ru": "Просмотр файлов с читаемыми метаданными, деревом каталогов, статусом Git и настраиваемым выводом."
+      },
+      "website": "https://eza.rocks/",
+      "repository": "https://github.com/eza-community/eza",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "EUPL-1.2",
+      "deployment": "local",
+      "tags": [
+        "files",
+        "terminal",
+        "ls"
+      ],
+      "documentation": "https://github.com/eza-community/eza/blob/main/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/eza-community/eza",
+          "https://github.com/eza-community/eza/blob/main/README.md",
+          "https://github.com/eza-community/eza/blob/main/INSTALL.md"
+        ]
+      }
+    },
+    {
       "id": "fd",
       "name": "fd",
       "category": "terminal-cli",
@@ -6627,6 +6912,41 @@
         ]
       },
       "documentation": "https://junegunn.github.io/fzf/"
+    },
+    {
+      "id": "glow",
+      "name": "Glow",
+      "category": "terminal-cli",
+      "description": {
+        "en": "Render and browse Markdown documents with styled terminal output.",
+        "ru": "Просмотр Markdown-документов со стилизованным выводом непосредственно в терминале."
+      },
+      "website": "https://github.com/charmbracelet/glow",
+      "repository": "https://github.com/charmbracelet/glow",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "markdown",
+        "documentation",
+        "terminal"
+      ],
+      "documentation": "https://github.com/charmbracelet/glow/blob/main/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/charmbracelet/glow",
+          "https://github.com/charmbracelet/glow/blob/main/README.md",
+          "https://github.com/charmbracelet/glow/blob/main/LICENSE"
+        ]
+      }
     },
     {
       "id": "gum",
@@ -6847,6 +7167,77 @@
       "notes": "Starship supports Windows, Linux, macOS, Android via Termux, and additional BSD platforms; the catalogue's platform list includes the main documented desktop/mobile targets."
     },
     {
+      "id": "tlrc",
+      "name": "tlrc",
+      "category": "terminal-cli",
+      "description": {
+        "en": "Look up concise tldr command examples using the official Rust terminal client.",
+        "ru": "Поиск кратких примеров команд tldr через официальный терминальный клиент на Rust."
+      },
+      "website": "https://github.com/tldr-pages/tlrc",
+      "repository": "https://github.com/tldr-pages/tlrc",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "cheatsheets",
+        "cli",
+        "rust"
+      ],
+      "documentation": "https://github.com/tldr-pages/tlrc/blob/main/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/tldr-pages/tlrc",
+          "https://github.com/tldr-pages/tlrc/blob/main/README.md"
+        ]
+      },
+      "notes": "Client is MIT; the downloaded tldr content is CC BY 4.0."
+    },
+    {
+      "id": "vivid",
+      "name": "vivid",
+      "category": "terminal-cli",
+      "description": {
+        "en": "Generate themeable LS_COLORS settings based on a database of file types.",
+        "ru": "Генерация настраиваемых цветовых схем LS_COLORS на основе базы типов файлов."
+      },
+      "website": "https://github.com/sharkdp/vivid",
+      "repository": "https://github.com/sharkdp/vivid",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT OR Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "shell",
+        "themes",
+        "configuration"
+      ],
+      "documentation": "https://github.com/sharkdp/vivid/blob/master/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/sharkdp/vivid",
+          "https://github.com/sharkdp/vivid/blob/master/README.md",
+          "https://github.com/sharkdp/vivid/releases/tag/v0.11.1"
+        ]
+      },
+      "notes": "Requires a compatible shell or file-listing tool to use generated colour settings."
+    },
+    {
       "id": "wezterm",
       "name": "WezTerm",
       "category": "terminal-cli",
@@ -6912,6 +7303,79 @@
         ]
       },
       "documentation": "https://learn.microsoft.com/en-us/windows/terminal/"
+    },
+    {
+      "id": "yazi",
+      "name": "Yazi",
+      "category": "terminal-cli",
+      "description": {
+        "en": "Navigate and manage files in an asynchronous terminal file manager with previews and plugins.",
+        "ru": "Навигация и управление файлами в асинхронном терминальном менеджере с предпросмотром и плагинами."
+      },
+      "website": "https://yazi-rs.github.io/",
+      "repository": "https://github.com/sxyazi/yazi",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "file-manager",
+        "tui",
+        "terminal"
+      ],
+      "documentation": "https://github.com/sxyazi/yazi/blob/main/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/sxyazi/yazi",
+          "https://github.com/sxyazi/yazi/blob/main/README.md",
+          "https://github.com/sxyazi/yazi/blob/main/Cargo.toml",
+          "https://github.com/sxyazi/yazi/releases/tag/v26.9.1"
+        ]
+      },
+      "notes": "Preview capabilities depend on terminal and installed helpers."
+    },
+    {
+      "id": "yq",
+      "name": "yq (Mike Farah)",
+      "category": "terminal-cli",
+      "description": {
+        "en": "Query, edit and convert YAML and other structured data formats using a jq-like expression language.",
+        "ru": "Запросы, редактирование и преобразование YAML и других структурированных форматов с выражениями в стиле jq."
+      },
+      "website": "https://mikefarah.gitbook.io/yq/",
+      "repository": "https://github.com/mikefarah/yq",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT",
+      "deployment": "local",
+      "tags": [
+        "yaml",
+        "configuration",
+        "data"
+      ],
+      "documentation": "https://github.com/mikefarah/yq/blob/master/README.md",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/mikefarah/yq",
+          "https://github.com/mikefarah/yq/blob/master/README.md",
+          "https://github.com/mikefarah/yq/blob/master/LICENSE"
+        ]
+      },
+      "notes": "This is the Go-based Mike Farah implementation, not the Python yq wrapper."
     },
     {
       "id": "zoxide",

@@ -15,10 +15,10 @@ The roadmap prioritises catalogue quality and maintainability before building a 
 
 - [x] Review every seed entry against official product and licensing sources.
 - [ ] Add missing documentation links and material limitations.
-- [x] Expand the catalogue to at least 150 selected entries (209; metadata audit complete).
+- [x] Expand the catalogue to at least 150 selected entries (222; metadata audit complete).
 - [x] Add additional categories only where the taxonomy needs them.
 - [x] Reach the follow-up numerical target of 200 entries.
-- [ ] Reach 300 entries while reviewing the existing catalogue.
+- [ ] Reach 300 entries while reviewing the existing catalogue (222/300; no flagged metadata backlog).
 - [x] Introduce a review date and maintenance-status policy.
 - [x] Re-audit all 97 flagged entries and document individual findings.
 - [x] Resolve all remaining flagged metadata questions within the catalogue audit scope.

@@ -4,6 +4,10 @@ All notable catalogue and project changes are documented here.
 
 ## [Unreleased]
 
+### Verified expansion batch 6
+- Added 13 source-reviewed CLI, API, binary inspection, code metrics and reference tools; catalogue now contains 222 entries across 29 categories.
+- Recorded licences, installation evidence and scope distinctions before inclusion. All 222 entries have verified metadata; no verification backlog introduced.
+
 ### Full flagged-entry follow-up
 - Reviewed and resolved all 97 previously flagged records (78 initial resolutions and 19 targeted follow-ups); 209/209 entries now have source-backed verified metadata. Added a per-entry source and decision report.
 - Updated Cursor to Grok Build while retaining its stable ID. Marked Continue as legacy and clarified DevDocs/Gitleaks maintenance and GitButler licensing/pricing.

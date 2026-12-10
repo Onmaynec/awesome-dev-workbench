@@ -8,10 +8,10 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 209 |
+| Verified | 222 |
 | Needs review | 0 |
 | Pending | 0 |
-| **Total** | **209** |
+| **Total** | **222** |
 
 The machine-readable status and source URLs are stored on each entry in [`data/catalog.json`](../data/catalog.json). The validator enforces that reviewed entries include a date and at least one HTTPS source.
 
@@ -280,6 +280,10 @@ Added nine Rust and WebAssembly developer tools. All upstream repositories were 
 
 Reviewed all 97 previously flagged entries; 78 resolved in the first pass and the other 19 after targeted source checks. All 209 catalogue entries now have verified metadata within the audit scope. See the [individual audit report](audits/2026-12-10.md) for all results and sources. The earlier tables are historical snapshots; the current status is shown at the top and in the JSON catalogue. A verified maintenance warning is not a claim of active maintenance.
 
+## Verified expansion batch 6 — 2026-12-10
+
+Added 13 tools without creating verification debt. See [source evidence for each addition](audits/2026-12-10-expansion-6.md). The prior 97-entry follow-up report is a historical snapshot; the current catalogue has 222 verified entries.
+
 ## Audit rules
 
 - Prefer official project documentation, source repositories, and licence files.
@@ -293,5 +297,5 @@ Reviewed all 97 previously flagged entries; 78 resolved in the first pass and th
 
 - No outstanding flagged metadata questions remain as of 2026-12-10. See the [completed follow-up audit](audits/2026-12-10.md).
 - The maintenance/product-identity decisions are recorded in the audit report and tracked in [Issue #6](https://github.com/Onmaynec/awesome-dev-workbench/issues/6).
-- The expansion acceptance criteria are tracked in [Issue #2](https://github.com/Onmaynec/awesome-dev-workbench/issues/2). Catalogue size remains 209; this audit added no entries.
+- The expansion acceptance criteria are tracked in [Issue #2](https://github.com/Onmaynec/awesome-dev-workbench/issues/2). Catalogue size is now 222 after verified expansion batch 6.
 - Re-review changed upstream terms, release targets and maintenance signals in future passes. Verified is a source-backed metadata status, not a security or execution guarantee.
