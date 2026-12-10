@@ -249,12 +249,12 @@
     {
       "id": "mobile-development",
       "name": {
-        "en": "Mobile Development",
-        "ru": "Мобильная разработка"
+        "en": "Mobile & Desktop App Development",
+        "ru": "Мобильная и настольная разработка"
       },
       "description": {
-        "en": "Frameworks, build and release tooling, and mobile application testing.",
-        "ru": "Фреймворки, инструменты сборки, выпуска и тестирования мобильных приложений."
+        "en": "Frameworks, build and release tooling, and mobile/desktop application testing.",
+        "ru": "Фреймворки, инструменты сборки, выпуска и тестирования мобильных и настольных приложений."
       }
     },
     {
@@ -1165,6 +1165,40 @@
       "documentation": "https://vite.dev/guide/"
     },
     {
+      "id": "wasm-tools",
+      "name": "wasm-tools",
+      "category": "build-systems",
+      "description": {
+        "en": "Inspect, validate, transform and generate low-level WebAssembly modules and components.",
+        "ru": "Исследование, проверка, преобразование и генерация низкоуровневых модулей и компонентов WebAssembly."
+      },
+      "website": "https://github.com/bytecodealliance/wasm-tools",
+      "repository": "https://github.com/bytecodealliance/wasm-tools",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0 (reported; exceptions require review)",
+      "deployment": "local",
+      "tags": [
+        "webassembly",
+        "wasm",
+        "toolchain"
+      ],
+      "documentation": "https://github.com/bytecodealliance/wasm-tools/blob/main/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/bytecodealliance/wasm-tools",
+          "https://github.com/bytecodealliance/wasm-tools/blob/main/README.md"
+        ]
+      }
+    },
+    {
       "id": "watchexec",
       "name": "watchexec",
       "category": "build-systems",
@@ -1611,6 +1645,41 @@
       },
       "documentation": "https://biomejs.dev/installation/install-biome/",
       "notes": "Biome offers standalone binaries for Windows, macOS, Linux, and Android Termux; the standalone executable does not require Node.js."
+    },
+    {
+      "id": "clippy",
+      "name": "Clippy",
+      "category": "code-quality",
+      "description": {
+        "en": "Lint Rust code for correctness, style, complexity and performance issues.",
+        "ru": "Анализ Rust-кода для выявления проблем корректности, стиля, сложности и производительности."
+      },
+      "website": "https://doc.rust-lang.org/clippy/",
+      "repository": "https://github.com/rust-lang/rust-clippy",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT OR Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "rust",
+        "linting",
+        "static-analysis"
+      ],
+      "documentation": "https://doc.rust-lang.org/clippy/",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/rust-lang/rust-clippy",
+          "https://github.com/rust-lang/rust-clippy/blob/main/README.md"
+        ]
+      },
+      "notes": "Available as a Rust toolchain component on supported targets."
     },
     {
       "id": "eslint",
@@ -3910,6 +3979,40 @@
       "notes": "Docusaurus software is MIT-licensed. Documentation files in the repository are separately licensed under CC BY 4.0."
     },
     {
+      "id": "mdbook",
+      "name": "mdBook",
+      "category": "documentation-diagrams",
+      "description": {
+        "en": "Generate browsable technical books and documentation from Markdown chapters.",
+        "ru": "Генерация технических книг и документации из глав Markdown."
+      },
+      "website": "https://rust-lang.github.io/mdBook/",
+      "repository": "https://github.com/rust-lang/mdBook",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MPL-2.0",
+      "deployment": "local",
+      "tags": [
+        "markdown",
+        "documentation",
+        "rust"
+      ],
+      "documentation": "https://rust-lang.github.io/mdBook/",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/rust-lang/mdBook",
+          "https://github.com/rust-lang/mdBook/blob/main/README.md"
+        ]
+      }
+    },
+    {
       "id": "mermaid",
       "name": "Mermaid",
       "category": "documentation-diagrams",
@@ -4154,6 +4257,41 @@
       },
       "documentation": "https://neovim.io/doc/user/",
       "notes": "Neovim is primarily Apache-2.0 licensed; contributions copied from Vim retain the Vim licence unless separately relicensed."
+    },
+    {
+      "id": "rust-analyzer",
+      "name": "rust-analyzer",
+      "category": "editors-ides",
+      "description": {
+        "en": "Language server for Rust with code completion, navigation, diagnostics and refactoring.",
+        "ru": "Языковой сервер Rust с автодополнением, навигацией, диагностикой и рефакторингом."
+      },
+      "website": "https://rust-analyzer.github.io/",
+      "repository": "https://github.com/rust-lang/rust-analyzer",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT OR Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "rust",
+        "language-server",
+        "ide"
+      ],
+      "documentation": "https://rust-analyzer.github.io/book/installation.html",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/rust-lang/rust-analyzer",
+          "https://github.com/rust-lang/rust-analyzer/blob/master/README.md"
+        ]
+      },
+      "notes": "Requires a compatible editor client and Rust toolchain."
     },
     {
       "id": "vscode",
@@ -4796,6 +4934,42 @@
       "documentation": "https://doc.rust-lang.org/"
     },
     {
+      "id": "wasmtime",
+      "name": "Wasmtime",
+      "category": "languages-runtimes",
+      "description": {
+        "en": "Execute WebAssembly modules and components with a standalone runtime or embedding API.",
+        "ru": "Выполнение модулей и компонентов WebAssembly через отдельную среду или API встраивания."
+      },
+      "website": "https://wasmtime.dev/",
+      "repository": "https://github.com/bytecodealliance/wasmtime",
+      "kind": "runtime",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "Apache-2.0 WITH LLVM-exception",
+      "deployment": "local",
+      "tags": [
+        "webassembly",
+        "wasm",
+        "runtime"
+      ],
+      "documentation": "https://docs.wasmtime.dev/cli-install.html",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/bytecodealliance/wasmtime",
+          "https://github.com/bytecodealliance/wasmtime/blob/main/README.md",
+          "https://github.com/bytecodealliance/wasmtime/blob/main/LICENSE"
+        ]
+      },
+      "notes": "Host architecture and WebAssembly proposal support vary."
+    },
+    {
       "id": "devdocs",
       "name": "DevDocs",
       "category": "learning-references",
@@ -5145,6 +5319,43 @@
       "notes": "Host toolchains determine which native application targets can be built."
     },
     {
+      "id": "tauri",
+      "name": "Tauri",
+      "category": "mobile-development",
+      "description": {
+        "en": "Build desktop and mobile applications using a web frontend and a Rust backend.",
+        "ru": "Разработка настольных и мобильных приложений с веб-интерфейсом и backend на Rust."
+      },
+      "website": "https://tauri.app/",
+      "repository": "https://github.com/tauri-apps/tauri",
+      "kind": "framework",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "pricing": "free",
+      "license": "MIT or MIT/Apache-2.0 (component-specific)",
+      "deployment": "local",
+      "tags": [
+        "rust",
+        "desktop",
+        "mobile"
+      ],
+      "documentation": "https://v2.tauri.app/start/prerequisites/",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/tauri-apps/tauri",
+          "https://github.com/tauri-apps/tauri/blob/dev/README.md"
+        ]
+      },
+      "notes": "Platform list describes application targets; native SDKs and system webview prerequisites vary."
+    },
+    {
       "id": "alertmanager",
       "name": "Alertmanager",
       "category": "monitoring-observability",
@@ -5449,6 +5660,76 @@
           "https://github.com/louislam/uptime-kuma/blob/master/LICENSE"
         ]
       }
+    },
+    {
+      "id": "cargo",
+      "name": "Cargo",
+      "category": "package-management",
+      "description": {
+        "en": "Manage Rust packages, dependencies, builds, tests and publishing workflows.",
+        "ru": "Управление пакетами Rust, зависимостями, сборками, тестами и публикацией."
+      },
+      "website": "https://doc.rust-lang.org/cargo/",
+      "repository": "https://github.com/rust-lang/cargo",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT OR Apache-2.0 (core)",
+      "deployment": "local",
+      "tags": [
+        "rust",
+        "package-manager",
+        "build"
+      ],
+      "documentation": "https://doc.rust-lang.org/cargo/",
+      "verification": {
+        "status": "verified",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/rust-lang/cargo",
+          "https://github.com/rust-lang/cargo/blob/master/README.md"
+        ]
+      },
+      "notes": "Binary distributions include third-party components with separate licences."
+    },
+    {
+      "id": "cargo-binstall",
+      "name": "cargo-binstall",
+      "category": "package-management",
+      "description": {
+        "en": "Install precompiled Rust CLI binaries when suitable artifacts are available, with source-build fallback.",
+        "ru": "Установка готовых бинарных Rust-утилит при наличии подходящих артефактов с резервной сборкой из исходников."
+      },
+      "website": "https://github.com/cargo-bins/cargo-binstall",
+      "repository": "https://github.com/cargo-bins/cargo-binstall",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "GPL-3.0 (reported; confirm exact terms)",
+      "deployment": "local",
+      "tags": [
+        "rust",
+        "cargo",
+        "binary-installation"
+      ],
+      "documentation": "https://github.com/cargo-bins/cargo-binstall/blob/main/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/cargo-bins/cargo-binstall",
+          "https://github.com/cargo-bins/cargo-binstall/blob/main/README.md"
+        ]
+      },
+      "notes": "Downloaded binary provenance and publisher trust should be assessed separately."
     },
     {
       "id": "mise",
@@ -6352,7 +6633,7 @@
         "macos"
       ],
       "pricing": "free",
-      "license": "Unlicense OR MIT",
+      "license": "MIT OR Unlicense",
       "deployment": "local",
       "tags": [
         "search",
@@ -6361,11 +6642,12 @@
       ],
       "verification": {
         "status": "verified",
-        "checked_on": "2026-12-09",
+        "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/BurntSushi/ripgrep",
           "https://github.com/BurntSushi/ripgrep/blob/master/FAQ.md",
-          "https://github.com/BurntSushi/ripgrep/blob/master/Cargo.toml"
+          "https://github.com/BurntSushi/ripgrep/blob/master/Cargo.toml",
+          "https://github.com/BurntSushi/ripgrep/blob/master/README.md"
         ]
       },
       "documentation": "https://github.com/BurntSushi/ripgrep#installation",
@@ -6541,6 +6823,41 @@
         ]
       },
       "notes": "Automated checks complement rather than replace manual accessibility testing."
+    },
+    {
+      "id": "cargo-llvm-cov",
+      "name": "cargo-llvm-cov",
+      "category": "testing-qa",
+      "description": {
+        "en": "Generate Rust test coverage reports using LLVM source-based instrumentation.",
+        "ru": "Генерация отчётов покрытия тестами Rust-кода через инструментацию LLVM."
+      },
+      "website": "https://github.com/taiki-e/cargo-llvm-cov",
+      "repository": "https://github.com/taiki-e/cargo-llvm-cov",
+      "kind": "cli",
+      "platforms": [
+        "windows",
+        "linux",
+        "macos"
+      ],
+      "pricing": "free",
+      "license": "MIT OR Apache-2.0",
+      "deployment": "local",
+      "tags": [
+        "rust",
+        "coverage",
+        "testing"
+      ],
+      "documentation": "https://github.com/taiki-e/cargo-llvm-cov/blob/main/README.md",
+      "verification": {
+        "status": "needs-review",
+        "checked_on": "2026-12-10",
+        "sources": [
+          "https://api.github.com/repos/taiki-e/cargo-llvm-cov",
+          "https://github.com/taiki-e/cargo-llvm-cov/blob/main/README.md"
+        ]
+      },
+      "notes": "Supported instrumentation targets and LLVM versions depend on the Rust toolchain."
     },
     {
       "id": "k6",
@@ -6903,25 +7220,29 @@
       "repository": "https://github.com/actix/actix-web",
       "kind": "framework",
       "platforms": [
-        "any"
+        "windows",
+        "linux",
+        "macos"
       ],
       "pricing": "free",
-      "license": "Apache-2.0 (repository metadata; confirm dual licence)",
+      "license": "MIT OR Apache-2.0",
       "deployment": "local",
       "tags": [
         "rust",
         "http",
         "backend"
       ],
-      "documentation": "https://github.com/actix/actix-web",
+      "documentation": "https://docs.rs/actix-web",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/actix/actix-web",
-          "https://github.com/actix/actix-web"
+          "https://github.com/actix/actix-web",
+          "https://github.com/actix/actix-web/blob/main/README.md"
         ]
-      }
+      },
+      "notes": "Requires a supported Rust toolchain; TLS support depends on selected features."
     },
     {
       "id": "axum",
@@ -6935,7 +7256,9 @@
       "repository": "https://github.com/tokio-rs/axum",
       "kind": "framework",
       "platforms": [
-        "any"
+        "windows",
+        "linux",
+        "macos"
       ],
       "pricing": "free",
       "license": "MIT",
@@ -6945,15 +7268,17 @@
         "http",
         "backend"
       ],
-      "documentation": "https://github.com/tokio-rs/axum",
+      "documentation": "https://docs.rs/axum",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/tokio-rs/axum",
-          "https://github.com/tokio-rs/axum"
+          "https://github.com/tokio-rs/axum",
+          "https://github.com/tokio-rs/axum/blob/main/README.md"
         ]
-      }
+      },
+      "notes": "Requires a supported Rust/Tokio environment; minimum Rust version is specified in Cargo.toml."
     },
     {
       "id": "django",
@@ -6999,7 +7324,9 @@
       "repository": "https://github.com/expressjs/express",
       "kind": "framework",
       "platforms": [
-        "any"
+        "windows",
+        "linux",
+        "macos"
       ],
       "pricing": "free",
       "license": "MIT",
@@ -7009,15 +7336,17 @@
         "http",
         "middleware"
       ],
-      "documentation": "https://github.com/expressjs/express",
+      "documentation": "https://expressjs.com/",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/expressjs/express",
-          "https://github.com/expressjs/express"
+          "https://github.com/expressjs/express",
+          "https://github.com/expressjs/express/blob/master/Readme.md"
         ]
-      }
+      },
+      "notes": "Requires a supported Node.js runtime."
     },
     {
       "id": "fastapi",
@@ -7031,7 +7360,9 @@
       "repository": "https://github.com/fastapi/fastapi",
       "kind": "framework",
       "platforms": [
-        "any"
+        "windows",
+        "linux",
+        "macos"
       ],
       "pricing": "free",
       "license": "MIT",
@@ -7041,15 +7372,18 @@
         "api",
         "backend"
       ],
-      "documentation": "https://github.com/fastapi/fastapi",
+      "documentation": "https://fastapi.tiangolo.com/",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/fastapi/fastapi",
-          "https://github.com/fastapi/fastapi"
+          "https://github.com/fastapi/fastapi",
+          "https://github.com/fastapi/fastapi/blob/master/README.md",
+          "https://github.com/fastapi/fastapi/blob/master/LICENSE"
         ]
-      }
+      },
+      "notes": "Requires a supported Python environment; hosting costs are separate."
     },
     {
       "id": "flask",
@@ -7063,7 +7397,9 @@
       "repository": "https://github.com/pallets/flask",
       "kind": "framework",
       "platforms": [
-        "any"
+        "windows",
+        "linux",
+        "macos"
       ],
       "pricing": "free",
       "license": "BSD-3-Clause",
@@ -7073,15 +7409,18 @@
         "web",
         "backend"
       ],
-      "documentation": "https://github.com/pallets/flask",
+      "documentation": "https://flask.palletsprojects.com/",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/pallets/flask",
-          "https://github.com/pallets/flask"
+          "https://github.com/pallets/flask",
+          "https://github.com/pallets/flask/blob/main/README.md",
+          "https://github.com/pallets/flask/blob/main/LICENSE.txt"
         ]
-      }
+      },
+      "notes": "Requires a supported Python environment; production deployments require a suitable WSGI server."
     },
     {
       "id": "gin",
@@ -7095,7 +7434,9 @@
       "repository": "https://github.com/gin-gonic/gin",
       "kind": "framework",
       "platforms": [
-        "any"
+        "windows",
+        "linux",
+        "macos"
       ],
       "pricing": "free",
       "license": "MIT",
@@ -7105,15 +7446,18 @@
         "api",
         "http"
       ],
-      "documentation": "https://github.com/gin-gonic/gin",
+      "documentation": "https://gin-gonic.com/",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/gin-gonic/gin",
-          "https://github.com/gin-gonic/gin"
+          "https://github.com/gin-gonic/gin",
+          "https://github.com/gin-gonic/gin/blob/master/README.md",
+          "https://github.com/gin-gonic/gin/blob/master/LICENSE"
         ]
-      }
+      },
+      "notes": "Requires a supported Go toolchain."
     },
     {
       "id": "hono",
@@ -7127,7 +7471,9 @@
       "repository": "https://github.com/honojs/hono",
       "kind": "framework",
       "platforms": [
-        "any"
+        "windows",
+        "linux",
+        "macos"
       ],
       "pricing": "free",
       "license": "MIT",
@@ -7137,15 +7483,17 @@
         "api",
         "edge"
       ],
-      "documentation": "https://github.com/honojs/hono",
+      "documentation": "https://hono.dev/",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/honojs/hono",
-          "https://github.com/honojs/hono"
+          "https://github.com/honojs/hono",
+          "https://github.com/honojs/hono/blob/main/README.md"
         ]
-      }
+      },
+      "notes": "Runtime adapters and available APIs vary by deployment target."
     },
     {
       "id": "nestjs",
@@ -7191,7 +7539,9 @@
       "repository": "https://github.com/sveltejs/kit",
       "kind": "framework",
       "platforms": [
-        "any"
+        "windows",
+        "linux",
+        "macos"
       ],
       "pricing": "free",
       "license": "MIT",
@@ -7201,15 +7551,17 @@
         "web",
         "full-stack"
       ],
-      "documentation": "https://github.com/sveltejs/kit",
+      "documentation": "https://svelte.dev/docs/kit",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/sveltejs/kit",
-          "https://github.com/sveltejs/kit"
+          "https://github.com/sveltejs/kit",
+          "https://github.com/sveltejs/kit/blob/main/README.md"
         ]
-      }
+      },
+      "notes": "Development requires a compatible JavaScript toolchain; deployment targets depend on the adapter."
     }
   ]
 }

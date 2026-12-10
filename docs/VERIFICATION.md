@@ -8,10 +8,10 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 101 |
-| Needs review | 99 |
+| Verified | 112 |
+| Needs review | 97 |
 | Pending | 0 |
-| **Total** | **200** |
+| **Total** | **209** |
 
 The machine-readable status and source URLs are stored on each entry in [`data/catalog.json`](../data/catalog.json). The validator enforces that reviewed entries include a date and at least one HTTPS source.
 
@@ -248,6 +248,34 @@ Added 48 non-duplicate projects to reach 200 entries. All 48 official upstream r
 | Click | Needs review | [Repository](https://github.com/pallets/click) · [Metadata](https://api.github.com/repos/pallets/click) · [README](https://github.com/pallets/click/blob/main/README.md) |
 | Flask | Needs review | [Repository](https://github.com/pallets/flask) · [Metadata](https://api.github.com/repos/pallets/flask) |
 
+## Expansion batch 5 and focused audit — 2026-12-10
+
+Added nine Rust and WebAssembly developer tools. All upstream repositories were found and not archived. All nine upstream READMEs were inspected; Wasmtime's licence file confirms the LLVM exception. Three new entries meet the initial verification scope; six remain provisional. Reviewed eight existing web frameworks against upstream READMEs and available licence texts. For the framework entries, platform metadata records common development hosts, not all deployment targets. Corrected ripgrep's dual licence based on its README. Earlier batch tables are historical snapshots, not the current state.
+
+| New entry | Status | Source |
+| --- | --- | --- |
+| rust-analyzer | Needs review | [Repository](https://github.com/rust-lang/rust-analyzer) · [README](https://github.com/rust-lang/rust-analyzer/blob/master/README.md) |
+| Cargo | Verified | [Repository](https://github.com/rust-lang/cargo) · [README](https://github.com/rust-lang/cargo/blob/master/README.md) |
+| Clippy | Needs review | [Repository](https://github.com/rust-lang/rust-clippy) · [README](https://github.com/rust-lang/rust-clippy/blob/main/README.md) |
+| Tauri | Verified | [Repository](https://github.com/tauri-apps/tauri) · [README](https://github.com/tauri-apps/tauri/blob/dev/README.md) |
+| Wasmtime | Verified | [Repository](https://github.com/bytecodealliance/wasmtime) · [README](https://github.com/bytecodealliance/wasmtime/blob/main/README.md) |
+| wasm-tools | Needs review | [Repository](https://github.com/bytecodealliance/wasm-tools) · [README](https://github.com/bytecodealliance/wasm-tools/blob/main/README.md) |
+| mdBook | Needs review | [Repository](https://github.com/rust-lang/mdBook) · [README](https://github.com/rust-lang/mdBook/blob/main/README.md) |
+| cargo-binstall | Needs review | [Repository](https://github.com/cargo-bins/cargo-binstall) · [README](https://github.com/cargo-bins/cargo-binstall/blob/main/README.md) |
+| cargo-llvm-cov | Needs review | [Repository](https://github.com/taiki-e/cargo-llvm-cov) · [README](https://github.com/taiki-e/cargo-llvm-cov/blob/main/README.md) |
+
+| Reviewed entry | Result | Source |
+| --- | --- | --- |
+| Actix Web | Verified core framework, MIT OR Apache-2.0 | [Source 1](https://github.com/actix/actix-web/blob/main/README.md) |
+| axum | Verified core framework, MIT | [Source 1](https://github.com/tokio-rs/axum/blob/main/README.md) |
+| FastAPI | Verified core framework, MIT | [Source 1](https://github.com/fastapi/fastapi/blob/master/README.md) · [Source 2](https://github.com/fastapi/fastapi/blob/master/LICENSE) |
+| Flask | Verified core framework, BSD-3-Clause | [Source 1](https://github.com/pallets/flask/blob/main/README.md) · [Source 2](https://github.com/pallets/flask/blob/main/LICENSE.txt) |
+| Gin | Verified core framework, MIT | [Source 1](https://github.com/gin-gonic/gin/blob/master/README.md) · [Source 2](https://github.com/gin-gonic/gin/blob/master/LICENSE) |
+| Hono | Verified core framework, MIT | [Source 1](https://github.com/honojs/hono/blob/main/README.md) |
+| Express | Verified core framework, MIT | [Source 1](https://github.com/expressjs/express/blob/master/Readme.md) |
+| SvelteKit | Verified core framework, MIT | [Source 1](https://github.com/sveltejs/kit/blob/main/README.md) |
+| ripgrep | Corrected MIT OR Unlicense | [README](https://github.com/BurntSushi/ripgrep/blob/master/README.md) |
+
 ## Audit rules
 
 - Prefer official project documentation, source repositories, and licence files.
@@ -261,4 +289,4 @@ Added 48 non-duplicate projects to reach 200 entries. All 48 official upstream r
 
 - Resolve the five seed follow-ups in [Issue #6](https://github.com/Onmaynec/awesome-dev-workbench/issues/6).
 - Complete outstanding platform, distribution and pricing checks on new provisional entries under [Issue #2](https://github.com/Onmaynec/awesome-dev-workbench/issues/2).
-- The original 94-entry first-pass audit remains recorded above. The catalogue now has 200 entries, exceeding the original numerical target of 150 and meeting the follow-up target of 200. The expansion issue stays open until outstanding metadata checks are complete.
+- The original 94-entry first-pass audit remains recorded above. The catalogue now has 209 entries; the next numerical milestone is 300. The expansion issue stays open until outstanding metadata checks are complete.

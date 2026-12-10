@@ -26,7 +26,7 @@ Use the category that best describes the tool's primary job. Do not duplicate an
 | `documentation-diagrams` | Documentation generators and technical diagramming. |
 | `design-prototyping` | Interface design, prototyping, and component workbenches. |
 | `learning-references` | Learning platforms, documentation, roadmaps, and references. |
-| `mobile-development` | Mobile application frameworks, release automation, and mobile-focused test tooling. |
+| `mobile-development` | Mobile and desktop application frameworks, release automation, and mobile-focused test tooling. |
 | `game-development` | Game engines, game programming frameworks, and graphics libraries. |
 | `data-streaming` | Message brokers, event streaming platforms, and data workflow orchestration. |
 | `web-frameworks` | Web frameworks, HTTP routing, and backend application development. |

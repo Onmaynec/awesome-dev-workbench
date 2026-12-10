@@ -15,9 +15,10 @@ The roadmap prioritises catalogue quality and maintainability before building a 
 
 - [ ] Review every seed entry against official product and licensing sources.
 - [ ] Add missing documentation links and material limitations.
-- [x] Expand the catalogue to at least 150 selected entries (200; outstanding verification tracked in Issue #2).
+- [x] Expand the catalogue to at least 150 selected entries (209; outstanding verification tracked in Issue #2).
 - [x] Add additional categories only where the taxonomy needs them.
 - [x] Reach the follow-up numerical target of 200 entries.
+- [ ] Reach 300 entries while reviewing the existing catalogue.
 - [ ] Introduce a review date and maintenance-status policy.
 
 ## v0.3.0 — Discovery & Comparisons

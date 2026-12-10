@@ -4,6 +4,11 @@ All notable catalogue and project changes are documented here.
 
 ## [Unreleased]
 
+### Expansion batch 5 and focused audit
+- Added nine Rust and WebAssembly tools, reaching 209 entries.
+- Audited eight existing web frameworks; corrected Actix Web's dual licence and ripgrep's MIT OR Unlicense designation.
+- Recorded toolchain constraints and Wasmtime's LLVM licence exception. Provisional checks remain tracked explicitly.
+
 ### Expansion batch 4
 - Added 48 projects to reach 200 entries across 29 categories.
 - Added dedicated categories for web and backend frameworks, AI development and inference, feature flags and product analytics, and CLI/TUI development.
