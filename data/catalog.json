@@ -635,7 +635,7 @@
         "linux",
         "macos"
       ],
-      "pricing": "varies",
+      "pricing": "freemium",
       "license": "MIT (core repository)",
       "deployment": "local",
       "tags": [
@@ -645,15 +645,17 @@
       ],
       "documentation": "https://github.com/promptfoo/promptfoo",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/promptfoo/promptfoo",
           "https://github.com/promptfoo/promptfoo",
-          "https://github.com/promptfoo/promptfoo/blob/main/README.md"
+          "https://github.com/promptfoo/promptfoo/blob/main/README.md",
+          "https://www.promptfoo.dev/docs/installation/",
+          "https://www.promptfoo.dev/pricing/"
         ]
       },
-      "notes": "Optional services and model usage may incur separate costs."
+      "notes": "MIT community core is free; enterprise services and model-provider usage may incur separate costs."
     },
     {
       "id": "pydantic-ai",
@@ -667,7 +669,9 @@
       "repository": "https://github.com/pydantic/pydantic-ai",
       "kind": "framework",
       "platforms": [
-        "any"
+        "windows",
+        "linux",
+        "macos"
       ],
       "pricing": "free",
       "license": "MIT",
@@ -679,15 +683,18 @@
       ],
       "documentation": "https://github.com/pydantic/pydantic-ai",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/pydantic/pydantic-ai",
           "https://github.com/pydantic/pydantic-ai",
-          "https://github.com/pydantic/pydantic-ai/blob/main/README.md"
+          "https://github.com/pydantic/pydantic-ai/blob/main/README.md",
+          "https://github.com/pydantic/pydantic-ai/blob/main/LICENSE",
+          "https://github.com/pydantic/pydantic-ai/blob/main/pyproject.toml",
+          "https://pydantic.dev/docs/ai/overview/install/"
         ]
       },
-      "notes": "Model providers may charge for inference."
+      "notes": "Requires Python 3.11 or later according to upstream package metadata; model providers may charge for inference."
     },
     {
       "id": "vllm",
@@ -713,15 +720,18 @@
       ],
       "documentation": "https://github.com/vllm-project/vllm",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/vllm-project/vllm",
           "https://github.com/vllm-project/vllm",
           "https://github.com/vllm-project/vllm/blob/main/README.md",
-          "https://docs.vllm.ai/en/latest/getting_started/installation/"
+          "https://docs.vllm.ai/en/latest/getting_started/installation/",
+          "https://github.com/vllm-project/vllm/blob/main/LICENSE",
+          "https://docs.vllm.ai/en/latest/getting_started/installation/gpu/"
         ]
-      }
+      },
+      "notes": "Native GPU installation targets Linux; Windows users can use WSL, and Apple GPU support uses a separate community plugin. Hardware and backend requirements vary."
     },
     {
       "id": "bruno",
@@ -1286,15 +1296,17 @@
       ],
       "documentation": "https://github.com/nektos/act",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/nektos/act",
           "https://api.github.com/repos/nektos/act",
-          "https://github.com/nektos/act/blob/main/README.md"
+          "https://github.com/nektos/act/blob/main/README.md",
+          "https://github.com/nektos/act/blob/main/LICENSE",
+          "https://nektosact.com/installation/"
         ]
       },
-      "notes": "Requires a compatible container runtime; hosted runner behavior is not reproduced exactly."
+      "notes": "Requires Docker-compatible runtime for container jobs; hosted runner behavior is not reproduced exactly. Podman is not officially supported."
     },
     {
       "id": "actionlint",
@@ -1461,14 +1473,16 @@
       ],
       "documentation": "https://github.com/goreleaser/goreleaser",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/goreleaser/goreleaser",
-          "https://github.com/goreleaser/goreleaser/blob/main/README.md"
+          "https://github.com/goreleaser/goreleaser/blob/main/README.md",
+          "https://github.com/goreleaser/goreleaser/releases/tag/v2.20.5",
+          "https://goreleaser.com/pro/"
         ]
       },
-      "notes": "The open-source edition is MIT-licensed; GoReleaser Pro is separate."
+      "notes": "The open-source edition is MIT-licensed; GoReleaser Pro is a separate paid offering."
     },
     {
       "id": "jenkins",
@@ -1764,7 +1778,7 @@
         "macos"
       ],
       "pricing": "free",
-      "license": "GPL-3.0",
+      "license": "GPL-3.0 (upstream manifest declaration)",
       "deployment": "local",
       "tags": [
         "dockerfile",
@@ -1773,12 +1787,14 @@
       ],
       "documentation": "https://github.com/hadolint/hadolint",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/hadolint/hadolint",
           "https://api.github.com/repos/hadolint/hadolint",
-          "https://github.com/hadolint/hadolint/blob/master/README.md"
+          "https://github.com/hadolint/hadolint/blob/master/README.md",
+          "https://github.com/hadolint/hadolint/blob/master/hadolint.cabal",
+          "https://github.com/hadolint/hadolint/releases/tag/v2.16.1"
         ]
       }
     },
@@ -1808,14 +1824,17 @@
       ],
       "documentation": "https://github.com/pre-commit/pre-commit",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/pre-commit/pre-commit",
           "https://api.github.com/repos/pre-commit/pre-commit",
-          "https://github.com/pre-commit/pre-commit/blob/main/README.md"
+          "https://github.com/pre-commit/pre-commit/blob/main/README.md",
+          "https://github.com/pre-commit/pre-commit/blob/main/LICENSE",
+          "https://pre-commit.com/"
         ]
-      }
+      },
+      "notes": "Runs on supported Python hosts; individual hooks may require additional runtimes or toolchains."
     },
     {
       "id": "prettier",
@@ -1986,14 +2005,18 @@
       ],
       "documentation": "https://github.com/sqlfluff/sqlfluff",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/sqlfluff/sqlfluff",
           "https://api.github.com/repos/sqlfluff/sqlfluff",
-          "https://github.com/sqlfluff/sqlfluff/blob/main/README.md"
+          "https://github.com/sqlfluff/sqlfluff/blob/main/README.md",
+          "https://github.com/sqlfluff/sqlfluff/blob/main/LICENSE.md",
+          "https://docs.sqlfluff.com/en/stable/guide/install.html",
+          "https://docs.sqlfluff.com/en/stable/configuration/"
         ]
-      }
+      },
+      "notes": "Python package; optional parser components and dialect support may vary."
     },
     {
       "id": "taplo",
@@ -2021,12 +2044,14 @@
       ],
       "documentation": "https://github.com/tamasfe/taplo",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/tamasfe/taplo",
           "https://api.github.com/repos/tamasfe/taplo",
-          "https://github.com/tamasfe/taplo/blob/master/README.md"
+          "https://github.com/tamasfe/taplo/blob/master/README.md",
+          "https://github.com/tamasfe/taplo/blob/master/Cargo.toml",
+          "https://github.com/tamasfe/taplo/releases/tag/0.10.0"
         ]
       }
     },
@@ -2427,7 +2452,7 @@
         "linux",
         "web"
       ],
-      "pricing": "freemium",
+      "pricing": "varies",
       "license": "Apache-2.0 (open-source repository)",
       "deployment": "hybrid",
       "tags": [
@@ -2437,15 +2462,18 @@
       ],
       "documentation": "https://github.com/dagster-io/dagster",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/dagster-io/dagster",
           "https://github.com/dagster-io/dagster",
-          "https://github.com/dagster-io/dagster/blob/master/README.md"
+          "https://github.com/dagster-io/dagster/blob/master/README.md",
+          "https://dagster.io/docs/deployment/oss",
+          "https://dagster.io/pricing",
+          "https://dagster.io/dagster-customer-faq"
         ]
       },
-      "notes": "Open-source Dagster and hosted Dagster services have distinct terms."
+      "notes": "Open-source Dagster can be self-hosted; hosted Dagster+ is a separate paid service with a trial. Official acquisition FAQ states continued support for OSS."
     },
     {
       "id": "nats",
@@ -2680,14 +2708,16 @@
       ],
       "documentation": "https://github.com/duckdb/duckdb",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/duckdb/duckdb",
           "https://github.com/duckdb/duckdb/blob/main/README.md",
-          "https://github.com/duckdb/duckdb/blob/main/LICENSE"
+          "https://github.com/duckdb/duckdb/blob/main/LICENSE",
+          "https://duckdb.org/docs/2.0/operations_manual/installing_duckdb/requirements"
         ]
-      }
+      },
+      "notes": "DuckDB 2.0 supports the three desktop OSes on x86_64/ARM64; Intel macOS support is partial and scheduled to end with 2.1."
     },
     {
       "id": "goose",
@@ -2735,10 +2765,11 @@
       "repository": "https://github.com/tursodatabase/libsql",
       "kind": "library",
       "platforms": [
-        "any"
+        "linux",
+        "macos"
       ],
       "pricing": "free",
-      "license": "MIT (repository metadata)",
+      "license": "MIT (repository; inherited SQLite components retain their terms)",
       "deployment": "local",
       "tags": [
         "sqlite",
@@ -2747,15 +2778,18 @@
       ],
       "documentation": "https://github.com/tursodatabase/libsql",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/tursodatabase/libsql",
           "https://github.com/tursodatabase/libsql",
-          "https://github.com/tursodatabase/libsql/blob/main/README.md"
+          "https://github.com/tursodatabase/libsql/blob/main/README.md",
+          "https://github.com/tursodatabase/libsql/blob/main/LICENSE.md",
+          "https://github.com/tursodatabase/libsql/blob/main/docs/BUILD-RUN.md",
+          "https://github.com/tursodatabase/libsql/releases/tag/libsql-server-v0.24.32"
         ]
       },
-      "notes": "Hosted Turso services and separate SDKs have their own terms."
+      "notes": "Platform list scopes the accompanying server: native Linux/macOS, Windows via WSL. Embedded SDK targets vary; hosted Turso services have separate terms."
     },
     {
       "id": "pgadmin",
@@ -2852,12 +2886,14 @@
       ],
       "documentation": "https://github.com/sqlc-dev/sqlc",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/sqlc-dev/sqlc",
           "https://api.github.com/repos/sqlc-dev/sqlc",
-          "https://github.com/sqlc-dev/sqlc/blob/main/README.md"
+          "https://github.com/sqlc-dev/sqlc/blob/main/README.md",
+          "https://github.com/sqlc-dev/sqlc/blob/main/LICENSE",
+          "https://docs.sqlc.dev/en/latest/overview/install.html"
         ]
       }
     },
@@ -3131,14 +3167,17 @@
       ],
       "documentation": "https://github.com/mitmproxy/mitmproxy",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://github.com/mitmproxy/mitmproxy",
           "https://github.com/mitmproxy/mitmproxy/blob/main/LICENSE",
-          "https://github.com/mitmproxy/mitmproxy/blob/main/README.md"
+          "https://github.com/mitmproxy/mitmproxy/blob/main/README.md",
+          "https://docs.mitmproxy.org/stable/overview/installation/",
+          "https://www.mitmproxy.org/downloads/"
         ]
-      }
+      },
+      "notes": "Installation is supported on Windows, Linux and macOS; individual proxy modes and capture capabilities differ by OS."
     },
     {
       "id": "procs",
@@ -3482,15 +3521,17 @@
       ],
       "documentation": "https://github.com/pulumi/pulumi",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/pulumi/pulumi",
           "https://github.com/pulumi/pulumi",
-          "https://github.com/pulumi/pulumi/blob/master/README.md"
+          "https://github.com/pulumi/pulumi/blob/master/README.md",
+          "https://www.pulumi.com/docs/install/versions/",
+          "https://www.pulumi.com/pricing/"
         ]
       },
-      "notes": "The CLI and SDK are open source; hosted state management and cloud infrastructure may incur costs."
+      "notes": "CLI and SDK are open source; hosted state management offers free and paid plans, and cloud infrastructure may incur separate costs."
     },
     {
       "id": "rclone",
@@ -3901,12 +3942,14 @@
       ],
       "documentation": "https://github.com/DevToys-app/DevToys",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/DevToys-app/DevToys",
           "https://github.com/DevToys-app/DevToys",
-          "https://github.com/DevToys-app/DevToys/blob/main/README.md"
+          "https://github.com/DevToys-app/DevToys/blob/main/README.md",
+          "https://github.com/DevToys-app/DevToys/blob/main/LICENSE.md",
+          "https://devtoys.app/download"
         ]
       }
     },
@@ -5671,15 +5714,17 @@
       ],
       "documentation": "https://github.com/open-telemetry/opentelemetry-collector",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/open-telemetry/opentelemetry-collector",
           "https://github.com/open-telemetry/opentelemetry-collector",
-          "https://github.com/open-telemetry/opentelemetry-collector/blob/main/README.md"
+          "https://github.com/open-telemetry/opentelemetry-collector/blob/main/README.md",
+          "https://github.com/open-telemetry/opentelemetry-collector/blob/main/LICENSE",
+          "https://opentelemetry.io/docs/collector/install/binary/"
         ]
       },
-      "notes": "Distinct from the existing OpenTelemetry ecosystem entry: this is the collector implementation."
+      "notes": "Distinct from the OpenTelemetry ecosystem entry; collector distributions differ in bundled components."
     },
     {
       "id": "prometheus",
@@ -5812,15 +5857,16 @@
       ],
       "documentation": "https://github.com/cargo-bins/cargo-binstall/blob/main/README.md",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/cargo-bins/cargo-binstall",
           "https://github.com/cargo-bins/cargo-binstall/blob/main/README.md",
-          "https://github.com/cargo-bins/cargo-binstall/blob/main/crates/bin/Cargo.toml"
+          "https://github.com/cargo-bins/cargo-binstall/blob/main/crates/bin/Cargo.toml",
+          "https://github.com/cargo-bins/cargo-binstall/releases/tag/v1.29.0"
         ]
       },
-      "notes": "Downloaded binary provenance and publisher trust should be assessed separately."
+      "notes": "Binary crate is GPL-3.0-only; component licences vary. Downloaded package provenance and publisher trust must be assessed separately."
     },
     {
       "id": "mise",
@@ -6678,14 +6724,18 @@
       ],
       "documentation": "https://github.com/denisidoro/navi/blob/master/README.md",
       "verification": {
-        "status": "needs-review",
+        "status": "verified",
         "checked_on": "2026-12-10",
         "sources": [
           "https://api.github.com/repos/denisidoro/navi",
           "https://github.com/denisidoro/navi",
-          "https://github.com/denisidoro/navi/blob/master/README.md"
+          "https://github.com/denisidoro/navi/blob/master/README.md",
+          "https://github.com/denisidoro/navi/blob/master/Cargo.toml",
+          "https://github.com/denisidoro/navi/releases/tag/v2.24.0",
+          "https://formulae.brew.sh/formula/navi"
         ]
-      }
+      },
+      "notes": "Native releases cover Windows/Linux; macOS packages are available via Homebrew."
     },
     {
       "id": "nushell",

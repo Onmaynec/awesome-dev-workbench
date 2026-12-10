@@ -5,9 +5,10 @@ All notable catalogue and project changes are documented here.
 ## [Unreleased]
 
 ### Full flagged-entry follow-up
-- Reviewed all 97 previously flagged records, resolving 78; 19 have explicit outstanding questions. Added a per-entry source and decision report.
+- Reviewed and resolved all 97 previously flagged records (78 initial resolutions and 19 targeted follow-ups); 209/209 entries now have source-backed verified metadata. Added a per-entry source and decision report.
 - Updated Cursor to Grok Build while retaining its stable ID. Marked Continue as legacy and clarified DevDocs/Gitleaks maintenance and GitButler licensing/pricing.
 - Corrected licence and platform details for wasm-tools, Ansible, Grafana Loki/Tempo, cargo-binstall, Unleash, Pa11y, Valkey, Typesense, LocalAI and other records.
+- Confirmed the remaining platform, licence and commercial-plan distinctions; narrowed libSQL server targets, recorded DuckDB Intel macOS caveat, and clarified hosted services.
 - No entries added or removed; 209 entries remain.
 
 ### Expansion batch 5 and focused audit

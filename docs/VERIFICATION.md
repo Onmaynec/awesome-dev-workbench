@@ -8,8 +8,8 @@ This log records the first source-backed audit pass for the seed catalogue. A pr
 
 | Status | Entries |
 | --- | ---: |
-| Verified | 190 |
-| Needs review | 19 |
+| Verified | 209 |
+| Needs review | 0 |
 | Pending | 0 |
 | **Total** | **209** |
 
@@ -278,7 +278,7 @@ Added nine Rust and WebAssembly developer tools. All upstream repositories were 
 
 ## Full flagged-entry follow-up — 2026-12-10
 
-Reviewed all 97 previously flagged entries; 78 resolved to verified and 19 retain specific outstanding questions. See the [individual audit report](audits/2026-12-10.md) for all results and sources. The earlier tables are historical snapshots; the current status is shown at the top and in the JSON catalogue. A verified maintenance warning is not a claim of active maintenance.
+Reviewed all 97 previously flagged entries; 78 resolved in the first pass and the other 19 after targeted source checks. All 209 catalogue entries now have verified metadata within the audit scope. See the [individual audit report](audits/2026-12-10.md) for all results and sources. The earlier tables are historical snapshots; the current status is shown at the top and in the JSON catalogue. A verified maintenance warning is not a claim of active maintenance.
 
 ## Audit rules
 
@@ -291,6 +291,7 @@ Reviewed all 97 previously flagged entries; 78 resolved to verified and 19 retai
 
 ## Remaining work
 
-- Finish the 19 specific metadata questions listed in the [follow-up audit](audits/2026-12-10.md).
-- Five original maintenance/product-identity follow-ups in [Issue #6](https://github.com/Onmaynec/awesome-dev-workbench/issues/6) have documented decisions.
-- [Issue #2](https://github.com/Onmaynec/awesome-dev-workbench/issues/2) remains open for the remaining metadata checks. Catalogue size is 209; no expansion in this audit.
+- No outstanding flagged metadata questions remain as of 2026-12-10. See the [completed follow-up audit](audits/2026-12-10.md).
+- The maintenance/product-identity decisions are recorded in the audit report and tracked in [Issue #6](https://github.com/Onmaynec/awesome-dev-workbench/issues/6).
+- The expansion acceptance criteria are tracked in [Issue #2](https://github.com/Onmaynec/awesome-dev-workbench/issues/2). Catalogue size remains 209; this audit added no entries.
+- Re-review changed upstream terms, release targets and maintenance signals in future passes. Verified is a source-backed metadata status, not a security or execution guarantee.
